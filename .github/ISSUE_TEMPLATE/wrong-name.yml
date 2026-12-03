@@ -1,0 +1,29 @@
+name: Wrong or missing Pokémon name
+description: The bot gave the wrong Pokémon, or couldn't find one it should know
+labels: [name-data]
+body:
+  - type: input
+    id: typed
+    attributes:
+      label: What was typed
+      description: The exact chat message, e.g. `!poke ぴかちゅー`
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What the bot replied
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: Which Pokémon you expected
+      description: English or Japanese name, or dex number
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      description: A link showing the correct name, if the name data itself looks wrong

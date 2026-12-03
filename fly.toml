@@ -1,5 +1,5 @@
 # Fly.io config. The bot is a background worker: no web server, no public ports.
-# App names are global on Fly; change this if "fly deploy" says the name is taken.
+# App names are unique across Fly.io: change this to your own before deploying.
 app = "pokemon-translator-bot"
 primary_region = "sjc"
 

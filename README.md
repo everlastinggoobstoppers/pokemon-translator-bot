@@ -67,11 +67,12 @@ Fly.io runs the bot 24/7 as a background program with no website. The renewed to
    ```bash
    fly auth login
    ```
-2. Create the app. App names are global on Fly; if `pokemon-translator-bot` is taken, pick another and update `app` in `fly.toml`.
+2. **Choose your own app name.** App names are unique across all of Fly.io, and `pokemon-translator-bot` is already taken. Edit the `app` line in `fly.toml` to a name of your own, then create the app with that name:
    ```bash
-   fly apps create pokemon-translator-bot
+   fly apps create your-app-name
    ```
-3. Create the volume for the token file, in the same region as `primary_region` in `fly.toml`:
+   You can also change `primary_region` in `fly.toml` to a region near you (`fly platform regions` lists them). Use the same region in the next step.
+3. Create the volume for the token file, in your `primary_region`:
    ```bash
    fly volumes create bot_data --size 1 --region sjc
    ```
@@ -121,7 +122,7 @@ npm test
 
 ## Contributing
 
-Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). To report a security problem, see [SECURITY.md](SECURITY.md).
 
 ## License
 

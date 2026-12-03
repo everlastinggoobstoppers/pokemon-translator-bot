@@ -15,3 +15,7 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # Odd-numbered Node releases never get long-term support; only propose even (LTS) ones.
+      - dependency-name: node
+        versions: ["25.x", "27.x", "29.x", "31.x", "33.x", "35.x", "37.x", "39.x"]

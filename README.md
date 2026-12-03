@@ -142,7 +142,7 @@ if (reply) client.say(channel, `@${tags['display-name']} ${reply}`);
    ```
 2. **Choose your own app name.** App names are unique across all of Fly.io, and `pokemon-translator-bot` is already taken. Edit the `app` line in `fly.toml` (and in `fly.bot.toml` if you use it), then create the app:
    ```bash
-   fly apps create your-app-name
+   fly apps create your-app
    ```
    You can also change `primary_region` to a region near you (`fly platform regions` lists them).
 3. Deploy:
@@ -155,7 +155,7 @@ if (reply) client.say(channel, `@${tags['display-name']} ${reply}`);
    ```
 5. Try it:
    ```bash
-   curl -H "Authorization: Bearer $(scripts/api-key.sh show streamelements)" "https://your-app-name.fly.dev/translate?q=pikachu"
+   curl -H "Authorization: Bearer $(scripts/api-key.sh show streamelements)" "https://your-app.fly.dev/translate?q=pikachu"
    ```
 
 ## Standalone Twitch bot

@@ -1,4 +1,4 @@
-require('dotenv').config();
+require('dotenv').config({ quiet: true }); // quiet: no startup log line (dotenv 17+)
 const path = require('path');
 const tmi = require('tmi.js');
 const { translate, count } = require('./translator');

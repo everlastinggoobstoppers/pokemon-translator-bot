@@ -130,3 +130,12 @@ test('rate limits apply per key, and failed attempts per IP', async () => {
     keyed.close();
   }
 });
+
+test('clientIp: proxy headers only when trusted; last X-Forwarded-For entry wins', () => {
+  const { clientIp } = require('../src/server');
+  const req = (headers) => ({ headers, socket: { remoteAddress: '10.0.0.1' } });
+  assert.strictEqual(clientIp(req({ 'x-forwarded-for': '1.1.1.1' }), false), '10.0.0.1');
+  assert.strictEqual(clientIp(req({ 'x-forwarded-for': '6.6.6.6, 2.2.2.2' }), true), '2.2.2.2');
+  assert.strictEqual(clientIp(req({ 'fly-client-ip': '3.3.3.3', 'x-forwarded-for': '2.2.2.2' }), true), '3.3.3.3');
+  assert.strictEqual(clientIp(req({}), true), '10.0.0.1');
+});

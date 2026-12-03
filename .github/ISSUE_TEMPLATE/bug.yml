@@ -19,10 +19,10 @@ body:
     id: logs
     attributes:
       label: Logs
-      description: Output from `npm start` or `fly logs`. Remove anything that looks like a token first.
+      description: Output from `npm start`, `npm run start:api`, or your host's logs. Remove anything that looks like a token or key first.
       render: text
   - type: input
     id: env
     attributes:
       label: Where it runs
-      description: e.g. macOS + Node 22, Fly.io, Raspberry Pi
+      description: e.g. macOS + Node 22, Docker on a VPS, a hosting platform, Raspberry Pi

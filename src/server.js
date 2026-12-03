@@ -74,6 +74,20 @@ function createRateLimiter(limitPerMinute) {
   };
 }
 
+/**
+ * The caller's IP for rate limiting. Behind a reverse proxy or hosting platform (TRUST_PROXY=1),
+ * use the address the proxy reports: Fly-Client-IP on Fly.io, otherwise the last X-Forwarded-For
+ * entry (the one the proxy itself added; earlier entries can be faked by the caller).
+ */
+function clientIp(req, trustProxy) {
+  if (trustProxy) {
+    if (req.headers['fly-client-ip']) return req.headers['fly-client-ip'];
+    const xff = String(req.headers['x-forwarded-for'] || '').split(',').map((s) => s.trim()).filter(Boolean);
+    if (xff.length) return xff[xff.length - 1];
+  }
+  return req.socket.remoteAddress || 'unknown';
+}
+
 function createApp({ rateLimitPerMinute = 120, trustProxy = false, apiKeys = [] } = {}) {
   const allow = createRateLimiter(rateLimitPerMinute);
   const usage = new Map(); // client → requests since start, logged hourly so you can see who uses it
@@ -116,8 +130,7 @@ function createApp({ rateLimitPerMinute = 120, trustProxy = false, apiKeys = [] 
     }
     if (url.pathname !== '/translate') return send(404, 'Not found. Try /translate?q=pikachu');
 
-    // Behind Fly.io the real client IP is in Fly-Client-IP; elsewhere use the socket address.
-    const ip = (trustProxy && req.headers['fly-client-ip']) || req.socket.remoteAddress || 'unknown';
+    const ip = clientIp(req, trustProxy);
     const json = url.searchParams.get('format') === 'json';
     const tooMany = () => {
       res.setHeader('Retry-After', '60');
@@ -179,4 +192,4 @@ if (require.main === module) {
   process.on('SIGINT', stop);
 }
 
-module.exports = { createApp, cleanForChat, loadApiKeys };
+module.exports = { createApp, cleanForChat, loadApiKeys, clientIp };

@@ -2,6 +2,16 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- README is no longer tied to one host or password manager: generic setup for running the API and bot with Node or Docker, creating keys with any tool, and a settings table. The Fly.io steps moved to `docs/deploy-fly.md`.
+- `scripts/api-key.sh` prints new keys by default; saving to 1Password is opt-in with `--1password`.
+- `TRUST_PROXY=1` now also reads the visitor's IP from `X-Forwarded-For`, so rate limits work behind any reverse proxy or hosting platform, not only Fly.io.
+- Dependabot only proposes long-term-support Node versions for the Docker image.
+- The chat bot loads `.env` without dotenv's startup log line.
+
 ## [1.2.0] - 2026-12-03
 
 ### Added

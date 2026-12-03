@@ -63,7 +63,7 @@ Run it locally with `npm run start:api` (port 8080, or set `PORT`).
 
 ### API keys
 
-When any `API_KEY_<CLIENT>` environment variable is set, `/translate` only answers requests with a valid key. Each client (each bot that may use the API) gets its own key, so you can replace or revoke one without affecting the others. With no keys set, the API is open to anyone.
+When any `API_KEY_<CLIENT>` environment variable is set, `/translate` only answers requests with a valid key. Give each client (each bot that may use the API) its own key, for example `API_KEY_STREAMELEMENTS` and `API_KEY_MY_BOT`. Then you can replace or revoke one key without affecting the others. With no keys set, the API is open to anyone.
 
 A client sends its key in one of these ways:
 - `Authorization: Bearer <key>` header (preferred: keeps the key out of the URL)
@@ -72,41 +72,25 @@ A client sends its key in one of these ways:
 
 Requests without a valid key get HTTP 401 (`Unauthorized: missing or invalid API key`). `/health` and `/` stay open.
 
-**Managing keys on Fly.io** with [`scripts/api-key.sh`](scripts/api-key.sh):
+**Creating a key:** any long random string works (at least 16 characters; shorter keys are ignored). For example:
+```bash
+openssl rand -hex 24
+```
+Set it as an environment variable or secret on your host, and keep a copy in your password manager: many hosts never show secret values again once they're set.
 
-```bash
-scripts/api-key.sh add streamelements
-```
-```bash
-scripts/api-key.sh list
-```
-```bash
-scripts/api-key.sh rotate streamelements
-```
-```bash
-scripts/api-key.sh revoke streamelements
-```
-```bash
-scripts/api-key.sh show streamelements
-```
-
-- `add` and `rotate` create a random key, save it in 1Password as "Pokémon translator API key - <client> (<app>)", and set it as the Fly secret `API_KEY_<CLIENT>`. The app restarts with the new key in a few seconds.
-- `list` shows which clients have keys, never the key values.
-- `show` prints a key from 1Password, for example to set up a command or send it to a collaborator.
-- Without the 1Password CLI, add `--print` before the command to print the new key once instead: `scripts/api-key.sh --print add streamelements`.
-- Fly never shows secret values again once they're set, so keep the 1Password copy (or your own) to look a key up later.
-
-Each key is also logged hourly with its request count (`fly logs`), so you can see which clients use the API.
+- **Add or replace** a key: set `API_KEY_<CLIENT>` and restart the API.
+- **Revoke** a key: remove that variable and restart.
+- Each client's request count is logged hourly, so you can see which clients use the API.
 
 ### StreamElements
 
-In the StreamElements dashboard, go to **Chatbot → Chat commands → Custom commands → Add new command**. Replace `your-app.fly.dev` with your deployment's address and `YOUR_KEY` with the StreamElements key (`scripts/api-key.sh show streamelements`). Leave out `key=YOUR_KEY&` if your API has no keys.
+In the StreamElements dashboard, go to **Chatbot → Chat commands → Custom commands → Add new command**. Replace `your-api.example.com` with your API's address and `YOUR_KEY` with the key you created for StreamElements. Leave out `key=YOUR_KEY&` if your API has no keys.
 
 | Command | Response |
 |---|---|
-| `poke` | `${customapi.https://your-app.fly.dev/translate?key=YOUR_KEY&q=${queryescape ${1:}}}` |
-| `jp` | `${customapi.https://your-app.fly.dev/translate?key=YOUR_KEY&dir=jp&q=${queryescape ${1:}}}` |
-| `en` | `${customapi.https://your-app.fly.dev/translate?key=YOUR_KEY&dir=en&q=${queryescape ${1:}}}` |
+| `poke` | `${customapi.https://your-api.example.com/translate?key=YOUR_KEY&q=${queryescape ${1:}}}` |
+| `jp` | `${customapi.https://your-api.example.com/translate?key=YOUR_KEY&dir=jp&q=${queryescape ${1:}}}` |
+| `en` | `${customapi.https://your-api.example.com/translate?key=YOUR_KEY&dir=en&q=${queryescape ${1:}}}` |
 
 `${1:}` is everything typed after the command, and `${queryescape …}` URL-encodes it. To mention the viewer, start the response with `${user} `. Set a cooldown in the command's settings.
 
@@ -115,48 +99,54 @@ Viewers only see the reply, never the key. Anyone you've made a dashboard editor
 ### Nightbot
 
 ```
-!addcom !poke $(urlfetch https://your-app.fly.dev/translate?key=YOUR_KEY&q=$(querystring))
+!addcom !poke $(urlfetch https://your-api.example.com/translate?key=YOUR_KEY&q=$(querystring))
 ```
 
 For `!jp` and `!en`, add `dir=jp&` or `dir=en&` before `q=`. Leave out `key=YOUR_KEY&` if your API has no keys.
 
 ### Your own JavaScript bot
 
-[`examples/js-bot-command.js`](examples/js-bot-command.js) has a dependency-free `pokemonCommandReply(message)` function to copy into your bot. It handles `!poke`, `!pkmn`, `!jp` and `!en`, and returns `null` for other messages. It includes a tmi.js usage example. Set `POKE_API_URL` to your deployment's `/translate` address and `POKE_API_KEY` to the bot's key; the key is sent in a header, not the URL. Keep the key in your bot's `.env` or secret store, not in its code.
+[`examples/js-bot-command.js`](examples/js-bot-command.js) has a dependency-free `pokemonCommandReply(message)` function to copy into your bot. It handles `!poke`, `!pkmn`, `!jp` and `!en`, and returns `null` for other messages. It includes a tmi.js usage example. Set `POKE_API_URL` to your API's `/translate` address and `POKE_API_KEY` to the bot's key; the key is sent in a header, not the URL. Keep the key in your bot's `.env` or secret store, not in its code.
 
 ```js
 const reply = await pokemonCommandReply(message);
 if (reply) client.say(channel, `@${tags['display-name']} ${reply}`);
 ```
 
-### Deploying the web API to Fly.io
+### Running the web API
 
-`fly.toml` deploys the web API. It keeps one small machine running (`min_machines_running = 1`), so StreamElements and Nightbot never wait for a cold start. Set it to `0` to save money: the machine then stops when idle, and the first request after that takes about 1–2 seconds.
+The API is a single Node.js process (Node 18 or newer) with no dependencies beyond Node itself. You can run it anywhere that runs Node or Docker: a home server or Raspberry Pi, a small VPS, or a hosting platform.
 
-1. Install flyctl and log in:
-   ```bash
-   brew install flyctl
-   ```
-   ```bash
-   fly auth login
-   ```
-2. **Choose your own app name.** App names are unique across all of Fly.io, and `pokemon-translator-bot` is already taken. Edit the `app` line in `fly.toml` (and in `fly.bot.toml` if you use it), then create the app:
-   ```bash
-   fly apps create your-app
-   ```
-   You can also change `primary_region` to a region near you (`fly platform regions` lists them).
-3. Deploy:
-   ```bash
-   fly deploy
-   ```
-4. Add a key for each bot that will use it (see [API keys](#api-keys)), for example:
-   ```bash
-   scripts/api-key.sh add streamelements
-   ```
-5. Try it:
-   ```bash
-   curl -H "Authorization: Bearer $(scripts/api-key.sh show streamelements)" "https://your-app.fly.dev/translate?q=pikachu"
-   ```
+**With Node:**
+```bash
+npm install --omit=dev
+```
+```bash
+npm run start:api
+```
+
+**With Docker** (the image starts the chat bot by default, so give it the API command):
+```bash
+docker build -t pokemon-translator .
+```
+```bash
+docker run -d --restart unless-stopped -p 8080:8080 -e API_KEY_STREAMELEMENTS=… pokemon-translator node src/server.js
+```
+
+Settings, all environment variables:
+
+| Variable | What it does | Default |
+|---|---|---|
+| `PORT` | Port to listen on | `8080` |
+| `API_KEY_<CLIENT>` | One per client; see [API keys](#api-keys) | none (API open) |
+| `RATE_LIMIT_PER_MIN` | Requests per minute per key, or per IP without keys. `0` turns it off | `120` |
+| `TRUST_PROXY` | Set to `1` behind a reverse proxy or hosting platform, so rate limits use the visitor's IP from `X-Forwarded-For` instead of the proxy's | off |
+
+Chat bots fetch the API over the internet, so it needs a public HTTPS address. Most hosting platforms provide one. On your own server, put it behind a reverse proxy such as Caddy or nginx with a certificate, and set `TRUST_PROXY=1`.
+
+Chat bots expect a quick reply. If your host stops idle apps, the first request after a quiet period can be slow or time out, so keep it running if you can.
+
+**Hosting guides:** [Fly.io](docs/deploy-fly.md). Guides for other hosts are welcome as pull requests.
 
 ## Standalone Twitch bot
 
@@ -164,10 +154,7 @@ if (reply) client.say(channel, `@${tags['display-name']} ${reply}`);
 
 1. **Create a bot account** on Twitch, or use your own account.
 2. **Register an app** at <https://dev.twitch.tv/console> while logged in as the bot account. Use `http://localhost:3000` as the OAuth Redirect URL and choose the "Chat Bot" category. Note its **Client ID**, then click **New Secret** and note the **Client Secret**.
-3. **Get a refresh token** with the [Twitch CLI](https://dev.twitch.tv/docs/cli/):
-   ```bash
-   brew install twitchdev/twitch/twitch-cli
-   ```
+3. **Get a refresh token** with the [Twitch CLI](https://dev.twitch.tv/docs/cli/) ([install instructions](https://dev.twitch.tv/docs/cli/#installation)):
    ```bash
    twitch configure
    ```
@@ -190,34 +177,22 @@ if (reply) client.say(channel, `@${tags['display-name']} ${reply}`);
    The bot renews its own login token and saves it to `tokens.json` (git ignores this file).
 6. In your channel, type `/mod your_bot_account`. Twitch rate-limits messages from accounts that aren't mods more strictly.
 
-### Deploying the standalone bot to Fly.io
+### Running the bot 24/7
 
-`fly.bot.toml` runs the bot 24/7 as a background program with no website. The renewed token is saved on a 1 GB Fly volume (`/data`) so it survives restarts and deploys. Follow steps 1–2 of [Deploying the web API](#deploying-the-web-api-to-flyio), using `fly.bot.toml`, then:
+The bot needs no web address; it only connects out to Twitch. Run it anywhere that stays on, with Node or Docker:
 
-1. Create the volume for the token file, in your `primary_region`:
-   ```bash
-   fly volumes create bot_data --size 1 --region sjc
-   ```
-2. Set your Twitch settings as Fly secrets. Run this yourself so your secrets stay out of chat logs and shell history you share:
-   ```bash
-   fly secrets set TWITCH_USERNAME=your_bot_account TWITCH_CHANNELS=your_channel TWITCH_CLIENT_ID=xxx TWITCH_CLIENT_SECRET=xxx TWITCH_REFRESH_TOKEN=xxx
-   ```
-3. Deploy:
-   ```bash
-   fly deploy --config fly.bot.toml
-   ```
-4. Check that it connected:
-   ```bash
-   fly logs
-   ```
-   Look for `Refreshed Twitch token` and `Connected as …`.
-
-Run only one copy of the bot. Two copies would each reply to every command. The volume already limits it to one machine; `fly scale count 1` makes sure.
-
-If the logs say the refresh token is invalid or was revoked, get a new one (step 3 of Setup) and run `fly secrets set TWITCH_REFRESH_TOKEN=…`. Then delete the saved token so the new one is used:
 ```bash
-fly ssh console -C "rm /data/tokens.json"
+docker build -t pokemon-translator .
 ```
+```bash
+docker run -d --restart unless-stopped --env-file .env -e TOKEN_FILE=/data/tokens.json -v pokemon-bot-data:/data pokemon-translator
+```
+
+- **Keep `TOKEN_FILE` on persistent storage**, like the `/data` volume above. Twitch may issue a new refresh token each time the bot renews its login, and the bot saves it there. If that file is lost, the bot falls back to the refresh token in its settings, which may no longer work.
+- **Run only one copy.** Two copies would each reply to every command.
+- If the logs say the refresh token is invalid or was revoked, get a new one (step 3), update `TWITCH_REFRESH_TOKEN`, delete the saved token file, and restart.
+
+**Hosting guides:** [Fly.io](docs/deploy-fly.md#standalone-twitch-bot).
 
 ## Updating the name list
 
@@ -239,11 +214,11 @@ npm test
 - `src/server.js`: the web API (no dependencies beyond Node)
 - `src/bot.js`: the standalone Twitch chat bot (tmi.js), commands, and cooldowns
 - `src/auth.js`: renews the Twitch login token with the refresh token and saves it
-- `Dockerfile`, `fly.toml` (web API), `fly.bot.toml` (standalone bot): Fly.io deployment
+- `Dockerfile`: container image for the bot or the web API
+- `docs/deploy-fly.md`, `fly.toml`, `fly.bot.toml`, `scripts/api-key.sh`: optional Fly.io hosting guide, configs and key helper
 - `examples/js-bot-command.js`: adds `!poke` to an existing JavaScript bot via the web API
 - `data/pokemon.json`: `{ id, en, ja, romaji, trademark }` for each Pokémon
 - `scripts/build-data.py`: script that scrapes the Bulbapedia data
-- `scripts/api-key.sh`: adds, rotates and revokes web API keys on Fly.io
 
 ## Contributing
 

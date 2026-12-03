@@ -21,11 +21,10 @@ Anything that could expose or misuse a streamer's Twitch credentials, for exampl
 
 Replace just that client's key; the other clients keep working:
 
-```bash
-scripts/api-key.sh rotate <client>
-```
+1. Create a new key (for example `openssl rand -hex 24`) and set it as that client's `API_KEY_<CLIENT>` on your host, then restart the API. The old key stops working.
+2. Update the key wherever that client uses it.
 
-Then update the key wherever that client uses it.
+On Fly.io, `scripts/api-key.sh rotate <client>` does step 1 for you; see [docs/deploy-fly.md](docs/deploy-fly.md#managing-api-keys).
 
 ## If your own token leaked
 
@@ -33,7 +32,7 @@ If you committed or shared a real token or client secret by accident:
 
 1. In the [Twitch developer console](https://dev.twitch.tv/console), open your app and generate a new client secret.
 2. Revoke the bot's connection at <https://www.twitch.tv/settings/connections> (log in as the bot account).
-3. Get a new refresh token (see Setup in the README) and update `.env` or your Fly secrets.
-4. Delete `tokens.json` (or `/data/tokens.json` on Fly) so the old token isn't reused.
+3. Get a new refresh token (see Setup in the README) and update it wherever the bot reads its settings (`.env` or your host's secrets).
+4. Delete the saved token file (`tokens.json`, or whatever `TOKEN_FILE` points to) so the old token isn't reused.
 
 Removing the secret from git history isn't enough: assume anything that was pushed has been seen.

@@ -2,7 +2,7 @@
 // No dependencies (Node 18+ has fetch). Copy this function into your bot and call it from
 // your message handler. Set POKE_API_URL to your deployment and POKE_API_KEY to the key you
 // were given (keep the key out of your code and out of git, e.g. in your bot's .env file).
-const API_URL = process.env.POKE_API_URL || 'https://your-app.fly.dev/translate';
+const API_URL = process.env.POKE_API_URL || 'https://your-api.example.com/translate';
 const API_KEY = process.env.POKE_API_KEY || '';
 
 const COMMANDS = { '!poke': 'auto', '!pkmn': 'auto', '!jp': 'jp', '!en': 'en' };

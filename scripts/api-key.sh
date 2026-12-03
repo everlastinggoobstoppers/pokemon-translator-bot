@@ -5,29 +5,30 @@
 #   scripts/api-key.sh add <client>         Create a key for a new client
 #   scripts/api-key.sh rotate <client>      Replace a client's key (the old one stops working)
 #   scripts/api-key.sh revoke <client>      Remove a client's key
-#   scripts/api-key.sh show <client>        Print a client's key from 1Password
+#   scripts/api-key.sh show <client>        Print a saved key (needs --1password)
 #
 # Options (before the command):
 #   -a <app>          Fly app (default: the "app" line in fly.toml)
+#   --1password       Save new keys in 1Password instead of printing them (needs the `op` CLI)
 #   --vault <name>    1Password vault for saved keys (default: Private)
-#   --print           Don't use 1Password; print the new key once instead
 #
 # Each key is stored as its own Fly secret, API_KEY_<CLIENT>, so one client can be changed
-# or revoked without knowing the others. Fly never shows secret values again, so new keys
-# are saved in 1Password (needs the `op` CLI) or printed once with --print.
-# Client names: lowercase letters, digits and underscores, e.g. streamelements, collab_bot.
+# or revoked without knowing the others. Fly never shows secret values again, so add and
+# rotate print the new key once: copy it into your password manager or secret store.
+# Client names: lowercase letters, digits and underscores, e.g. streamelements, my_bot.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
 APP=$(sed -n 's/^app *= *"\(.*\)"/\1/p' fly.toml | head -1)
 VAULT=Private
-PRINT=0
+ONEPASSWORD=0
 
 while [ $# -gt 0 ]; do
   case "$1" in
     -a) APP="$2"; shift 2 ;;
     --vault) VAULT="$2"; shift 2 ;;
-    --print) PRINT=1; shift ;;
+    --1password) ONEPASSWORD=1; shift ;;
+    --print) shift ;; # old flag; printing is now the default
     *) break ;;
   esac
 done
@@ -44,7 +45,8 @@ command -v fly >/dev/null || die "flyctl is not installed (brew install flyctl)"
 
 secret_name() { echo "API_KEY_$(echo "$CLIENT" | tr '[:lower:]' '[:upper:]')"; }
 item_title() { echo "Pokémon translator API key - $CLIENT ($APP)"; }
-use_op() { [ "$PRINT" = 0 ] && command -v op >/dev/null; }
+use_op() { [ "$ONEPASSWORD" = 1 ]; }
+if use_op; then command -v op >/dev/null || die "--1password needs the 1Password CLI (op)"; fi
 
 set_key() {
   local key
@@ -57,15 +59,13 @@ set_key() {
         "credential=$key" "hostname=https://$APP.fly.dev/translate" >/dev/null
     fi
     echo "Saved the key in 1Password: \"$(item_title)\" (vault: $VAULT)."
-  elif [ "$PRINT" = 0 ]; then
-    die "the 1Password CLI (op) isn't installed; rerun with --print to show the key once instead"
   fi
   # Send the secret on stdin so it never appears in the process list or shell history.
   printf '%s=%s\n' "$(secret_name)" "$key" | fly secrets import -a "$APP"
   echo "Set $(secret_name) on $APP. The app restarts to pick it up."
-  if [ "$PRINT" = 1 ]; then
+  if ! use_op; then
     echo
-    echo "Key for $CLIENT (shown only now, store it somewhere safe):"
+    echo "Key for $CLIENT (shown only now; save it in your password manager or secret store):"
     echo "$key"
   fi
 }
@@ -99,7 +99,7 @@ case "$CMD" in
     ;;
   show)
     need_client
-    use_op || die "show needs the 1Password CLI (op)"
+    use_op || die "show only works for keys saved with --1password; otherwise look the key up where you stored it"
     op item get "$(item_title)" --vault "$VAULT" --fields credential --reveal
     ;;
   *)

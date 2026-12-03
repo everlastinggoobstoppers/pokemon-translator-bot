@@ -1,0 +1,57 @@
+require('dotenv').config();
+const tmi = require('tmi.js');
+const { translate, count } = require('./translator');
+
+const { TWITCH_USERNAME, TWITCH_OAUTH_TOKEN, TWITCH_CHANNELS } = process.env;
+if (!TWITCH_USERNAME || !TWITCH_OAUTH_TOKEN || !TWITCH_CHANNELS) {
+  console.error('Missing TWITCH_USERNAME, TWITCH_OAUTH_TOKEN or TWITCH_CHANNELS. Copy .env.example to .env and fill it in.');
+  process.exit(1);
+}
+const COOLDOWN_MS = Number(process.env.COOLDOWN_SECONDS || 3) * 1000;
+
+// Command → direction. !poke/!pkmn auto-detect; !jp always answers in Japanese; !en always in English.
+const COMMANDS = {
+  '!poke': 'auto', '!pkmn': 'auto', '!ポケモン': 'auto',
+  '!jp': 'jp', '!ja': 'jp', '!en': 'en', '!英語': 'en', '!日本語': 'jp',
+};
+
+const client = new tmi.Client({
+  options: { skipUpdatingEmotesets: true },
+  identity: { username: TWITCH_USERNAME, password: TWITCH_OAUTH_TOKEN },
+  channels: TWITCH_CHANNELS.split(',').map((c) => c.trim()).filter(Boolean),
+});
+
+const lastUsed = new Map(); // `${channel}:${user}` → timestamp
+
+client.on('message', (channel, tags, message, self) => {
+  if (self) return;
+  const text = message.trim().normalize('NFKC');
+  const [cmd, ...rest] = text.split(/\s+/);
+  const command = cmd.toLowerCase();
+
+  if (command === '!pokehelp') {
+    client.say(channel, `Pokémon EN⇄JP translator (${count} Pokémon): !poke <name>, !jp <name>, !en <名前>. Accepts English, カタカナ, ひらがな, romaji or dex number.`);
+    return;
+  }
+  const direction = COMMANDS[command];
+  if (!direction) return;
+
+  const user = tags.username;
+  const isMod = tags.mod || tags.badges?.broadcaster === '1';
+  const key = `${channel}:${user}`;
+  if (!isMod && Date.now() - (lastUsed.get(key) || 0) < COOLDOWN_MS) return;
+  lastUsed.set(key, Date.now());
+
+  const query = rest.join(' ');
+  if (!query) {
+    client.say(channel, `@${tags['display-name']} usage: ${cmd} <pokémon name>`);
+    return;
+  }
+  const result = translate(query, direction);
+  client.say(channel, result
+    ? `@${tags['display-name']} ${result}`
+    : `@${tags['display-name']} couldn't find a Pokémon called "${query.slice(0, 40)}" / 見つかりませんでした`);
+});
+
+client.on('connected', () => console.log(`Connected as ${TWITCH_USERNAME}, joined: ${TWITCH_CHANNELS}`));
+client.connect().catch((err) => { console.error('Failed to connect:', err); process.exit(1); });

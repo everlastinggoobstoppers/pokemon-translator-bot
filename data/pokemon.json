@@ -1,0 +1,7177 @@
+[
+ {
+  "id": 1,
+  "en": "Bulbasaur",
+  "ja": "フシギダネ",
+  "romaji": "Fushigidane",
+  "trademark": "Fushigidane"
+ },
+ {
+  "id": 2,
+  "en": "Ivysaur",
+  "ja": "フシギソウ",
+  "romaji": "Fushigisō",
+  "trademark": "Fushigisou"
+ },
+ {
+  "id": 3,
+  "en": "Venusaur",
+  "ja": "フシギバナ",
+  "romaji": "Fushigibana",
+  "trademark": "Fushigibana"
+ },
+ {
+  "id": 4,
+  "en": "Charmander",
+  "ja": "ヒトカゲ",
+  "romaji": "Hitokage",
+  "trademark": "Hitokage"
+ },
+ {
+  "id": 5,
+  "en": "Charmeleon",
+  "ja": "リザード",
+  "romaji": "Rizādo",
+  "trademark": "Lizardo"
+ },
+ {
+  "id": 6,
+  "en": "Charizard",
+  "ja": "リザードン",
+  "romaji": "Rizādon",
+  "trademark": "Lizardon"
+ },
+ {
+  "id": 7,
+  "en": "Squirtle",
+  "ja": "ゼニガメ",
+  "romaji": "Zenigame",
+  "trademark": "Zenigame"
+ },
+ {
+  "id": 8,
+  "en": "Wartortle",
+  "ja": "カメール",
+  "romaji": "Kamēru",
+  "trademark": "Kameil"
+ },
+ {
+  "id": 9,
+  "en": "Blastoise",
+  "ja": "カメックス",
+  "romaji": "Kamekkusu",
+  "trademark": "Kamex"
+ },
+ {
+  "id": 10,
+  "en": "Caterpie",
+  "ja": "キャタピー",
+  "romaji": "Kyatapī",
+  "trademark": "Caterpie"
+ },
+ {
+  "id": 11,
+  "en": "Metapod",
+  "ja": "トランセル",
+  "romaji": "Toranseru",
+  "trademark": "Transel"
+ },
+ {
+  "id": 12,
+  "en": "Butterfree",
+  "ja": "バタフリー",
+  "romaji": "Batafurī",
+  "trademark": "Butterfree"
+ },
+ {
+  "id": 13,
+  "en": "Weedle",
+  "ja": "ビードル",
+  "romaji": "Bīdoru",
+  "trademark": "Beedle"
+ },
+ {
+  "id": 14,
+  "en": "Kakuna",
+  "ja": "コクーン",
+  "romaji": "Kokūn",
+  "trademark": "Cocoon"
+ },
+ {
+  "id": 15,
+  "en": "Beedrill",
+  "ja": "スピアー",
+  "romaji": "Supiā",
+  "trademark": "Spear"
+ },
+ {
+  "id": 16,
+  "en": "Pidgey",
+  "ja": "ポッポ",
+  "romaji": "Poppo",
+  "trademark": "Poppo"
+ },
+ {
+  "id": 17,
+  "en": "Pidgeotto",
+  "ja": "ピジョン",
+  "romaji": "Pijon",
+  "trademark": "Pigeon"
+ },
+ {
+  "id": 18,
+  "en": "Pidgeot",
+  "ja": "ピジョット",
+  "romaji": "Pijotto",
+  "trademark": "Pigeot"
+ },
+ {
+  "id": 19,
+  "en": "Rattata",
+  "ja": "コラッタ",
+  "romaji": "Koratta",
+  "trademark": "Koratta"
+ },
+ {
+  "id": 20,
+  "en": "Raticate",
+  "ja": "ラッタ",
+  "romaji": "Ratta",
+  "trademark": "Ratta"
+ },
+ {
+  "id": 21,
+  "en": "Spearow",
+  "ja": "オニスズメ",
+  "romaji": "Onisuzume",
+  "trademark": "Onisuzume"
+ },
+ {
+  "id": 22,
+  "en": "Fearow",
+  "ja": "オニドリル",
+  "romaji": "Onidoriru",
+  "trademark": "Onidrill"
+ },
+ {
+  "id": 23,
+  "en": "Ekans",
+  "ja": "アーボ",
+  "romaji": "Ābo",
+  "trademark": "Arbo"
+ },
+ {
+  "id": 24,
+  "en": "Arbok",
+  "ja": "アーボック",
+  "romaji": "Ābokku",
+  "trademark": "Arbok"
+ },
+ {
+  "id": 25,
+  "en": "Pikachu",
+  "ja": "ピカチュウ",
+  "romaji": "Pikachū",
+  "trademark": "Pikachu"
+ },
+ {
+  "id": 26,
+  "en": "Raichu",
+  "ja": "ライチュウ",
+  "romaji": "Raichū",
+  "trademark": "Raichu"
+ },
+ {
+  "id": 27,
+  "en": "Sandshrew",
+  "ja": "サンド",
+  "romaji": "Sando",
+  "trademark": "Sand"
+ },
+ {
+  "id": 28,
+  "en": "Sandslash",
+  "ja": "サンドパン",
+  "romaji": "Sandopan",
+  "trademark": "Sandpan"
+ },
+ {
+  "id": 29,
+  "en": "Nidoran♀",
+  "ja": "ニドラン♀",
+  "romaji": "Nidoran Mesu",
+  "trademark": "Nidoran♀"
+ },
+ {
+  "id": 30,
+  "en": "Nidorina",
+  "ja": "ニドリーナ",
+  "romaji": "Nidorīna",
+  "trademark": "Nidorina"
+ },
+ {
+  "id": 31,
+  "en": "Nidoqueen",
+  "ja": "ニドクイン",
+  "romaji": "Nidokuin",
+  "trademark": "Nidoqueen"
+ },
+ {
+  "id": 32,
+  "en": "Nidoran♂",
+  "ja": "ニドラン♂",
+  "romaji": "Nidoran Osu",
+  "trademark": "Nidoran♂"
+ },
+ {
+  "id": 33,
+  "en": "Nidorino",
+  "ja": "ニドリーノ",
+  "romaji": "Nidorīno",
+  "trademark": "Nidorino"
+ },
+ {
+  "id": 34,
+  "en": "Nidoking",
+  "ja": "ニドキング",
+  "romaji": "Nidokingu",
+  "trademark": "Nidoking"
+ },
+ {
+  "id": 35,
+  "en": "Clefairy",
+  "ja": "ピッピ",
+  "romaji": "Pippi",
+  "trademark": "Pippi"
+ },
+ {
+  "id": 36,
+  "en": "Clefable",
+  "ja": "ピクシー",
+  "romaji": "Pikushī",
+  "trademark": "Pixy"
+ },
+ {
+  "id": 37,
+  "en": "Vulpix",
+  "ja": "ロコン",
+  "romaji": "Rokon",
+  "trademark": "Rokon"
+ },
+ {
+  "id": 38,
+  "en": "Ninetales",
+  "ja": "キュウコン",
+  "romaji": "Kyūkon",
+  "trademark": "Kyukon"
+ },
+ {
+  "id": 39,
+  "en": "Jigglypuff",
+  "ja": "プリン",
+  "romaji": "Purin",
+  "trademark": "Purin"
+ },
+ {
+  "id": 40,
+  "en": "Wigglytuff",
+  "ja": "プクリン",
+  "romaji": "Pukurin",
+  "trademark": "Pukurin"
+ },
+ {
+  "id": 41,
+  "en": "Zubat",
+  "ja": "ズバット",
+  "romaji": "Zubatto",
+  "trademark": "Zubat"
+ },
+ {
+  "id": 42,
+  "en": "Golbat",
+  "ja": "ゴルバット",
+  "romaji": "Gorubatto",
+  "trademark": "Golbat"
+ },
+ {
+  "id": 43,
+  "en": "Oddish",
+  "ja": "ナゾノクサ",
+  "romaji": "Nazonokusa",
+  "trademark": "Nazonokusa"
+ },
+ {
+  "id": 44,
+  "en": "Gloom",
+  "ja": "クサイハナ",
+  "romaji": "Kusaihana",
+  "trademark": "Kusaihana"
+ },
+ {
+  "id": 45,
+  "en": "Vileplume",
+  "ja": "ラフレシア",
+  "romaji": "Rafureshia",
+  "trademark": "Ruffresia"
+ },
+ {
+  "id": 46,
+  "en": "Paras",
+  "ja": "パラス",
+  "romaji": "Parasu",
+  "trademark": "Paras"
+ },
+ {
+  "id": 47,
+  "en": "Parasect",
+  "ja": "パラセクト",
+  "romaji": "Parasekuto",
+  "trademark": "Parasect"
+ },
+ {
+  "id": 48,
+  "en": "Venonat",
+  "ja": "コンパン",
+  "romaji": "Konpan",
+  "trademark": "Kongpang"
+ },
+ {
+  "id": 49,
+  "en": "Venomoth",
+  "ja": "モルフォン",
+  "romaji": "Morufon",
+  "trademark": "Morphon"
+ },
+ {
+  "id": 50,
+  "en": "Diglett",
+  "ja": "ディグダ",
+  "romaji": "Diguda",
+  "trademark": "Digda"
+ },
+ {
+  "id": 51,
+  "en": "Dugtrio",
+  "ja": "ダグトリオ",
+  "romaji": "Dagutorio",
+  "trademark": "Dugtrio"
+ },
+ {
+  "id": 52,
+  "en": "Meowth",
+  "ja": "ニャース",
+  "romaji": "Nyāsu",
+  "trademark": "Nyarth"
+ },
+ {
+  "id": 53,
+  "en": "Persian",
+  "ja": "ペルシアン",
+  "romaji": "Perushian",
+  "trademark": "Persian"
+ },
+ {
+  "id": 54,
+  "en": "Psyduck",
+  "ja": "コダック",
+  "romaji": "Kodakku",
+  "trademark": "Koduck"
+ },
+ {
+  "id": 55,
+  "en": "Golduck",
+  "ja": "ゴルダック",
+  "romaji": "Gorudakku",
+  "trademark": "Golduck"
+ },
+ {
+  "id": 56,
+  "en": "Mankey",
+  "ja": "マンキー",
+  "romaji": "Mankī",
+  "trademark": "Mankey"
+ },
+ {
+  "id": 57,
+  "en": "Primeape",
+  "ja": "オコリザル",
+  "romaji": "Okorizaru",
+  "trademark": "Okorizaru"
+ },
+ {
+  "id": 58,
+  "en": "Growlithe",
+  "ja": "ガーディ",
+  "romaji": "Gādi",
+  "trademark": "Gardie"
+ },
+ {
+  "id": 59,
+  "en": "Arcanine",
+  "ja": "ウインディ",
+  "romaji": "Uindi",
+  "trademark": "Windie"
+ },
+ {
+  "id": 60,
+  "en": "Poliwag",
+  "ja": "ニョロモ",
+  "romaji": "Nyoromo",
+  "trademark": "Nyoromo"
+ },
+ {
+  "id": 61,
+  "en": "Poliwhirl",
+  "ja": "ニョロゾ",
+  "romaji": "Nyorozo",
+  "trademark": "Nyorozo"
+ },
+ {
+  "id": 62,
+  "en": "Poliwrath",
+  "ja": "ニョロボン",
+  "romaji": "Nyorobon",
+  "trademark": "Nyorobon"
+ },
+ {
+  "id": 63,
+  "en": "Abra",
+  "ja": "ケーシィ",
+  "romaji": "Kēshī",
+  "trademark": "Casey"
+ },
+ {
+  "id": 64,
+  "en": "Kadabra",
+  "ja": "ユンゲラー",
+  "romaji": "Yungerā",
+  "trademark": "Yungerer"
+ },
+ {
+  "id": 65,
+  "en": "Alakazam",
+  "ja": "フーディン",
+  "romaji": "Fūdin",
+  "trademark": "Foodin"
+ },
+ {
+  "id": 66,
+  "en": "Machop",
+  "ja": "ワンリキー",
+  "romaji": "Wanrikī",
+  "trademark": "Wanriky"
+ },
+ {
+  "id": 67,
+  "en": "Machoke",
+  "ja": "ゴーリキー",
+  "romaji": "Gōrikī",
+  "trademark": "Goriky"
+ },
+ {
+  "id": 68,
+  "en": "Machamp",
+  "ja": "カイリキー",
+  "romaji": "Kairikī",
+  "trademark": "Kairiky"
+ },
+ {
+  "id": 69,
+  "en": "Bellsprout",
+  "ja": "マダツボミ",
+  "romaji": "Madatsubomi",
+  "trademark": "Madatsubomi"
+ },
+ {
+  "id": 70,
+  "en": "Weepinbell",
+  "ja": "ウツドン",
+  "romaji": "Utsudon",
+  "trademark": "Utsudon"
+ },
+ {
+  "id": 71,
+  "en": "Victreebel",
+  "ja": "ウツボット",
+  "romaji": "Utsubotto",
+  "trademark": "Utsubot"
+ },
+ {
+  "id": 72,
+  "en": "Tentacool",
+  "ja": "メノクラゲ",
+  "romaji": "Menokurage",
+  "trademark": "Menokurage"
+ },
+ {
+  "id": 73,
+  "en": "Tentacruel",
+  "ja": "ドククラゲ",
+  "romaji": "Dokukurage",
+  "trademark": "Dokukurage"
+ },
+ {
+  "id": 74,
+  "en": "Geodude",
+  "ja": "イシツブテ",
+  "romaji": "Ishitsubute",
+  "trademark": "Isitsubute"
+ },
+ {
+  "id": 75,
+  "en": "Graveler",
+  "ja": "ゴローン",
+  "romaji": "Gorōn",
+  "trademark": "Golone"
+ },
+ {
+  "id": 76,
+  "en": "Golem",
+  "ja": "ゴローニャ",
+  "romaji": "Gorōnya",
+  "trademark": "Golonya"
+ },
+ {
+  "id": 77,
+  "en": "Ponyta",
+  "ja": "ポニータ",
+  "romaji": "Ponīta",
+  "trademark": "Ponyta"
+ },
+ {
+  "id": 78,
+  "en": "Rapidash",
+  "ja": "ギャロップ",
+  "romaji": "Gyaroppu",
+  "trademark": "Gallop"
+ },
+ {
+  "id": 79,
+  "en": "Slowpoke",
+  "ja": "ヤドン",
+  "romaji": "Yadon",
+  "trademark": "Yadon"
+ },
+ {
+  "id": 80,
+  "en": "Slowbro",
+  "ja": "ヤドラン",
+  "romaji": "Yadoran",
+  "trademark": "Yadoran"
+ },
+ {
+  "id": 81,
+  "en": "Magnemite",
+  "ja": "コイル",
+  "romaji": "Koiru",
+  "trademark": "Coil"
+ },
+ {
+  "id": 82,
+  "en": "Magneton",
+  "ja": "レアコイル",
+  "romaji": "Reakoiru",
+  "trademark": "Rarecoil"
+ },
+ {
+  "id": 83,
+  "en": "Farfetch'd",
+  "ja": "カモネギ",
+  "romaji": "Kamonegi",
+  "trademark": "Kamonegi"
+ },
+ {
+  "id": 84,
+  "en": "Doduo",
+  "ja": "ドードー",
+  "romaji": "Dōdō",
+  "trademark": "Dodo"
+ },
+ {
+  "id": 85,
+  "en": "Dodrio",
+  "ja": "ドードリオ",
+  "romaji": "Dōdorio",
+  "trademark": "Dodorio"
+ },
+ {
+  "id": 86,
+  "en": "Seel",
+  "ja": "パウワウ",
+  "romaji": "Pauwau",
+  "trademark": "Pawou"
+ },
+ {
+  "id": 87,
+  "en": "Dewgong",
+  "ja": "ジュゴン",
+  "romaji": "Jugon",
+  "trademark": "Jugon"
+ },
+ {
+  "id": 88,
+  "en": "Grimer",
+  "ja": "ベトベター",
+  "romaji": "Betobetā",
+  "trademark": "Betbeter"
+ },
+ {
+  "id": 89,
+  "en": "Muk",
+  "ja": "ベトベトン",
+  "romaji": "Betobeton",
+  "trademark": "Betbeton"
+ },
+ {
+  "id": 90,
+  "en": "Shellder",
+  "ja": "シェルダー",
+  "romaji": "Sherudā",
+  "trademark": "Shellder"
+ },
+ {
+  "id": 91,
+  "en": "Cloyster",
+  "ja": "パルシェン",
+  "romaji": "Parushen",
+  "trademark": "Parshen"
+ },
+ {
+  "id": 92,
+  "en": "Gastly",
+  "ja": "ゴース",
+  "romaji": "Gōsu",
+  "trademark": "Ghos"
+ },
+ {
+  "id": 93,
+  "en": "Haunter",
+  "ja": "ゴースト",
+  "romaji": "Gōsuto",
+  "trademark": "Ghost"
+ },
+ {
+  "id": 94,
+  "en": "Gengar",
+  "ja": "ゲンガー",
+  "romaji": "Gengā",
+  "trademark": "Gangar"
+ },
+ {
+  "id": 95,
+  "en": "Onix",
+  "ja": "イワーク",
+  "romaji": "Iwāku",
+  "trademark": "Iwark"
+ },
+ {
+  "id": 96,
+  "en": "Drowzee",
+  "ja": "スリープ",
+  "romaji": "Surīpu",
+  "trademark": "Sleepe"
+ },
+ {
+  "id": 97,
+  "en": "Hypno",
+  "ja": "スリーパー",
+  "romaji": "Surīpā",
+  "trademark": "Sleeper"
+ },
+ {
+  "id": 98,
+  "en": "Krabby",
+  "ja": "クラブ",
+  "romaji": "Kurabu",
+  "trademark": "Crab"
+ },
+ {
+  "id": 99,
+  "en": "Kingler",
+  "ja": "キングラー",
+  "romaji": "Kingurā",
+  "trademark": "Kingler"
+ },
+ {
+  "id": 100,
+  "en": "Voltorb",
+  "ja": "ビリリダマ",
+  "romaji": "Biriridama",
+  "trademark": "Biriridama"
+ },
+ {
+  "id": 101,
+  "en": "Electrode",
+  "ja": "マルマイン",
+  "romaji": "Marumain",
+  "trademark": "Marumine"
+ },
+ {
+  "id": 102,
+  "en": "Exeggcute",
+  "ja": "タマタマ",
+  "romaji": "Tamatama",
+  "trademark": "Tamatama"
+ },
+ {
+  "id": 103,
+  "en": "Exeggutor",
+  "ja": "ナッシー",
+  "romaji": "Nasshī",
+  "trademark": "Nassy"
+ },
+ {
+  "id": 104,
+  "en": "Cubone",
+  "ja": "カラカラ",
+  "romaji": "Karakara",
+  "trademark": "Karakara"
+ },
+ {
+  "id": 105,
+  "en": "Marowak",
+  "ja": "ガラガラ",
+  "romaji": "Garagara",
+  "trademark": "Garagara"
+ },
+ {
+  "id": 106,
+  "en": "Hitmonlee",
+  "ja": "サワムラー",
+  "romaji": "Sawamurā",
+  "trademark": "Sawamular"
+ },
+ {
+  "id": 107,
+  "en": "Hitmonchan",
+  "ja": "エビワラー",
+  "romaji": "Ebiwarā",
+  "trademark": "Ebiwalar"
+ },
+ {
+  "id": 108,
+  "en": "Lickitung",
+  "ja": "ベロリンガ",
+  "romaji": "Beroringa",
+  "trademark": "Beroringa"
+ },
+ {
+  "id": 109,
+  "en": "Koffing",
+  "ja": "ドガース",
+  "romaji": "Dogāsu",
+  "trademark": "Dogars"
+ },
+ {
+  "id": 110,
+  "en": "Weezing",
+  "ja": "マタドガス",
+  "romaji": "Matadogasu",
+  "trademark": "Matadogas"
+ },
+ {
+  "id": 111,
+  "en": "Rhyhorn",
+  "ja": "サイホーン",
+  "romaji": "Saihōn",
+  "trademark": "Sihorn"
+ },
+ {
+  "id": 112,
+  "en": "Rhydon",
+  "ja": "サイドン",
+  "romaji": "Saidon",
+  "trademark": "Sidon"
+ },
+ {
+  "id": 113,
+  "en": "Chansey",
+  "ja": "ラッキー",
+  "romaji": "Rakkī",
+  "trademark": "Lucky"
+ },
+ {
+  "id": 114,
+  "en": "Tangela",
+  "ja": "モンジャラ",
+  "romaji": "Monjara",
+  "trademark": "Monjara"
+ },
+ {
+  "id": 115,
+  "en": "Kangaskhan",
+  "ja": "ガルーラ",
+  "romaji": "Garūra",
+  "trademark": "Garura"
+ },
+ {
+  "id": 116,
+  "en": "Horsea",
+  "ja": "タッツー",
+  "romaji": "Tattsū",
+  "trademark": "Tattu"
+ },
+ {
+  "id": 117,
+  "en": "Seadra",
+  "ja": "シードラ",
+  "romaji": "Shīdora",
+  "trademark": "Seadra"
+ },
+ {
+  "id": 118,
+  "en": "Goldeen",
+  "ja": "トサキント",
+  "romaji": "Tosakinto",
+  "trademark": "Tosakinto"
+ },
+ {
+  "id": 119,
+  "en": "Seaking",
+  "ja": "アズマオウ",
+  "romaji": "Azumaō",
+  "trademark": "Azumao"
+ },
+ {
+  "id": 120,
+  "en": "Staryu",
+  "ja": "ヒトデマン",
+  "romaji": "Hitodeman",
+  "trademark": "Hitodeman"
+ },
+ {
+  "id": 121,
+  "en": "Starmie",
+  "ja": "スターミー",
+  "romaji": "Sutāmī",
+  "trademark": "Starmie"
+ },
+ {
+  "id": 122,
+  "en": "Mr. Mime",
+  "ja": "バリヤード",
+  "romaji": "Bariyādo",
+  "trademark": "Barrierd"
+ },
+ {
+  "id": 123,
+  "en": "Scyther",
+  "ja": "ストライク",
+  "romaji": "Sutoraiku",
+  "trademark": "Strike"
+ },
+ {
+  "id": 124,
+  "en": "Jynx",
+  "ja": "ルージュラ",
+  "romaji": "Rūjura",
+  "trademark": "Rougela"
+ },
+ {
+  "id": 125,
+  "en": "Electabuzz",
+  "ja": "エレブー",
+  "romaji": "Erebū",
+  "trademark": "Eleboo"
+ },
+ {
+  "id": 126,
+  "en": "Magmar",
+  "ja": "ブーバー",
+  "romaji": "Būbā",
+  "trademark": "Boober"
+ },
+ {
+  "id": 127,
+  "en": "Pinsir",
+  "ja": "カイロス",
+  "romaji": "Kairosu",
+  "trademark": "Kailios"
+ },
+ {
+  "id": 128,
+  "en": "Tauros",
+  "ja": "ケンタロス",
+  "romaji": "Kentarosu",
+  "trademark": "Kentauros"
+ },
+ {
+  "id": 129,
+  "en": "Magikarp",
+  "ja": "コイキング",
+  "romaji": "Koikingu",
+  "trademark": "Koiking"
+ },
+ {
+  "id": 130,
+  "en": "Gyarados",
+  "ja": "ギャラドス",
+  "romaji": "Gyaradosu",
+  "trademark": "Gyarados"
+ },
+ {
+  "id": 131,
+  "en": "Lapras",
+  "ja": "ラプラス",
+  "romaji": "Rapurasu",
+  "trademark": "Laplace"
+ },
+ {
+  "id": 132,
+  "en": "Ditto",
+  "ja": "メタモン",
+  "romaji": "Metamon",
+  "trademark": "Metamon"
+ },
+ {
+  "id": 133,
+  "en": "Eevee",
+  "ja": "イーブイ",
+  "romaji": "Ībui",
+  "trademark": "Eievui"
+ },
+ {
+  "id": 134,
+  "en": "Vaporeon",
+  "ja": "シャワーズ",
+  "romaji": "Shawāzu",
+  "trademark": "Showers"
+ },
+ {
+  "id": 135,
+  "en": "Jolteon",
+  "ja": "サンダース",
+  "romaji": "Sandāsu",
+  "trademark": "Thunders"
+ },
+ {
+  "id": 136,
+  "en": "Flareon",
+  "ja": "ブースター",
+  "romaji": "Būsutā",
+  "trademark": "Booster"
+ },
+ {
+  "id": 137,
+  "en": "Porygon",
+  "ja": "ポリゴン",
+  "romaji": "Porigon",
+  "trademark": "Porygon"
+ },
+ {
+  "id": 138,
+  "en": "Omanyte",
+  "ja": "オムナイト",
+  "romaji": "Omunaito",
+  "trademark": "Omnite"
+ },
+ {
+  "id": 139,
+  "en": "Omastar",
+  "ja": "オムスター",
+  "romaji": "Omusutā",
+  "trademark": "Omstar"
+ },
+ {
+  "id": 140,
+  "en": "Kabuto",
+  "ja": "カブト",
+  "romaji": "Kabuto",
+  "trademark": "Kabuto"
+ },
+ {
+  "id": 141,
+  "en": "Kabutops",
+  "ja": "カブトプス",
+  "romaji": "Kabutopusu",
+  "trademark": "Kabutops"
+ },
+ {
+  "id": 142,
+  "en": "Aerodactyl",
+  "ja": "プテラ",
+  "romaji": "Putera",
+  "trademark": "Ptera"
+ },
+ {
+  "id": 143,
+  "en": "Snorlax",
+  "ja": "カビゴン",
+  "romaji": "Kabigon",
+  "trademark": "Kabigon"
+ },
+ {
+  "id": 144,
+  "en": "Articuno",
+  "ja": "フリーザー",
+  "romaji": "Furīzā",
+  "trademark": "Freezer"
+ },
+ {
+  "id": 145,
+  "en": "Zapdos",
+  "ja": "サンダー",
+  "romaji": "Sandā",
+  "trademark": "Thunder"
+ },
+ {
+  "id": 146,
+  "en": "Moltres",
+  "ja": "ファイヤー",
+  "romaji": "Faiyā",
+  "trademark": "Fire"
+ },
+ {
+  "id": 147,
+  "en": "Dratini",
+  "ja": "ミニリュウ",
+  "romaji": "Miniryū",
+  "trademark": "Miniryu"
+ },
+ {
+  "id": 148,
+  "en": "Dragonair",
+  "ja": "ハクリュー",
+  "romaji": "Hakuryū",
+  "trademark": "Hakuryu"
+ },
+ {
+  "id": 149,
+  "en": "Dragonite",
+  "ja": "カイリュー",
+  "romaji": "Kairyū",
+  "trademark": "Kairyu"
+ },
+ {
+  "id": 150,
+  "en": "Mewtwo",
+  "ja": "ミュウツー",
+  "romaji": "Myūtsū",
+  "trademark": "Mewtwo"
+ },
+ {
+  "id": 151,
+  "en": "Mew",
+  "ja": "ミュウ",
+  "romaji": "Myū",
+  "trademark": "Mew"
+ },
+ {
+  "id": 152,
+  "en": "Chikorita",
+  "ja": "チコリータ",
+  "romaji": "Chikorīta",
+  "trademark": "Chicorita"
+ },
+ {
+  "id": 153,
+  "en": "Bayleef",
+  "ja": "ベイリーフ",
+  "romaji": "Beirīfu",
+  "trademark": "Bayleaf"
+ },
+ {
+  "id": 154,
+  "en": "Meganium",
+  "ja": "メガニウム",
+  "romaji": "Meganiumu",
+  "trademark": "Meganium"
+ },
+ {
+  "id": 155,
+  "en": "Cyndaquil",
+  "ja": "ヒノアラシ",
+  "romaji": "Hinoarashi",
+  "trademark": "Hinoarashi"
+ },
+ {
+  "id": 156,
+  "en": "Quilava",
+  "ja": "マグマラシ",
+  "romaji": "Magumarashi",
+  "trademark": "Magmarashi"
+ },
+ {
+  "id": 157,
+  "en": "Typhlosion",
+  "ja": "バクフーン",
+  "romaji": "Bakufūn",
+  "trademark": "Bakphoon"
+ },
+ {
+  "id": 158,
+  "en": "Totodile",
+  "ja": "ワニノコ",
+  "romaji": "Waninoko",
+  "trademark": "Waninoko"
+ },
+ {
+  "id": 159,
+  "en": "Croconaw",
+  "ja": "アリゲイツ",
+  "romaji": "Arigeitsu",
+  "trademark": "Alligates"
+ },
+ {
+  "id": 160,
+  "en": "Feraligatr",
+  "ja": "オーダイル",
+  "romaji": "Ōdairu",
+  "trademark": "Ordile"
+ },
+ {
+  "id": 161,
+  "en": "Sentret",
+  "ja": "オタチ",
+  "romaji": "Otachi",
+  "trademark": "Otachi"
+ },
+ {
+  "id": 162,
+  "en": "Furret",
+  "ja": "オオタチ",
+  "romaji": "Ōtachi",
+  "trademark": "Ootachi"
+ },
+ {
+  "id": 163,
+  "en": "Hoothoot",
+  "ja": "ホーホー",
+  "romaji": "Hōhō",
+  "trademark": "Hoho"
+ },
+ {
+  "id": 164,
+  "en": "Noctowl",
+  "ja": "ヨルノズク",
+  "romaji": "Yorunozuku",
+  "trademark": "Yorunozuku"
+ },
+ {
+  "id": 165,
+  "en": "Ledyba",
+  "ja": "レディバ",
+  "romaji": "Rediba",
+  "trademark": "Rediba"
+ },
+ {
+  "id": 166,
+  "en": "Ledian",
+  "ja": "レディアン",
+  "romaji": "Redian",
+  "trademark": "Redian"
+ },
+ {
+  "id": 167,
+  "en": "Spinarak",
+  "ja": "イトマル",
+  "romaji": "Itomaru",
+  "trademark": "Itomaru"
+ },
+ {
+  "id": 168,
+  "en": "Ariados",
+  "ja": "アリアドス",
+  "romaji": "Ariadosu",
+  "trademark": "Ariados"
+ },
+ {
+  "id": 169,
+  "en": "Crobat",
+  "ja": "クロバット",
+  "romaji": "Kurobatto",
+  "trademark": "Crobat"
+ },
+ {
+  "id": 170,
+  "en": "Chinchou",
+  "ja": "チョンチー",
+  "romaji": "Chonchī",
+  "trademark": "Chonchie"
+ },
+ {
+  "id": 171,
+  "en": "Lanturn",
+  "ja": "ランターン",
+  "romaji": "Rantān",
+  "trademark": "Lantern"
+ },
+ {
+  "id": 172,
+  "en": "Pichu",
+  "ja": "ピチュー",
+  "romaji": "Pichū",
+  "trademark": "Pichu"
+ },
+ {
+  "id": 173,
+  "en": "Cleffa",
+  "ja": "ピィ",
+  "romaji": "Pī",
+  "trademark": "Py"
+ },
+ {
+  "id": 174,
+  "en": "Igglybuff",
+  "ja": "ププリン",
+  "romaji": "Pupurin",
+  "trademark": "Pupurin"
+ },
+ {
+  "id": 175,
+  "en": "Togepi",
+  "ja": "トゲピー",
+  "romaji": "Togepī",
+  "trademark": "Togepy"
+ },
+ {
+  "id": 176,
+  "en": "Togetic",
+  "ja": "トゲチック",
+  "romaji": "Togechikku",
+  "trademark": "Togechick"
+ },
+ {
+  "id": 177,
+  "en": "Natu",
+  "ja": "ネイティ",
+  "romaji": "Neiti",
+  "trademark": "Naty"
+ },
+ {
+  "id": 178,
+  "en": "Xatu",
+  "ja": "ネイティオ",
+  "romaji": "Neitio",
+  "trademark": "Natio"
+ },
+ {
+  "id": 179,
+  "en": "Mareep",
+  "ja": "メリープ",
+  "romaji": "Merīpu",
+  "trademark": "Merriep"
+ },
+ {
+  "id": 180,
+  "en": "Flaaffy",
+  "ja": "モココ",
+  "romaji": "Mokoko",
+  "trademark": "Mokoko"
+ },
+ {
+  "id": 181,
+  "en": "Ampharos",
+  "ja": "デンリュウ",
+  "romaji": "Denryū",
+  "trademark": "Denryu"
+ },
+ {
+  "id": 182,
+  "en": "Bellossom",
+  "ja": "キレイハナ",
+  "romaji": "Kireihana",
+  "trademark": "Kireihana"
+ },
+ {
+  "id": 183,
+  "en": "Marill",
+  "ja": "マリル",
+  "romaji": "Mariru",
+  "trademark": "Maril"
+ },
+ {
+  "id": 184,
+  "en": "Azumarill",
+  "ja": "マリルリ",
+  "romaji": "Mariruri",
+  "trademark": "Marilli"
+ },
+ {
+  "id": 185,
+  "en": "Sudowoodo",
+  "ja": "ウソッキー",
+  "romaji": "Usokkī",
+  "trademark": "Usokkie"
+ },
+ {
+  "id": 186,
+  "en": "Politoed",
+  "ja": "ニョロトノ",
+  "romaji": "Nyorotono",
+  "trademark": "Nyorotono"
+ },
+ {
+  "id": 187,
+  "en": "Hoppip",
+  "ja": "ハネッコ",
+  "romaji": "Hanekko",
+  "trademark": "Hanecco"
+ },
+ {
+  "id": 188,
+  "en": "Skiploom",
+  "ja": "ポポッコ",
+  "romaji": "Popokko",
+  "trademark": "Popocco"
+ },
+ {
+  "id": 189,
+  "en": "Jumpluff",
+  "ja": "ワタッコ",
+  "romaji": "Watakko",
+  "trademark": "Watacco"
+ },
+ {
+  "id": 190,
+  "en": "Aipom",
+  "ja": "エイパム",
+  "romaji": "Eipamu",
+  "trademark": "Eipam"
+ },
+ {
+  "id": 191,
+  "en": "Sunkern",
+  "ja": "ヒマナッツ",
+  "romaji": "Himanattsu",
+  "trademark": "Himanuts"
+ },
+ {
+  "id": 192,
+  "en": "Sunflora",
+  "ja": "キマワリ",
+  "romaji": "Kimawari",
+  "trademark": "Kimawari"
+ },
+ {
+  "id": 193,
+  "en": "Yanma",
+  "ja": "ヤンヤンマ",
+  "romaji": "Yan'yanma",
+  "trademark": "Yanyanma"
+ },
+ {
+  "id": 194,
+  "en": "Wooper",
+  "ja": "ウパー",
+  "romaji": "Upā",
+  "trademark": "Upah"
+ },
+ {
+  "id": 195,
+  "en": "Quagsire",
+  "ja": "ヌオー",
+  "romaji": "Nuō",
+  "trademark": "Nuoh"
+ },
+ {
+  "id": 196,
+  "en": "Espeon",
+  "ja": "エーフィ",
+  "romaji": "Ēfi",
+  "trademark": "Eifie"
+ },
+ {
+  "id": 197,
+  "en": "Umbreon",
+  "ja": "ブラッキー",
+  "romaji": "Burakkī",
+  "trademark": "Bracky"
+ },
+ {
+  "id": 198,
+  "en": "Murkrow",
+  "ja": "ヤミカラス",
+  "romaji": "Yamikarasu",
+  "trademark": "Yamikarasu"
+ },
+ {
+  "id": 199,
+  "en": "Slowking",
+  "ja": "ヤドキング",
+  "romaji": "Yadokingu",
+  "trademark": "Yadoking"
+ },
+ {
+  "id": 200,
+  "en": "Misdreavus",
+  "ja": "ムウマ",
+  "romaji": "Mūma",
+  "trademark": "Muma"
+ },
+ {
+  "id": 201,
+  "en": "Unown",
+  "ja": "アンノーン",
+  "romaji": "Annōn",
+  "trademark": "Unknown"
+ },
+ {
+  "id": 202,
+  "en": "Wobbuffet",
+  "ja": "ソーナンス",
+  "romaji": "Sōnansu",
+  "trademark": "Sonans"
+ },
+ {
+  "id": 203,
+  "en": "Girafarig",
+  "ja": "キリンリキ",
+  "romaji": "Kirinriki",
+  "trademark": "Kirinriki"
+ },
+ {
+  "id": 204,
+  "en": "Pineco",
+  "ja": "クヌギダマ",
+  "romaji": "Kunugidama",
+  "trademark": "Kunugidama"
+ },
+ {
+  "id": 205,
+  "en": "Forretress",
+  "ja": "フォレトス",
+  "romaji": "Foretosu",
+  "trademark": "Foretos"
+ },
+ {
+  "id": 206,
+  "en": "Dunsparce",
+  "ja": "ノコッチ",
+  "romaji": "Nokotchi",
+  "trademark": "Nokocchi"
+ },
+ {
+  "id": 207,
+  "en": "Gligar",
+  "ja": "グライガー",
+  "romaji": "Guraigā",
+  "trademark": "Gliger"
+ },
+ {
+  "id": 208,
+  "en": "Steelix",
+  "ja": "ハガネール",
+  "romaji": "Haganēru",
+  "trademark": "Haganeil"
+ },
+ {
+  "id": 209,
+  "en": "Snubbull",
+  "ja": "ブルー",
+  "romaji": "Burū",
+  "trademark": "Bulu"
+ },
+ {
+  "id": 210,
+  "en": "Granbull",
+  "ja": "グランブル",
+  "romaji": "Guranburu",
+  "trademark": "Granbulu"
+ },
+ {
+  "id": 211,
+  "en": "Qwilfish",
+  "ja": "ハリーセン",
+  "romaji": "Harīsen",
+  "trademark": "Harysen"
+ },
+ {
+  "id": 212,
+  "en": "Scizor",
+  "ja": "ハッサム",
+  "romaji": "Hassamu",
+  "trademark": "Hassam"
+ },
+ {
+  "id": 213,
+  "en": "Shuckle",
+  "ja": "ツボツボ",
+  "romaji": "Tsubotsubo",
+  "trademark": "Tsubotsubo"
+ },
+ {
+  "id": 214,
+  "en": "Heracross",
+  "ja": "ヘラクロス",
+  "romaji": "Herakurosu",
+  "trademark": "Heracros"
+ },
+ {
+  "id": 215,
+  "en": "Sneasel",
+  "ja": "ニューラ",
+  "romaji": "Nyūra",
+  "trademark": "Nyula"
+ },
+ {
+  "id": 216,
+  "en": "Teddiursa",
+  "ja": "ヒメグマ",
+  "romaji": "Himeguma",
+  "trademark": "Himeguma"
+ },
+ {
+  "id": 217,
+  "en": "Ursaring",
+  "ja": "リングマ",
+  "romaji": "Ringuma",
+  "trademark": "Ringuma"
+ },
+ {
+  "id": 218,
+  "en": "Slugma",
+  "ja": "マグマッグ",
+  "romaji": "Magumaggu",
+  "trademark": "Magmag"
+ },
+ {
+  "id": 219,
+  "en": "Magcargo",
+  "ja": "マグカルゴ",
+  "romaji": "Magukarugo",
+  "trademark": "Magcargot"
+ },
+ {
+  "id": 220,
+  "en": "Swinub",
+  "ja": "ウリムー",
+  "romaji": "Urimū",
+  "trademark": "Urimoo"
+ },
+ {
+  "id": 221,
+  "en": "Piloswine",
+  "ja": "イノムー",
+  "romaji": "Inomū",
+  "trademark": "Inomoo"
+ },
+ {
+  "id": 222,
+  "en": "Corsola",
+  "ja": "サニーゴ",
+  "romaji": "Sanīgo",
+  "trademark": "Sunnygo"
+ },
+ {
+  "id": 223,
+  "en": "Remoraid",
+  "ja": "テッポウオ",
+  "romaji": "Teppouo",
+  "trademark": "Teppouo"
+ },
+ {
+  "id": 224,
+  "en": "Octillery",
+  "ja": "オクタン",
+  "romaji": "Okutan",
+  "trademark": "Okutank"
+ },
+ {
+  "id": 225,
+  "en": "Delibird",
+  "ja": "デリバード",
+  "romaji": "Deribādo",
+  "trademark": "Delibird"
+ },
+ {
+  "id": 226,
+  "en": "Mantine",
+  "ja": "マンタイン",
+  "romaji": "Mantain",
+  "trademark": "Mantain"
+ },
+ {
+  "id": 227,
+  "en": "Skarmory",
+  "ja": "エアームド",
+  "romaji": "Eāmudo",
+  "trademark": "Airmd"
+ },
+ {
+  "id": 228,
+  "en": "Houndour",
+  "ja": "デルビル",
+  "romaji": "Derubiru",
+  "trademark": "Delvil"
+ },
+ {
+  "id": 229,
+  "en": "Houndoom",
+  "ja": "ヘルガー",
+  "romaji": "Herugā",
+  "trademark": "Hellgar"
+ },
+ {
+  "id": 230,
+  "en": "Kingdra",
+  "ja": "キングドラ",
+  "romaji": "Kingudora",
+  "trademark": "Kingdra"
+ },
+ {
+  "id": 231,
+  "en": "Phanpy",
+  "ja": "ゴマゾウ",
+  "romaji": "Gomazō",
+  "trademark": "Gomazou"
+ },
+ {
+  "id": 232,
+  "en": "Donphan",
+  "ja": "ドンファン",
+  "romaji": "Donfan",
+  "trademark": "Donfan"
+ },
+ {
+  "id": 233,
+  "en": "Porygon2",
+  "ja": "ポリゴン２",
+  "romaji": "Porigon Tsū",
+  "trademark": "Porygon2"
+ },
+ {
+  "id": 234,
+  "en": "Stantler",
+  "ja": "オドシシ",
+  "romaji": "Odoshishi",
+  "trademark": "Odoshishi"
+ },
+ {
+  "id": 235,
+  "en": "Smeargle",
+  "ja": "ドーブル",
+  "romaji": "Dōburu",
+  "trademark": "Doble"
+ },
+ {
+  "id": 236,
+  "en": "Tyrogue",
+  "ja": "バルキー",
+  "romaji": "Barukī",
+  "trademark": "Balkie"
+ },
+ {
+  "id": 237,
+  "en": "Hitmontop",
+  "ja": "カポエラー",
+  "romaji": "Kapoerā",
+  "trademark": "Kapoerer"
+ },
+ {
+  "id": 238,
+  "en": "Smoochum",
+  "ja": "ムチュール",
+  "romaji": "Muchūru",
+  "trademark": "Muchul"
+ },
+ {
+  "id": 239,
+  "en": "Elekid",
+  "ja": "エレキッド",
+  "romaji": "Erekiddo",
+  "trademark": "Elekid"
+ },
+ {
+  "id": 240,
+  "en": "Magby",
+  "ja": "ブビィ",
+  "romaji": "Bubī",
+  "trademark": "Buby"
+ },
+ {
+  "id": 241,
+  "en": "Miltank",
+  "ja": "ミルタンク",
+  "romaji": "Mirutanku",
+  "trademark": "Miltank"
+ },
+ {
+  "id": 242,
+  "en": "Blissey",
+  "ja": "ハピナス",
+  "romaji": "Hapinasu",
+  "trademark": "Happinas"
+ },
+ {
+  "id": 243,
+  "en": "Raikou",
+  "ja": "ライコウ",
+  "romaji": "Raikō",
+  "trademark": "Raikou"
+ },
+ {
+  "id": 244,
+  "en": "Entei",
+  "ja": "エンテイ",
+  "romaji": "Entei",
+  "trademark": "Entei"
+ },
+ {
+  "id": 245,
+  "en": "Suicune",
+  "ja": "スイクン",
+  "romaji": "Suikun",
+  "trademark": "Suicune"
+ },
+ {
+  "id": 246,
+  "en": "Larvitar",
+  "ja": "ヨーギラス",
+  "romaji": "Yōgirasu",
+  "trademark": "Yogiras"
+ },
+ {
+  "id": 247,
+  "en": "Pupitar",
+  "ja": "サナギラス",
+  "romaji": "Sanagirasu",
+  "trademark": "Sanagiras"
+ },
+ {
+  "id": 248,
+  "en": "Tyranitar",
+  "ja": "バンギラス",
+  "romaji": "Bangirasu",
+  "trademark": "Bangiras"
+ },
+ {
+  "id": 249,
+  "en": "Lugia",
+  "ja": "ルギア",
+  "romaji": "Rugia",
+  "trademark": "Lugia"
+ },
+ {
+  "id": 250,
+  "en": "Ho-Oh",
+  "ja": "ホウオウ",
+  "romaji": "Hōō",
+  "trademark": "Houou"
+ },
+ {
+  "id": 251,
+  "en": "Celebi",
+  "ja": "セレビィ",
+  "romaji": "Serebī",
+  "trademark": "Celebi"
+ },
+ {
+  "id": 252,
+  "en": "Treecko",
+  "ja": "キモリ",
+  "romaji": "Kimori",
+  "trademark": "Kimori"
+ },
+ {
+  "id": 253,
+  "en": "Grovyle",
+  "ja": "ジュプトル",
+  "romaji": "Juputoru",
+  "trademark": "Juptile"
+ },
+ {
+  "id": 254,
+  "en": "Sceptile",
+  "ja": "ジュカイン",
+  "romaji": "Jukain",
+  "trademark": "Jukain"
+ },
+ {
+  "id": 255,
+  "en": "Torchic",
+  "ja": "アチャモ",
+  "romaji": "Achamo",
+  "trademark": "Achamo"
+ },
+ {
+  "id": 256,
+  "en": "Combusken",
+  "ja": "ワカシャモ",
+  "romaji": "Wakashamo",
+  "trademark": "Wakasyamo"
+ },
+ {
+  "id": 257,
+  "en": "Blaziken",
+  "ja": "バシャーモ",
+  "romaji": "Bashāmo",
+  "trademark": "Bursyamo"
+ },
+ {
+  "id": 258,
+  "en": "Mudkip",
+  "ja": "ミズゴロウ",
+  "romaji": "Mizugorō",
+  "trademark": "Mizugorou"
+ },
+ {
+  "id": 259,
+  "en": "Marshtomp",
+  "ja": "ヌマクロー",
+  "romaji": "Numakurō",
+  "trademark": "Numacraw"
+ },
+ {
+  "id": 260,
+  "en": "Swampert",
+  "ja": "ラグラージ",
+  "romaji": "Ragurāji",
+  "trademark": "Laglarge"
+ },
+ {
+  "id": 261,
+  "en": "Poochyena",
+  "ja": "ポチエナ",
+  "romaji": "Pochiena",
+  "trademark": "Pochiena"
+ },
+ {
+  "id": 262,
+  "en": "Mightyena",
+  "ja": "グラエナ",
+  "romaji": "Guraena",
+  "trademark": "Graena"
+ },
+ {
+  "id": 263,
+  "en": "Zigzagoon",
+  "ja": "ジグザグマ",
+  "romaji": "Jiguzaguma",
+  "trademark": "Jiguzaguma"
+ },
+ {
+  "id": 264,
+  "en": "Linoone",
+  "ja": "マッスグマ",
+  "romaji": "Massuguma",
+  "trademark": "Massuguma"
+ },
+ {
+  "id": 265,
+  "en": "Wurmple",
+  "ja": "ケムッソ",
+  "romaji": "Kemusso",
+  "trademark": "Kemusso"
+ },
+ {
+  "id": 266,
+  "en": "Silcoon",
+  "ja": "カラサリス",
+  "romaji": "Karasarisu",
+  "trademark": "Karasalis"
+ },
+ {
+  "id": 267,
+  "en": "Beautifly",
+  "ja": "アゲハント",
+  "romaji": "Agehanto",
+  "trademark": "Agehunt"
+ },
+ {
+  "id": 268,
+  "en": "Cascoon",
+  "ja": "マユルド",
+  "romaji": "Mayurudo",
+  "trademark": "Mayuld"
+ },
+ {
+  "id": 269,
+  "en": "Dustox",
+  "ja": "ドクケイル",
+  "romaji": "Dokukeiru",
+  "trademark": "Dokucale"
+ },
+ {
+  "id": 270,
+  "en": "Lotad",
+  "ja": "ハスボー",
+  "romaji": "Hasubō",
+  "trademark": "Hassboh"
+ },
+ {
+  "id": 271,
+  "en": "Lombre",
+  "ja": "ハスブレロ",
+  "romaji": "Hasuburero",
+  "trademark": "Hasubrero"
+ },
+ {
+  "id": 272,
+  "en": "Ludicolo",
+  "ja": "ルンパッパ",
+  "romaji": "Runpappa",
+  "trademark": "Runpappa"
+ },
+ {
+  "id": 273,
+  "en": "Seedot",
+  "ja": "タネボー",
+  "romaji": "Tanebō",
+  "trademark": "Taneboh"
+ },
+ {
+  "id": 274,
+  "en": "Nuzleaf",
+  "ja": "コノハナ",
+  "romaji": "Konohana",
+  "trademark": "Konohana"
+ },
+ {
+  "id": 275,
+  "en": "Shiftry",
+  "ja": "ダーテング",
+  "romaji": "Dātengu",
+  "trademark": "Dirteng"
+ },
+ {
+  "id": 276,
+  "en": "Taillow",
+  "ja": "スバメ",
+  "romaji": "Subame",
+  "trademark": "Subame"
+ },
+ {
+  "id": 277,
+  "en": "Swellow",
+  "ja": "オオスバメ",
+  "romaji": "Ōsubame",
+  "trademark": "Ohsubame"
+ },
+ {
+  "id": 278,
+  "en": "Wingull",
+  "ja": "キャモメ",
+  "romaji": "Kyamome",
+  "trademark": "Camome"
+ },
+ {
+  "id": 279,
+  "en": "Pelipper",
+  "ja": "ペリッパー",
+  "romaji": "Perippā",
+  "trademark": "Pelipper"
+ },
+ {
+  "id": 280,
+  "en": "Ralts",
+  "ja": "ラルトス",
+  "romaji": "Rarutosu",
+  "trademark": "Ralts"
+ },
+ {
+  "id": 281,
+  "en": "Kirlia",
+  "ja": "キルリア",
+  "romaji": "Kiruria",
+  "trademark": "Kirlia"
+ },
+ {
+  "id": 282,
+  "en": "Gardevoir",
+  "ja": "サーナイト",
+  "romaji": "Sānaito",
+  "trademark": "Sirnight"
+ },
+ {
+  "id": 283,
+  "en": "Surskit",
+  "ja": "アメタマ",
+  "romaji": "Ametama",
+  "trademark": "Ametama"
+ },
+ {
+  "id": 284,
+  "en": "Masquerain",
+  "ja": "アメモース",
+  "romaji": "Amemōsu",
+  "trademark": "Amemoth"
+ },
+ {
+  "id": 285,
+  "en": "Shroomish",
+  "ja": "キノココ",
+  "romaji": "Kinokoko",
+  "trademark": "Kinococo"
+ },
+ {
+  "id": 286,
+  "en": "Breloom",
+  "ja": "キノガッサ",
+  "romaji": "Kinogassa",
+  "trademark": "Kinogassa"
+ },
+ {
+  "id": 287,
+  "en": "Slakoth",
+  "ja": "ナマケロ",
+  "romaji": "Namakero",
+  "trademark": "Namakero"
+ },
+ {
+  "id": 288,
+  "en": "Vigoroth",
+  "ja": "ヤルキモノ",
+  "romaji": "Yarukimono",
+  "trademark": "Yarukimono"
+ },
+ {
+  "id": 289,
+  "en": "Slaking",
+  "ja": "ケッキング",
+  "romaji": "Kekkingu",
+  "trademark": "Kekking"
+ },
+ {
+  "id": 290,
+  "en": "Nincada",
+  "ja": "ツチニン",
+  "romaji": "Tsuchinin",
+  "trademark": "Tutinin"
+ },
+ {
+  "id": 291,
+  "en": "Ninjask",
+  "ja": "テッカニン",
+  "romaji": "Tekkanin",
+  "trademark": "Tekkanin"
+ },
+ {
+  "id": 292,
+  "en": "Shedinja",
+  "ja": "ヌケニン",
+  "romaji": "Nukenin",
+  "trademark": "Nukenin"
+ },
+ {
+  "id": 293,
+  "en": "Whismur",
+  "ja": "ゴニョニョ",
+  "romaji": "Gonyonyo",
+  "trademark": "Gonyonyo"
+ },
+ {
+  "id": 294,
+  "en": "Loudred",
+  "ja": "ドゴーム",
+  "romaji": "Dogōmu",
+  "trademark": "Dogohmb"
+ },
+ {
+  "id": 295,
+  "en": "Exploud",
+  "ja": "バクオング",
+  "romaji": "Bakuongu",
+  "trademark": "Bakuong"
+ },
+ {
+  "id": 296,
+  "en": "Makuhita",
+  "ja": "マクノシタ",
+  "romaji": "Makunoshita",
+  "trademark": "Makunoshita"
+ },
+ {
+  "id": 297,
+  "en": "Hariyama",
+  "ja": "ハリテヤマ",
+  "romaji": "Hariteyama",
+  "trademark": "Hariteyama"
+ },
+ {
+  "id": 298,
+  "en": "Azurill",
+  "ja": "ルリリ",
+  "romaji": "Ruriri",
+  "trademark": "Ruriri"
+ },
+ {
+  "id": 299,
+  "en": "Nosepass",
+  "ja": "ノズパス",
+  "romaji": "Nozupasu",
+  "trademark": "Nosepass"
+ },
+ {
+  "id": 300,
+  "en": "Skitty",
+  "ja": "エネコ",
+  "romaji": "Eneko",
+  "trademark": "Eneco"
+ },
+ {
+  "id": 301,
+  "en": "Delcatty",
+  "ja": "エネコロロ",
+  "romaji": "Enekororo",
+  "trademark": "Enekororo"
+ },
+ {
+  "id": 302,
+  "en": "Sableye",
+  "ja": "ヤミラミ",
+  "romaji": "Yamirami",
+  "trademark": "Yamirami"
+ },
+ {
+  "id": 303,
+  "en": "Mawile",
+  "ja": "クチート",
+  "romaji": "Kuchīto",
+  "trademark": "Kucheat"
+ },
+ {
+  "id": 304,
+  "en": "Aron",
+  "ja": "ココドラ",
+  "romaji": "Kokodora",
+  "trademark": "Cokodora"
+ },
+ {
+  "id": 305,
+  "en": "Lairon",
+  "ja": "コドラ",
+  "romaji": "Kodora",
+  "trademark": "Kodora"
+ },
+ {
+  "id": 306,
+  "en": "Aggron",
+  "ja": "ボスゴドラ",
+  "romaji": "Bosugodora",
+  "trademark": "Bossgodora"
+ },
+ {
+  "id": 307,
+  "en": "Meditite",
+  "ja": "アサナン",
+  "romaji": "Asanan",
+  "trademark": "Asanan"
+ },
+ {
+  "id": 308,
+  "en": "Medicham",
+  "ja": "チャーレム",
+  "romaji": "Chāremu",
+  "trademark": "Charem"
+ },
+ {
+  "id": 309,
+  "en": "Electrike",
+  "ja": "ラクライ",
+  "romaji": "Rakurai",
+  "trademark": "Rakurai"
+ },
+ {
+  "id": 310,
+  "en": "Manectric",
+  "ja": "ライボルト",
+  "romaji": "Raiboruto",
+  "trademark": "Livolt"
+ },
+ {
+  "id": 311,
+  "en": "Plusle",
+  "ja": "プラスル",
+  "romaji": "Purasuru",
+  "trademark": "Prasle"
+ },
+ {
+  "id": 312,
+  "en": "Minun",
+  "ja": "マイナン",
+  "romaji": "Mainan",
+  "trademark": "Minun"
+ },
+ {
+  "id": 313,
+  "en": "Volbeat",
+  "ja": "バルビート",
+  "romaji": "Barubīto",
+  "trademark": "Barubeat"
+ },
+ {
+  "id": 314,
+  "en": "Illumise",
+  "ja": "イルミーゼ",
+  "romaji": "Irumīze",
+  "trademark": "Illumise"
+ },
+ {
+  "id": 315,
+  "en": "Roselia",
+  "ja": "ロゼリア",
+  "romaji": "Rozeria",
+  "trademark": "Roselia"
+ },
+ {
+  "id": 316,
+  "en": "Gulpin",
+  "ja": "ゴクリン",
+  "romaji": "Gokurin",
+  "trademark": "Gokulin"
+ },
+ {
+  "id": 317,
+  "en": "Swalot",
+  "ja": "マルノーム",
+  "romaji": "Marunōmu",
+  "trademark": "Marunoom"
+ },
+ {
+  "id": 318,
+  "en": "Carvanha",
+  "ja": "キバニア",
+  "romaji": "Kibania",
+  "trademark": "Kibanha"
+ },
+ {
+  "id": 319,
+  "en": "Sharpedo",
+  "ja": "サメハダー",
+  "romaji": "Samehadā",
+  "trademark": "Samehader"
+ },
+ {
+  "id": 320,
+  "en": "Wailmer",
+  "ja": "ホエルコ",
+  "romaji": "Hoeruko",
+  "trademark": "Hoeruko"
+ },
+ {
+  "id": 321,
+  "en": "Wailord",
+  "ja": "ホエルオー",
+  "romaji": "Hoeruō",
+  "trademark": "Whaloh"
+ },
+ {
+  "id": 322,
+  "en": "Numel",
+  "ja": "ドンメル",
+  "romaji": "Donmeru",
+  "trademark": "Donmel"
+ },
+ {
+  "id": 323,
+  "en": "Camerupt",
+  "ja": "バクーダ",
+  "romaji": "Bakūda",
+  "trademark": "Bakuuda"
+ },
+ {
+  "id": 324,
+  "en": "Torkoal",
+  "ja": "コータス",
+  "romaji": "Kōtasu",
+  "trademark": "Cotoise"
+ },
+ {
+  "id": 325,
+  "en": "Spoink",
+  "ja": "バネブー",
+  "romaji": "Banebū",
+  "trademark": "Baneboo"
+ },
+ {
+  "id": 326,
+  "en": "Grumpig",
+  "ja": "ブーピッグ",
+  "romaji": "Būpiggu",
+  "trademark": "Boopig"
+ },
+ {
+  "id": 327,
+  "en": "Spinda",
+  "ja": "パッチール",
+  "romaji": "Patchīru",
+  "trademark": "Patcheel"
+ },
+ {
+  "id": 328,
+  "en": "Trapinch",
+  "ja": "ナックラー",
+  "romaji": "Nakkurā",
+  "trademark": "Nuckrar"
+ },
+ {
+  "id": 329,
+  "en": "Vibrava",
+  "ja": "ビブラーバ",
+  "romaji": "Biburāba",
+  "trademark": "Vibrava"
+ },
+ {
+  "id": 330,
+  "en": "Flygon",
+  "ja": "フライゴン",
+  "romaji": "Furaigon",
+  "trademark": "Flygon"
+ },
+ {
+  "id": 331,
+  "en": "Cacnea",
+  "ja": "サボネア",
+  "romaji": "Sabonea",
+  "trademark": "Sabonea"
+ },
+ {
+  "id": 332,
+  "en": "Cacturne",
+  "ja": "ノクタス",
+  "romaji": "Nokutasu",
+  "trademark": "Noctus"
+ },
+ {
+  "id": 333,
+  "en": "Swablu",
+  "ja": "チルット",
+  "romaji": "Chirutto",
+  "trademark": "Tyltto"
+ },
+ {
+  "id": 334,
+  "en": "Altaria",
+  "ja": "チルタリス",
+  "romaji": "Chirutarisu",
+  "trademark": "Tyltalis"
+ },
+ {
+  "id": 335,
+  "en": "Zangoose",
+  "ja": "ザングース",
+  "romaji": "Zangūsu",
+  "trademark": "Zangoose"
+ },
+ {
+  "id": 336,
+  "en": "Seviper",
+  "ja": "ハブネーク",
+  "romaji": "Habunēku",
+  "trademark": "Habunake"
+ },
+ {
+  "id": 337,
+  "en": "Lunatone",
+  "ja": "ルナトーン",
+  "romaji": "Runatōn",
+  "trademark": "Lunatone"
+ },
+ {
+  "id": 338,
+  "en": "Solrock",
+  "ja": "ソルロック",
+  "romaji": "Sorurokku",
+  "trademark": "Solrock"
+ },
+ {
+  "id": 339,
+  "en": "Barboach",
+  "ja": "ドジョッチ",
+  "romaji": "Dojotchi",
+  "trademark": "Dojoach"
+ },
+ {
+  "id": 340,
+  "en": "Whiscash",
+  "ja": "ナマズン",
+  "romaji": "Namazun",
+  "trademark": "Namazun"
+ },
+ {
+  "id": 341,
+  "en": "Corphish",
+  "ja": "ヘイガニ",
+  "romaji": "Heigani",
+  "trademark": "Heigani"
+ },
+ {
+  "id": 342,
+  "en": "Crawdaunt",
+  "ja": "シザリガー",
+  "romaji": "Shizarigā",
+  "trademark": "Shizariger"
+ },
+ {
+  "id": 343,
+  "en": "Baltoy",
+  "ja": "ヤジロン",
+  "romaji": "Yajiron",
+  "trademark": "Yajilon"
+ },
+ {
+  "id": 344,
+  "en": "Claydol",
+  "ja": "ネンドール",
+  "romaji": "Nendōru",
+  "trademark": "Nendoll"
+ },
+ {
+  "id": 345,
+  "en": "Lileep",
+  "ja": "リリーラ",
+  "romaji": "Rirīra",
+  "trademark": "Lilyla"
+ },
+ {
+  "id": 346,
+  "en": "Cradily",
+  "ja": "ユレイドル",
+  "romaji": "Yureidoru",
+  "trademark": "Yuradle"
+ },
+ {
+  "id": 347,
+  "en": "Anorith",
+  "ja": "アノプス",
+  "romaji": "Anopusu",
+  "trademark": "Anopth"
+ },
+ {
+  "id": 348,
+  "en": "Armaldo",
+  "ja": "アーマルド",
+  "romaji": "Āmarudo",
+  "trademark": "Armaldo"
+ },
+ {
+  "id": 349,
+  "en": "Feebas",
+  "ja": "ヒンバス",
+  "romaji": "Hinbasu",
+  "trademark": "Hinbass"
+ },
+ {
+  "id": 350,
+  "en": "Milotic",
+  "ja": "ミロカロス",
+  "romaji": "Mirokarosu",
+  "trademark": "Milokaross"
+ },
+ {
+  "id": 351,
+  "en": "Castform",
+  "ja": "ポワルン",
+  "romaji": "Powarun",
+  "trademark": "Powalen"
+ },
+ {
+  "id": 352,
+  "en": "Kecleon",
+  "ja": "カクレオン",
+  "romaji": "Kakureon",
+  "trademark": "Kakureon"
+ },
+ {
+  "id": 353,
+  "en": "Shuppet",
+  "ja": "カゲボウズ",
+  "romaji": "Kagebōzu",
+  "trademark": "Kagebouzu"
+ },
+ {
+  "id": 354,
+  "en": "Banette",
+  "ja": "ジュペッタ",
+  "romaji": "Jupetta",
+  "trademark": "Juppeta"
+ },
+ {
+  "id": 355,
+  "en": "Duskull",
+  "ja": "ヨマワル",
+  "romaji": "Yomawaru",
+  "trademark": "Yomawaru"
+ },
+ {
+  "id": 356,
+  "en": "Dusclops",
+  "ja": "サマヨール",
+  "romaji": "Samayōru",
+  "trademark": "Samayouru"
+ },
+ {
+  "id": 357,
+  "en": "Tropius",
+  "ja": "トロピウス",
+  "romaji": "Toropiusu",
+  "trademark": "Tropius"
+ },
+ {
+  "id": 358,
+  "en": "Chimecho",
+  "ja": "チリーン",
+  "romaji": "Chirīn",
+  "trademark": "Chirean"
+ },
+ {
+  "id": 359,
+  "en": "Absol",
+  "ja": "アブソル",
+  "romaji": "Abusoru",
+  "trademark": "Absol"
+ },
+ {
+  "id": 360,
+  "en": "Wynaut",
+  "ja": "ソーナノ",
+  "romaji": "Sōnano",
+  "trademark": "Sohnano"
+ },
+ {
+  "id": 361,
+  "en": "Snorunt",
+  "ja": "ユキワラシ",
+  "romaji": "Yukiwarashi",
+  "trademark": "Yukiwarashi"
+ },
+ {
+  "id": 362,
+  "en": "Glalie",
+  "ja": "オニゴーリ",
+  "romaji": "Onigōri",
+  "trademark": "Onigohri"
+ },
+ {
+  "id": 363,
+  "en": "Spheal",
+  "ja": "タマザラシ",
+  "romaji": "Tamazarashi",
+  "trademark": "Tamazarashi"
+ },
+ {
+  "id": 364,
+  "en": "Sealeo",
+  "ja": "トドグラー",
+  "romaji": "Todogurā",
+  "trademark": "Todoggler"
+ },
+ {
+  "id": 365,
+  "en": "Walrein",
+  "ja": "トドゼルガ",
+  "romaji": "Todozeruga",
+  "trademark": "Todoseruga"
+ },
+ {
+  "id": 366,
+  "en": "Clamperl",
+  "ja": "パールル",
+  "romaji": "Pāruru",
+  "trademark": "Pearlulu"
+ },
+ {
+  "id": 367,
+  "en": "Huntail",
+  "ja": "ハンテール",
+  "romaji": "Hantēru",
+  "trademark": "Huntail"
+ },
+ {
+  "id": 368,
+  "en": "Gorebyss",
+  "ja": "サクラビス",
+  "romaji": "Sakurabisu",
+  "trademark": "Sakurabyss"
+ },
+ {
+  "id": 369,
+  "en": "Relicanth",
+  "ja": "ジーランス",
+  "romaji": "Jīransu",
+  "trademark": "Glanth"
+ },
+ {
+  "id": 370,
+  "en": "Luvdisc",
+  "ja": "ラブカス",
+  "romaji": "Rabukasu",
+  "trademark": "Lovecus"
+ },
+ {
+  "id": 371,
+  "en": "Bagon",
+  "ja": "タツベイ",
+  "romaji": "Tatsubei",
+  "trademark": "Tatsubay"
+ },
+ {
+  "id": 372,
+  "en": "Shelgon",
+  "ja": "コモルー",
+  "romaji": "Komorū",
+  "trademark": "Komoruu"
+ },
+ {
+  "id": 373,
+  "en": "Salamence",
+  "ja": "ボーマンダ",
+  "romaji": "Bōmanda",
+  "trademark": "Bohmander"
+ },
+ {
+  "id": 374,
+  "en": "Beldum",
+  "ja": "ダンバル",
+  "romaji": "Danbaru",
+  "trademark": "Dumbber"
+ },
+ {
+  "id": 375,
+  "en": "Metang",
+  "ja": "メタング",
+  "romaji": "Metangu",
+  "trademark": "Metang"
+ },
+ {
+  "id": 376,
+  "en": "Metagross",
+  "ja": "メタグロス",
+  "romaji": "Metagurosu",
+  "trademark": "Metagross"
+ },
+ {
+  "id": 377,
+  "en": "Regirock",
+  "ja": "レジロック",
+  "romaji": "Rejirokku",
+  "trademark": "Regirock"
+ },
+ {
+  "id": 378,
+  "en": "Regice",
+  "ja": "レジアイス",
+  "romaji": "Rejiaisu",
+  "trademark": "Regice"
+ },
+ {
+  "id": 379,
+  "en": "Registeel",
+  "ja": "レジスチル",
+  "romaji": "Rejisuchiru",
+  "trademark": "Registeel"
+ },
+ {
+  "id": 380,
+  "en": "Latias",
+  "ja": "ラティアス",
+  "romaji": "Ratiasu",
+  "trademark": "Latias"
+ },
+ {
+  "id": 381,
+  "en": "Latios",
+  "ja": "ラティオス",
+  "romaji": "Ratiosu",
+  "trademark": "Latios"
+ },
+ {
+  "id": 382,
+  "en": "Kyogre",
+  "ja": "カイオーガ",
+  "romaji": "Kaiōga",
+  "trademark": "Kyogre"
+ },
+ {
+  "id": 383,
+  "en": "Groudon",
+  "ja": "グラードン",
+  "romaji": "Gurādon",
+  "trademark": "Groudon"
+ },
+ {
+  "id": 384,
+  "en": "Rayquaza",
+  "ja": "レックウザ",
+  "romaji": "Rekkūza",
+  "trademark": "Rayquaza"
+ },
+ {
+  "id": 385,
+  "en": "Jirachi",
+  "ja": "ジラーチ",
+  "romaji": "Jirāchi",
+  "trademark": "Jirachi"
+ },
+ {
+  "id": 386,
+  "en": "Deoxys",
+  "ja": "デオキシス",
+  "romaji": "Deokishisu",
+  "trademark": "Deoxys"
+ },
+ {
+  "id": 387,
+  "en": "Turtwig",
+  "ja": "ナエトル",
+  "romaji": "Naetoru",
+  "trademark": "Naetle"
+ },
+ {
+  "id": 388,
+  "en": "Grotle",
+  "ja": "ハヤシガメ",
+  "romaji": "Hayashigame",
+  "trademark": "Hayashigame"
+ },
+ {
+  "id": 389,
+  "en": "Torterra",
+  "ja": "ドダイトス",
+  "romaji": "Dodaitosu",
+  "trademark": "Dodaitose"
+ },
+ {
+  "id": 390,
+  "en": "Chimchar",
+  "ja": "ヒコザル",
+  "romaji": "Hikozaru",
+  "trademark": "Hikozaru"
+ },
+ {
+  "id": 391,
+  "en": "Monferno",
+  "ja": "モウカザル",
+  "romaji": "Mōkazaru",
+  "trademark": "Moukazaru"
+ },
+ {
+  "id": 392,
+  "en": "Infernape",
+  "ja": "ゴウカザル",
+  "romaji": "Gōkazaru",
+  "trademark": "Goukazaru"
+ },
+ {
+  "id": 393,
+  "en": "Piplup",
+  "ja": "ポッチャマ",
+  "romaji": "Potchama",
+  "trademark": "Pochama"
+ },
+ {
+  "id": 394,
+  "en": "Prinplup",
+  "ja": "ポッタイシ",
+  "romaji": "Pottaishi",
+  "trademark": "Pottaishi"
+ },
+ {
+  "id": 395,
+  "en": "Empoleon",
+  "ja": "エンペルト",
+  "romaji": "Enperuto",
+  "trademark": "Emperte"
+ },
+ {
+  "id": 396,
+  "en": "Starly",
+  "ja": "ムックル",
+  "romaji": "Mukkuru",
+  "trademark": "Mukkuru"
+ },
+ {
+  "id": 397,
+  "en": "Staravia",
+  "ja": "ムクバード",
+  "romaji": "Mukubādo",
+  "trademark": "Mukubird"
+ },
+ {
+  "id": 398,
+  "en": "Staraptor",
+  "ja": "ムクホーク",
+  "romaji": "Mukuhōku",
+  "trademark": "Mukuhawk"
+ },
+ {
+  "id": 399,
+  "en": "Bidoof",
+  "ja": "ビッパ",
+  "romaji": "Bippa",
+  "trademark": "Bippa"
+ },
+ {
+  "id": 400,
+  "en": "Bibarel",
+  "ja": "ビーダル",
+  "romaji": "Bīdaru",
+  "trademark": "Beadaru"
+ },
+ {
+  "id": 401,
+  "en": "Kricketot",
+  "ja": "コロボーシ",
+  "romaji": "Korobōshi",
+  "trademark": "Korobohshi"
+ },
+ {
+  "id": 402,
+  "en": "Kricketune",
+  "ja": "コロトック",
+  "romaji": "Korotokku",
+  "trademark": "Korotock"
+ },
+ {
+  "id": 403,
+  "en": "Shinx",
+  "ja": "コリンク",
+  "romaji": "Korinku",
+  "trademark": "Kolink"
+ },
+ {
+  "id": 404,
+  "en": "Luxio",
+  "ja": "ルクシオ",
+  "romaji": "Rukushio",
+  "trademark": "Luxio"
+ },
+ {
+  "id": 405,
+  "en": "Luxray",
+  "ja": "レントラー",
+  "romaji": "Rentorā",
+  "trademark": "Rentorar"
+ },
+ {
+  "id": 406,
+  "en": "Budew",
+  "ja": "スボミー",
+  "romaji": "Subomī",
+  "trademark": "Subomie"
+ },
+ {
+  "id": 407,
+  "en": "Roserade",
+  "ja": "ロズレイド",
+  "romaji": "Rozureido",
+  "trademark": "Roserade"
+ },
+ {
+  "id": 408,
+  "en": "Cranidos",
+  "ja": "ズガイドス",
+  "romaji": "Zugaidosu",
+  "trademark": "Zugaidos"
+ },
+ {
+  "id": 409,
+  "en": "Rampardos",
+  "ja": "ラムパルド",
+  "romaji": "Ramuparudo",
+  "trademark": "Rampald"
+ },
+ {
+  "id": 410,
+  "en": "Shieldon",
+  "ja": "タテトプス",
+  "romaji": "Tatetopusu",
+  "trademark": "Tatetops"
+ },
+ {
+  "id": 411,
+  "en": "Bastiodon",
+  "ja": "トリデプス",
+  "romaji": "Toridepusu",
+  "trademark": "Torideps"
+ },
+ {
+  "id": 412,
+  "en": "Burmy",
+  "ja": "ミノムッチ",
+  "romaji": "Minomutchi",
+  "trademark": "Minomucchi"
+ },
+ {
+  "id": 413,
+  "en": "Wormadam",
+  "ja": "ミノマダム",
+  "romaji": "Minomadamu",
+  "trademark": "Minomadam"
+ },
+ {
+  "id": 414,
+  "en": "Mothim",
+  "ja": "ガーメイル",
+  "romaji": "Gāmeiru",
+  "trademark": "Gamale"
+ },
+ {
+  "id": 415,
+  "en": "Combee",
+  "ja": "ミツハニー",
+  "romaji": "Mitsuhanī",
+  "trademark": "Mitsuhoney"
+ },
+ {
+  "id": 416,
+  "en": "Vespiquen",
+  "ja": "ビークイン",
+  "romaji": "Bīkuin",
+  "trademark": "Beequen"
+ },
+ {
+  "id": 417,
+  "en": "Pachirisu",
+  "ja": "パチリス",
+  "romaji": "Pachirisu",
+  "trademark": "Pachirisu"
+ },
+ {
+  "id": 418,
+  "en": "Buizel",
+  "ja": "ブイゼル",
+  "romaji": "Buizeru",
+  "trademark": "Buoysel"
+ },
+ {
+  "id": 419,
+  "en": "Floatzel",
+  "ja": "フローゼル",
+  "romaji": "Furōzeru",
+  "trademark": "Floazel"
+ },
+ {
+  "id": 420,
+  "en": "Cherubi",
+  "ja": "チェリンボ",
+  "romaji": "Cherinbo",
+  "trademark": "Cherinbo"
+ },
+ {
+  "id": 421,
+  "en": "Cherrim",
+  "ja": "チェリム",
+  "romaji": "Cherimu",
+  "trademark": "Cherrim"
+ },
+ {
+  "id": 422,
+  "en": "Shellos",
+  "ja": "カラナクシ",
+  "romaji": "Karanakushi",
+  "trademark": "Karanakushi"
+ },
+ {
+  "id": 423,
+  "en": "Gastrodon",
+  "ja": "トリトドン",
+  "romaji": "Toritodon",
+  "trademark": "Tritodon"
+ },
+ {
+  "id": 424,
+  "en": "Ambipom",
+  "ja": "エテボース",
+  "romaji": "Etebōsu",
+  "trademark": "Eteboth"
+ },
+ {
+  "id": 425,
+  "en": "Drifloon",
+  "ja": "フワンテ",
+  "romaji": "Fuwante",
+  "trademark": "Fuwante"
+ },
+ {
+  "id": 426,
+  "en": "Drifblim",
+  "ja": "フワライド",
+  "romaji": "Fuwaraido",
+  "trademark": "Fuwaride"
+ },
+ {
+  "id": 427,
+  "en": "Buneary",
+  "ja": "ミミロル",
+  "romaji": "Mimiroru",
+  "trademark": "Mimirol"
+ },
+ {
+  "id": 428,
+  "en": "Lopunny",
+  "ja": "ミミロップ",
+  "romaji": "Mimiroppu",
+  "trademark": "Mimilop"
+ },
+ {
+  "id": 429,
+  "en": "Mismagius",
+  "ja": "ムウマージ",
+  "romaji": "Mūmāji",
+  "trademark": "Mumargi"
+ },
+ {
+  "id": 430,
+  "en": "Honchkrow",
+  "ja": "ドンカラス",
+  "romaji": "Donkarasu",
+  "trademark": "Dongkarasu"
+ },
+ {
+  "id": 431,
+  "en": "Glameow",
+  "ja": "ニャルマー",
+  "romaji": "Nyarumā",
+  "trademark": "Nyarmar"
+ },
+ {
+  "id": 432,
+  "en": "Purugly",
+  "ja": "ブニャット",
+  "romaji": "Bunyatto",
+  "trademark": "Bunyatto"
+ },
+ {
+  "id": 433,
+  "en": "Chingling",
+  "ja": "リーシャン",
+  "romaji": "Rīshan",
+  "trademark": "Lisyan"
+ },
+ {
+  "id": 434,
+  "en": "Stunky",
+  "ja": "スカンプー",
+  "romaji": "Sukanpū",
+  "trademark": "Skunpuu"
+ },
+ {
+  "id": 435,
+  "en": "Skuntank",
+  "ja": "スカタンク",
+  "romaji": "Sukatanku",
+  "trademark": "Skutank"
+ },
+ {
+  "id": 436,
+  "en": "Bronzor",
+  "ja": "ドーミラー",
+  "romaji": "Dōmirā",
+  "trademark": "Dohmirror"
+ },
+ {
+  "id": 437,
+  "en": "Bronzong",
+  "ja": "ドータクン",
+  "romaji": "Dōtakun",
+  "trademark": "Dohtakun"
+ },
+ {
+  "id": 438,
+  "en": "Bonsly",
+  "ja": "ウソハチ",
+  "romaji": "Usohachi",
+  "trademark": "Usohachi"
+ },
+ {
+  "id": 439,
+  "en": "Mime Jr.",
+  "ja": "マネネ",
+  "romaji": "Manene",
+  "trademark": "Manene"
+ },
+ {
+  "id": 440,
+  "en": "Happiny",
+  "ja": "ピンプク",
+  "romaji": "Pinpuku",
+  "trademark": "Pinpuku"
+ },
+ {
+  "id": 441,
+  "en": "Chatot",
+  "ja": "ペラップ",
+  "romaji": "Perappu",
+  "trademark": "Perap"
+ },
+ {
+  "id": 442,
+  "en": "Spiritomb",
+  "ja": "ミカルゲ",
+  "romaji": "Mikaruge",
+  "trademark": "Mikaruge"
+ },
+ {
+  "id": 443,
+  "en": "Gible",
+  "ja": "フカマル",
+  "romaji": "Fukamaru",
+  "trademark": "Fukamaru"
+ },
+ {
+  "id": 444,
+  "en": "Gabite",
+  "ja": "ガバイト",
+  "romaji": "Gabaito",
+  "trademark": "Gabite"
+ },
+ {
+  "id": 445,
+  "en": "Garchomp",
+  "ja": "ガブリアス",
+  "romaji": "Gaburiasu",
+  "trademark": "Gaburias"
+ },
+ {
+  "id": 446,
+  "en": "Munchlax",
+  "ja": "ゴンベ",
+  "romaji": "Gonbe",
+  "trademark": "Gonbe"
+ },
+ {
+  "id": 447,
+  "en": "Riolu",
+  "ja": "リオル",
+  "romaji": "Rioru",
+  "trademark": "Riolu"
+ },
+ {
+  "id": 448,
+  "en": "Lucario",
+  "ja": "ルカリオ",
+  "romaji": "Rukario",
+  "trademark": "Lucario"
+ },
+ {
+  "id": 449,
+  "en": "Hippopotas",
+  "ja": "ヒポポタス",
+  "romaji": "Hipopotasu",
+  "trademark": "Hippopotas"
+ },
+ {
+  "id": 450,
+  "en": "Hippowdon",
+  "ja": "カバルドン",
+  "romaji": "Kabarudon",
+  "trademark": "Kabaldon"
+ },
+ {
+  "id": 451,
+  "en": "Skorupi",
+  "ja": "スコルピ",
+  "romaji": "Sukorupi",
+  "trademark": "Scorupi"
+ },
+ {
+  "id": 452,
+  "en": "Drapion",
+  "ja": "ドラピオン",
+  "romaji": "Dorapion",
+  "trademark": "Dorapion"
+ },
+ {
+  "id": 453,
+  "en": "Croagunk",
+  "ja": "グレッグル",
+  "romaji": "Guregguru",
+  "trademark": "Gureggru"
+ },
+ {
+  "id": 454,
+  "en": "Toxicroak",
+  "ja": "ドクロッグ",
+  "romaji": "Dokuroggu",
+  "trademark": "Dokurog"
+ },
+ {
+  "id": 455,
+  "en": "Carnivine",
+  "ja": "マスキッパ",
+  "romaji": "Masukippa",
+  "trademark": "Muskippa"
+ },
+ {
+  "id": 456,
+  "en": "Finneon",
+  "ja": "ケイコウオ",
+  "romaji": "Keiko'uo",
+  "trademark": "Keikouo"
+ },
+ {
+  "id": 457,
+  "en": "Lumineon",
+  "ja": "ネオラント",
+  "romaji": "Neoranto",
+  "trademark": "Neolant"
+ },
+ {
+  "id": 458,
+  "en": "Mantyke",
+  "ja": "タマンタ",
+  "romaji": "Tamanta",
+  "trademark": "Tamanta"
+ },
+ {
+  "id": 459,
+  "en": "Snover",
+  "ja": "ユキカブリ",
+  "romaji": "Yukikaburi",
+  "trademark": "Yukikaburi"
+ },
+ {
+  "id": 460,
+  "en": "Abomasnow",
+  "ja": "ユキノオー",
+  "romaji": "Yukinoō",
+  "trademark": "Yukinooh"
+ },
+ {
+  "id": 461,
+  "en": "Weavile",
+  "ja": "マニューラ",
+  "romaji": "Manyūra",
+  "trademark": "Manyula"
+ },
+ {
+  "id": 462,
+  "en": "Magnezone",
+  "ja": "ジバコイル",
+  "romaji": "Jibakoiru",
+  "trademark": "Jibacoil"
+ },
+ {
+  "id": 463,
+  "en": "Lickilicky",
+  "ja": "ベロベルト",
+  "romaji": "Beroberuto",
+  "trademark": "Berobelt"
+ },
+ {
+  "id": 464,
+  "en": "Rhyperior",
+  "ja": "ドサイドン",
+  "romaji": "Dosaidon",
+  "trademark": "Dosidon"
+ },
+ {
+  "id": 465,
+  "en": "Tangrowth",
+  "ja": "モジャンボ",
+  "romaji": "Mojanbo",
+  "trademark": "Mojumbo"
+ },
+ {
+  "id": 466,
+  "en": "Electivire",
+  "ja": "エレキブル",
+  "romaji": "Erekiburu",
+  "trademark": "Elekible"
+ },
+ {
+  "id": 467,
+  "en": "Magmortar",
+  "ja": "ブーバーン",
+  "romaji": "Būbān",
+  "trademark": "Booburn"
+ },
+ {
+  "id": 468,
+  "en": "Togekiss",
+  "ja": "トゲキッス",
+  "romaji": "Togekissu",
+  "trademark": "Togekiss"
+ },
+ {
+  "id": 469,
+  "en": "Yanmega",
+  "ja": "メガヤンマ",
+  "romaji": "Megayanma",
+  "trademark": "Megayanma"
+ },
+ {
+  "id": 470,
+  "en": "Leafeon",
+  "ja": "リーフィア",
+  "romaji": "Rīfia",
+  "trademark": "Leafia"
+ },
+ {
+  "id": 471,
+  "en": "Glaceon",
+  "ja": "グレイシア",
+  "romaji": "Gureishia",
+  "trademark": "Glacia"
+ },
+ {
+  "id": 472,
+  "en": "Gliscor",
+  "ja": "グライオン",
+  "romaji": "Guraion",
+  "trademark": "Glion"
+ },
+ {
+  "id": 473,
+  "en": "Mamoswine",
+  "ja": "マンムー",
+  "romaji": "Manmū",
+  "trademark": "Mammoo"
+ },
+ {
+  "id": 474,
+  "en": "Porygon-Z",
+  "ja": "ポリゴンＺ",
+  "romaji": "Porigon Zetto",
+  "trademark": "Porygon-Z"
+ },
+ {
+  "id": 475,
+  "en": "Gallade",
+  "ja": "エルレイド",
+  "romaji": "Erureido",
+  "trademark": "Erureido"
+ },
+ {
+  "id": 476,
+  "en": "Probopass",
+  "ja": "ダイノーズ",
+  "romaji": "Dainōzu",
+  "trademark": "Dainose"
+ },
+ {
+  "id": 477,
+  "en": "Dusknoir",
+  "ja": "ヨノワール",
+  "romaji": "Yonowāru",
+  "trademark": "Yonoir"
+ },
+ {
+  "id": 478,
+  "en": "Froslass",
+  "ja": "ユキメノコ",
+  "romaji": "Yukimenoko",
+  "trademark": "Yukimenoko"
+ },
+ {
+  "id": 479,
+  "en": "Rotom",
+  "ja": "ロトム",
+  "romaji": "Rotomu",
+  "trademark": "Rotom"
+ },
+ {
+  "id": 480,
+  "en": "Uxie",
+  "ja": "ユクシー",
+  "romaji": "Yukushī",
+  "trademark": "Yuxie"
+ },
+ {
+  "id": 481,
+  "en": "Mesprit",
+  "ja": "エムリット",
+  "romaji": "Emuritto",
+  "trademark": "Emrit"
+ },
+ {
+  "id": 482,
+  "en": "Azelf",
+  "ja": "アグノム",
+  "romaji": "Agunomu",
+  "trademark": "Agnome"
+ },
+ {
+  "id": 483,
+  "en": "Dialga",
+  "ja": "ディアルガ",
+  "romaji": "Diaruga",
+  "trademark": "Dialga"
+ },
+ {
+  "id": 484,
+  "en": "Palkia",
+  "ja": "パルキア",
+  "romaji": "Parukia",
+  "trademark": "Palkia"
+ },
+ {
+  "id": 485,
+  "en": "Heatran",
+  "ja": "ヒードラン",
+  "romaji": "Hīdoran",
+  "trademark": "Heatran"
+ },
+ {
+  "id": 486,
+  "en": "Regigigas",
+  "ja": "レジギガス",
+  "romaji": "Rejigigasu",
+  "trademark": "Regigigas"
+ },
+ {
+  "id": 487,
+  "en": "Giratina",
+  "ja": "ギラティナ",
+  "romaji": "Giratina",
+  "trademark": "Giratina"
+ },
+ {
+  "id": 488,
+  "en": "Cresselia",
+  "ja": "クレセリア",
+  "romaji": "Kureseria",
+  "trademark": "Cresselia"
+ },
+ {
+  "id": 489,
+  "en": "Phione",
+  "ja": "フィオネ",
+  "romaji": "Fione",
+  "trademark": "Phione"
+ },
+ {
+  "id": 490,
+  "en": "Manaphy",
+  "ja": "マナフィ",
+  "romaji": "Manafi",
+  "trademark": "Manaphy"
+ },
+ {
+  "id": 491,
+  "en": "Darkrai",
+  "ja": "ダークライ",
+  "romaji": "Dākurai",
+  "trademark": "Darkrai"
+ },
+ {
+  "id": 492,
+  "en": "Shaymin",
+  "ja": "シェイミ",
+  "romaji": "Sheimi",
+  "trademark": "Shaymin"
+ },
+ {
+  "id": 493,
+  "en": "Arceus",
+  "ja": "アルセウス",
+  "romaji": "Aruseusu",
+  "trademark": "Arceus"
+ },
+ {
+  "id": 494,
+  "en": "Victini",
+  "ja": "ビクティニ",
+  "romaji": "Bikutini",
+  "trademark": "Victini"
+ },
+ {
+  "id": 495,
+  "en": "Snivy",
+  "ja": "ツタージャ",
+  "romaji": "Tsutāja",
+  "trademark": "Tsutarja"
+ },
+ {
+  "id": 496,
+  "en": "Servine",
+  "ja": "ジャノビー",
+  "romaji": "Janobī",
+  "trademark": "Janovy"
+ },
+ {
+  "id": 497,
+  "en": "Serperior",
+  "ja": "ジャローダ",
+  "romaji": "Jarōda",
+  "trademark": "Jalorda"
+ },
+ {
+  "id": 498,
+  "en": "Tepig",
+  "ja": "ポカブ",
+  "romaji": "Pokabu",
+  "trademark": "Pokabu"
+ },
+ {
+  "id": 499,
+  "en": "Pignite",
+  "ja": "チャオブー",
+  "romaji": "Chaobū",
+  "trademark": "Chaoboo"
+ },
+ {
+  "id": 500,
+  "en": "Emboar",
+  "ja": "エンブオー",
+  "romaji": "Enbuō",
+  "trademark": "Enbuoh"
+ },
+ {
+  "id": 501,
+  "en": "Oshawott",
+  "ja": "ミジュマル",
+  "romaji": "Mijumaru",
+  "trademark": "Mijumaru"
+ },
+ {
+  "id": 502,
+  "en": "Dewott",
+  "ja": "フタチマル",
+  "romaji": "Futachimaru",
+  "trademark": "Futachimaru"
+ },
+ {
+  "id": 503,
+  "en": "Samurott",
+  "ja": "ダイケンキ",
+  "romaji": "Daikenki",
+  "trademark": "Daikenki"
+ },
+ {
+  "id": 504,
+  "en": "Patrat",
+  "ja": "ミネズミ",
+  "romaji": "Minezumi",
+  "trademark": "Minezumi"
+ },
+ {
+  "id": 505,
+  "en": "Watchog",
+  "ja": "ミルホッグ",
+  "romaji": "Miruhoggu",
+  "trademark": "Miruhog"
+ },
+ {
+  "id": 506,
+  "en": "Lillipup",
+  "ja": "ヨーテリー",
+  "romaji": "Yōterī",
+  "trademark": "Yorterrie"
+ },
+ {
+  "id": 507,
+  "en": "Herdier",
+  "ja": "ハーデリア",
+  "romaji": "Hāderia",
+  "trademark": "Herderrie"
+ },
+ {
+  "id": 508,
+  "en": "Stoutland",
+  "ja": "ムーランド",
+  "romaji": "Mūrando",
+  "trademark": "Mooland"
+ },
+ {
+  "id": 509,
+  "en": "Purrloin",
+  "ja": "チョロネコ",
+  "romaji": "Choroneko",
+  "trademark": "Choroneko"
+ },
+ {
+  "id": 510,
+  "en": "Liepard",
+  "ja": "レパルダス",
+  "romaji": "Reparudasu",
+  "trademark": "Lepardas"
+ },
+ {
+  "id": 511,
+  "en": "Pansage",
+  "ja": "ヤナップ",
+  "romaji": "Yanappu",
+  "trademark": "Yanappu"
+ },
+ {
+  "id": 512,
+  "en": "Simisage",
+  "ja": "ヤナッキー",
+  "romaji": "Yanakkī",
+  "trademark": "Yanakkie"
+ },
+ {
+  "id": 513,
+  "en": "Pansear",
+  "ja": "バオップ",
+  "romaji": "Baoppu",
+  "trademark": "Baoppu"
+ },
+ {
+  "id": 514,
+  "en": "Simisear",
+  "ja": "バオッキー",
+  "romaji": "Baokkī",
+  "trademark": "Baokkie"
+ },
+ {
+  "id": 515,
+  "en": "Panpour",
+  "ja": "ヒヤップ",
+  "romaji": "Hiyappu",
+  "trademark": "Hiyappu"
+ },
+ {
+  "id": 516,
+  "en": "Simipour",
+  "ja": "ヒヤッキー",
+  "romaji": "Hiyakkī",
+  "trademark": "Hiyakkie"
+ },
+ {
+  "id": 517,
+  "en": "Munna",
+  "ja": "ムンナ",
+  "romaji": "Munna",
+  "trademark": "Munna"
+ },
+ {
+  "id": 518,
+  "en": "Musharna",
+  "ja": "ムシャーナ",
+  "romaji": "Mushāna",
+  "trademark": "Musharna"
+ },
+ {
+  "id": 519,
+  "en": "Pidove",
+  "ja": "マメパト",
+  "romaji": "Mamepato",
+  "trademark": "Mamepato"
+ },
+ {
+  "id": 520,
+  "en": "Tranquill",
+  "ja": "ハトーボー",
+  "romaji": "Hatōbō",
+  "trademark": "Hatoboh"
+ },
+ {
+  "id": 521,
+  "en": "Unfezant",
+  "ja": "ケンホロウ",
+  "romaji": "Kenhorō",
+  "trademark": "Kenhallow"
+ },
+ {
+  "id": 522,
+  "en": "Blitzle",
+  "ja": "シママ",
+  "romaji": "Shimama",
+  "trademark": "Shimama"
+ },
+ {
+  "id": 523,
+  "en": "Zebstrika",
+  "ja": "ゼブライカ",
+  "romaji": "Zeburaika",
+  "trademark": "Zebraika"
+ },
+ {
+  "id": 524,
+  "en": "Roggenrola",
+  "ja": "ダンゴロ",
+  "romaji": "Dangoro",
+  "trademark": "Dangoro"
+ },
+ {
+  "id": 525,
+  "en": "Boldore",
+  "ja": "ガントル",
+  "romaji": "Gantoru",
+  "trademark": "Gantle"
+ },
+ {
+  "id": 526,
+  "en": "Gigalith",
+  "ja": "ギガイアス",
+  "romaji": "Gigaiasu",
+  "trademark": "Gigaiath"
+ },
+ {
+  "id": 527,
+  "en": "Woobat",
+  "ja": "コロモリ",
+  "romaji": "Koromori",
+  "trademark": "Koromori"
+ },
+ {
+  "id": 528,
+  "en": "Swoobat",
+  "ja": "ココロモリ",
+  "romaji": "Kokoromori",
+  "trademark": "Kokoromori"
+ },
+ {
+  "id": 529,
+  "en": "Drilbur",
+  "ja": "モグリュー",
+  "romaji": "Moguryū",
+  "trademark": "Mogurew"
+ },
+ {
+  "id": 530,
+  "en": "Excadrill",
+  "ja": "ドリュウズ",
+  "romaji": "Doryūzu",
+  "trademark": "Doryuzu"
+ },
+ {
+  "id": 531,
+  "en": "Audino",
+  "ja": "タブンネ",
+  "romaji": "Tabunne",
+  "trademark": "Tabunne"
+ },
+ {
+  "id": 532,
+  "en": "Timburr",
+  "ja": "ドッコラー",
+  "romaji": "Dokkorā",
+  "trademark": "Dokkorer"
+ },
+ {
+  "id": 533,
+  "en": "Gurdurr",
+  "ja": "ドテッコツ",
+  "romaji": "Dotekkotsu",
+  "trademark": "Dotekkotsu"
+ },
+ {
+  "id": 534,
+  "en": "Conkeldurr",
+  "ja": "ローブシン",
+  "romaji": "Rōbushin",
+  "trademark": "Roubushin"
+ },
+ {
+  "id": 535,
+  "en": "Tympole",
+  "ja": "オタマロ",
+  "romaji": "Otamaro",
+  "trademark": "Otamaro"
+ },
+ {
+  "id": 536,
+  "en": "Palpitoad",
+  "ja": "ガマガル",
+  "romaji": "Gamagaru",
+  "trademark": "Gamagaru"
+ },
+ {
+  "id": 537,
+  "en": "Seismitoad",
+  "ja": "ガマゲロゲ",
+  "romaji": "Gamageroge",
+  "trademark": "Gamageroge"
+ },
+ {
+  "id": 538,
+  "en": "Throh",
+  "ja": "ナゲキ",
+  "romaji": "Nageki",
+  "trademark": "Nageki"
+ },
+ {
+  "id": 539,
+  "en": "Sawk",
+  "ja": "ダゲキ",
+  "romaji": "Dageki",
+  "trademark": "Dageki"
+ },
+ {
+  "id": 540,
+  "en": "Sewaddle",
+  "ja": "クルミル",
+  "romaji": "Kurumiru",
+  "trademark": "Kurumiru"
+ },
+ {
+  "id": 541,
+  "en": "Swadloon",
+  "ja": "クルマユ",
+  "romaji": "Kurumayu",
+  "trademark": "Kurumayu"
+ },
+ {
+  "id": 542,
+  "en": "Leavanny",
+  "ja": "ハハコモリ",
+  "romaji": "Hahakomori",
+  "trademark": "Hahakomori"
+ },
+ {
+  "id": 543,
+  "en": "Venipede",
+  "ja": "フシデ",
+  "romaji": "Fushide",
+  "trademark": "Fushide"
+ },
+ {
+  "id": 544,
+  "en": "Whirlipede",
+  "ja": "ホイーガ",
+  "romaji": "Hoīga",
+  "trademark": "Wheega"
+ },
+ {
+  "id": 545,
+  "en": "Scolipede",
+  "ja": "ペンドラー",
+  "romaji": "Pendorā",
+  "trademark": "Pendror"
+ },
+ {
+  "id": 546,
+  "en": "Cottonee",
+  "ja": "モンメン",
+  "romaji": "Monmen",
+  "trademark": "Monmen"
+ },
+ {
+  "id": 547,
+  "en": "Whimsicott",
+  "ja": "エルフーン",
+  "romaji": "Erufūn",
+  "trademark": "Elfuun"
+ },
+ {
+  "id": 548,
+  "en": "Petilil",
+  "ja": "チュリネ",
+  "romaji": "Churine",
+  "trademark": "Churine"
+ },
+ {
+  "id": 549,
+  "en": "Lilligant",
+  "ja": "ドレディア",
+  "romaji": "Doredia",
+  "trademark": "Dredear"
+ },
+ {
+  "id": 550,
+  "en": "Basculin",
+  "ja": "バスラオ",
+  "romaji": "Basurao",
+  "trademark": "Bassrao"
+ },
+ {
+  "id": 551,
+  "en": "Sandile",
+  "ja": "メグロコ",
+  "romaji": "Meguroko",
+  "trademark": "Meguroco"
+ },
+ {
+  "id": 552,
+  "en": "Krokorok",
+  "ja": "ワルビル",
+  "romaji": "Warubiru",
+  "trademark": "Waruvile"
+ },
+ {
+  "id": 553,
+  "en": "Krookodile",
+  "ja": "ワルビアル",
+  "romaji": "Warubiaru",
+  "trademark": "Waruvial"
+ },
+ {
+  "id": 554,
+  "en": "Darumaka",
+  "ja": "ダルマッカ",
+  "romaji": "Darumakka",
+  "trademark": "Darumakka"
+ },
+ {
+  "id": 555,
+  "en": "Darmanitan",
+  "ja": "ヒヒダルマ",
+  "romaji": "Hihidaruma",
+  "trademark": "Hihidaruma"
+ },
+ {
+  "id": 556,
+  "en": "Maractus",
+  "ja": "マラカッチ",
+  "romaji": "Marakatchi",
+  "trademark": "Maracacchi"
+ },
+ {
+  "id": 557,
+  "en": "Dwebble",
+  "ja": "イシズマイ",
+  "romaji": "Ishizumai",
+  "trademark": "Ishizumai"
+ },
+ {
+  "id": 558,
+  "en": "Crustle",
+  "ja": "イワパレス",
+  "romaji": "Iwaparesu",
+  "trademark": "Iwapalace"
+ },
+ {
+  "id": 559,
+  "en": "Scraggy",
+  "ja": "ズルッグ",
+  "romaji": "Zuruggu",
+  "trademark": "Zuruggu"
+ },
+ {
+  "id": 560,
+  "en": "Scrafty",
+  "ja": "ズルズキン",
+  "romaji": "Zuruzukin",
+  "trademark": "Zuruzukin"
+ },
+ {
+  "id": 561,
+  "en": "Sigilyph",
+  "ja": "シンボラー",
+  "romaji": "Shinborā",
+  "trademark": "Symboler"
+ },
+ {
+  "id": 562,
+  "en": "Yamask",
+  "ja": "デスマス",
+  "romaji": "Desumasu",
+  "trademark": "Desumasu"
+ },
+ {
+  "id": 563,
+  "en": "Cofagrigus",
+  "ja": "デスカーン",
+  "romaji": "Desukān",
+  "trademark": "Desukarn"
+ },
+ {
+  "id": 564,
+  "en": "Tirtouga",
+  "ja": "プロトーガ",
+  "romaji": "Purotōga",
+  "trademark": "Protoga"
+ },
+ {
+  "id": 565,
+  "en": "Carracosta",
+  "ja": "アバゴーラ",
+  "romaji": "Abagōra",
+  "trademark": "Abagoura"
+ },
+ {
+  "id": 566,
+  "en": "Archen",
+  "ja": "アーケン",
+  "romaji": "Āken",
+  "trademark": "Archen"
+ },
+ {
+  "id": 567,
+  "en": "Archeops",
+  "ja": "アーケオス",
+  "romaji": "Ākeosu",
+  "trademark": "Archeos"
+ },
+ {
+  "id": 568,
+  "en": "Trubbish",
+  "ja": "ヤブクロン",
+  "romaji": "Yabukuron",
+  "trademark": "Yabukuron"
+ },
+ {
+  "id": 569,
+  "en": "Garbodor",
+  "ja": "ダストダス",
+  "romaji": "Dasutodasu",
+  "trademark": "Dustdas"
+ },
+ {
+  "id": 570,
+  "en": "Zorua",
+  "ja": "ゾロア",
+  "romaji": "Zoroa",
+  "trademark": "Zorua"
+ },
+ {
+  "id": 571,
+  "en": "Zoroark",
+  "ja": "ゾロアーク",
+  "romaji": "Zoroāku",
+  "trademark": "Zoroark"
+ },
+ {
+  "id": 572,
+  "en": "Minccino",
+  "ja": "チラーミィ",
+  "romaji": "Chirāmī",
+  "trademark": "Chillarmy"
+ },
+ {
+  "id": 573,
+  "en": "Cinccino",
+  "ja": "チラチーノ",
+  "romaji": "Chirachīno",
+  "trademark": "Chillaccino"
+ },
+ {
+  "id": 574,
+  "en": "Gothita",
+  "ja": "ゴチム",
+  "romaji": "Gochimu",
+  "trademark": "Gothimu"
+ },
+ {
+  "id": 575,
+  "en": "Gothorita",
+  "ja": "ゴチミル",
+  "romaji": "Gochimiru",
+  "trademark": "Gothimiru"
+ },
+ {
+  "id": 576,
+  "en": "Gothitelle",
+  "ja": "ゴチルゼル",
+  "romaji": "Gochiruzeru",
+  "trademark": "Gothiruselle"
+ },
+ {
+  "id": 577,
+  "en": "Solosis",
+  "ja": "ユニラン",
+  "romaji": "Yuniran",
+  "trademark": "Uniran"
+ },
+ {
+  "id": 578,
+  "en": "Duosion",
+  "ja": "ダブラン",
+  "romaji": "Daburan",
+  "trademark": "Doublan"
+ },
+ {
+  "id": 579,
+  "en": "Reuniclus",
+  "ja": "ランクルス",
+  "romaji": "Rankurusu",
+  "trademark": "Lanculus"
+ },
+ {
+  "id": 580,
+  "en": "Ducklett",
+  "ja": "コアルヒー",
+  "romaji": "Koaruhī",
+  "trademark": "Koaruhie"
+ },
+ {
+  "id": 581,
+  "en": "Swanna",
+  "ja": "スワンナ",
+  "romaji": "Suwanna",
+  "trademark": "Swanna"
+ },
+ {
+  "id": 582,
+  "en": "Vanillite",
+  "ja": "バニプッチ",
+  "romaji": "Baniputchi",
+  "trademark": "Vanipeti"
+ },
+ {
+  "id": 583,
+  "en": "Vanillish",
+  "ja": "バニリッチ",
+  "romaji": "Baniritchi",
+  "trademark": "Vanirich"
+ },
+ {
+  "id": 584,
+  "en": "Vanilluxe",
+  "ja": "バイバニラ",
+  "romaji": "Baibanira",
+  "trademark": "Baivanilla"
+ },
+ {
+  "id": 585,
+  "en": "Deerling",
+  "ja": "シキジカ",
+  "romaji": "Shikijika",
+  "trademark": "Shikijika"
+ },
+ {
+  "id": 586,
+  "en": "Sawsbuck",
+  "ja": "メブキジカ",
+  "romaji": "Mebukijika",
+  "trademark": "Mebukijika"
+ },
+ {
+  "id": 587,
+  "en": "Emolga",
+  "ja": "エモンガ",
+  "romaji": "Emonga",
+  "trademark": "Emolga"
+ },
+ {
+  "id": 588,
+  "en": "Karrablast",
+  "ja": "カブルモ",
+  "romaji": "Kaburumo",
+  "trademark": "Kaburumo"
+ },
+ {
+  "id": 589,
+  "en": "Escavalier",
+  "ja": "シュバルゴ",
+  "romaji": "Shubarugo",
+  "trademark": "Chevargo"
+ },
+ {
+  "id": 590,
+  "en": "Foongus",
+  "ja": "タマゲタケ",
+  "romaji": "Tamagetake",
+  "trademark": "Tamagetake"
+ },
+ {
+  "id": 591,
+  "en": "Amoonguss",
+  "ja": "モロバレル",
+  "romaji": "Morobareru",
+  "trademark": "Morobareru"
+ },
+ {
+  "id": 592,
+  "en": "Frillish",
+  "ja": "プルリル",
+  "romaji": "Pururiru",
+  "trademark": "Pururill"
+ },
+ {
+  "id": 593,
+  "en": "Jellicent",
+  "ja": "ブルンゲル",
+  "romaji": "Burungeru",
+  "trademark": "Burungel"
+ },
+ {
+  "id": 594,
+  "en": "Alomomola",
+  "ja": "ママンボウ",
+  "romaji": "Mamanbō",
+  "trademark": "Mamanbou"
+ },
+ {
+  "id": 595,
+  "en": "Joltik",
+  "ja": "バチュル",
+  "romaji": "Bachuru",
+  "trademark": "Bachuru"
+ },
+ {
+  "id": 596,
+  "en": "Galvantula",
+  "ja": "デンチュラ",
+  "romaji": "Denchura",
+  "trademark": "Dentula"
+ },
+ {
+  "id": 597,
+  "en": "Ferroseed",
+  "ja": "テッシード",
+  "romaji": "Tesshīdo",
+  "trademark": "Tesseed"
+ },
+ {
+  "id": 598,
+  "en": "Ferrothorn",
+  "ja": "ナットレイ",
+  "romaji": "Nattorei",
+  "trademark": "Nutrey"
+ },
+ {
+  "id": 599,
+  "en": "Klink",
+  "ja": "ギアル",
+  "romaji": "Giaru",
+  "trademark": "Giaru"
+ },
+ {
+  "id": 600,
+  "en": "Klang",
+  "ja": "ギギアル",
+  "romaji": "Gigiaru",
+  "trademark": "Gigiaru"
+ },
+ {
+  "id": 601,
+  "en": "Klinklang",
+  "ja": "ギギギアル",
+  "romaji": "Gigigiaru",
+  "trademark": "Gigigiaru"
+ },
+ {
+  "id": 602,
+  "en": "Tynamo",
+  "ja": "シビシラス",
+  "romaji": "Shibishirasu",
+  "trademark": "Shibishirasu"
+ },
+ {
+  "id": 603,
+  "en": "Eelektrik",
+  "ja": "シビビール",
+  "romaji": "Shibibīru",
+  "trademark": "Shibibeel"
+ },
+ {
+  "id": 604,
+  "en": "Eelektross",
+  "ja": "シビルドン",
+  "romaji": "Shibirudon",
+  "trademark": "Shibirudon"
+ },
+ {
+  "id": 605,
+  "en": "Elgyem",
+  "ja": "リグレー",
+  "romaji": "Rigurē",
+  "trademark": "Ligray"
+ },
+ {
+  "id": 606,
+  "en": "Beheeyem",
+  "ja": "オーベム",
+  "romaji": "Ōbemu",
+  "trademark": "Ohbem"
+ },
+ {
+  "id": 607,
+  "en": "Litwick",
+  "ja": "ヒトモシ",
+  "romaji": "Hitomoshi",
+  "trademark": "Hitomoshi"
+ },
+ {
+  "id": 608,
+  "en": "Lampent",
+  "ja": "ランプラー",
+  "romaji": "Ranpurā",
+  "trademark": "Lampler"
+ },
+ {
+  "id": 609,
+  "en": "Chandelure",
+  "ja": "シャンデラ",
+  "romaji": "Shandera",
+  "trademark": "Chandela"
+ },
+ {
+  "id": 610,
+  "en": "Axew",
+  "ja": "キバゴ",
+  "romaji": "Kibago",
+  "trademark": "Kibago"
+ },
+ {
+  "id": 611,
+  "en": "Fraxure",
+  "ja": "オノンド",
+  "romaji": "Onondo",
+  "trademark": "Onondo"
+ },
+ {
+  "id": 612,
+  "en": "Haxorus",
+  "ja": "オノノクス",
+  "romaji": "Ononokusu",
+  "trademark": "Ononokus"
+ },
+ {
+  "id": 613,
+  "en": "Cubchoo",
+  "ja": "クマシュン",
+  "romaji": "Kumashun",
+  "trademark": "Kumasyun"
+ },
+ {
+  "id": 614,
+  "en": "Beartic",
+  "ja": "ツンベアー",
+  "romaji": "Tsunbeā",
+  "trademark": "Tunbear"
+ },
+ {
+  "id": 615,
+  "en": "Cryogonal",
+  "ja": "フリージオ",
+  "romaji": "Furījio",
+  "trademark": "Freegeo"
+ },
+ {
+  "id": 616,
+  "en": "Shelmet",
+  "ja": "チョボマキ",
+  "romaji": "Chobomaki",
+  "trademark": "Chobomaki"
+ },
+ {
+  "id": 617,
+  "en": "Accelgor",
+  "ja": "アギルダー",
+  "romaji": "Agirudā",
+  "trademark": "Agilder"
+ },
+ {
+  "id": 618,
+  "en": "Stunfisk",
+  "ja": "マッギョ",
+  "romaji": "Maggyo",
+  "trademark": "Maggyo"
+ },
+ {
+  "id": 619,
+  "en": "Mienfoo",
+  "ja": "コジョフー",
+  "romaji": "Kojofū",
+  "trademark": "Kojofu"
+ },
+ {
+  "id": 620,
+  "en": "Mienshao",
+  "ja": "コジョンド",
+  "romaji": "Kojondo",
+  "trademark": "Kojondo"
+ },
+ {
+  "id": 621,
+  "en": "Druddigon",
+  "ja": "クリムガン",
+  "romaji": "Kurimugan",
+  "trademark": "Crimgan"
+ },
+ {
+  "id": 622,
+  "en": "Golett",
+  "ja": "ゴビット",
+  "romaji": "Gobitto",
+  "trademark": "Gobit"
+ },
+ {
+  "id": 623,
+  "en": "Golurk",
+  "ja": "ゴルーグ",
+  "romaji": "Gorūgu",
+  "trademark": "Goloog"
+ },
+ {
+  "id": 624,
+  "en": "Pawniard",
+  "ja": "コマタナ",
+  "romaji": "Komatana",
+  "trademark": "Komatana"
+ },
+ {
+  "id": 625,
+  "en": "Bisharp",
+  "ja": "キリキザン",
+  "romaji": "Kirikizan",
+  "trademark": "Kirikizan"
+ },
+ {
+  "id": 626,
+  "en": "Bouffalant",
+  "ja": "バッフロン",
+  "romaji": "Baffuron",
+  "trademark": "Buffron"
+ },
+ {
+  "id": 627,
+  "en": "Rufflet",
+  "ja": "ワシボン",
+  "romaji": "Washibon",
+  "trademark": "Washibon"
+ },
+ {
+  "id": 628,
+  "en": "Braviary",
+  "ja": "ウォーグル",
+  "romaji": "Wōguru",
+  "trademark": "Warrgle"
+ },
+ {
+  "id": 629,
+  "en": "Vullaby",
+  "ja": "バルチャイ",
+  "romaji": "Baruchai",
+  "trademark": "Valchai"
+ },
+ {
+  "id": 630,
+  "en": "Mandibuzz",
+  "ja": "バルジーナ",
+  "romaji": "Barujīna",
+  "trademark": "Vulgina"
+ },
+ {
+  "id": 631,
+  "en": "Heatmor",
+  "ja": "クイタラン",
+  "romaji": "Kuitaran",
+  "trademark": "Kuitaran"
+ },
+ {
+  "id": 632,
+  "en": "Durant",
+  "ja": "アイアント",
+  "romaji": "Aianto",
+  "trademark": "Aiant"
+ },
+ {
+  "id": 633,
+  "en": "Deino",
+  "ja": "モノズ",
+  "romaji": "Monozu",
+  "trademark": "Monozu"
+ },
+ {
+  "id": 634,
+  "en": "Zweilous",
+  "ja": "ジヘッド",
+  "romaji": "Jiheddo",
+  "trademark": "Dihead"
+ },
+ {
+  "id": 635,
+  "en": "Hydreigon",
+  "ja": "サザンドラ",
+  "romaji": "Sazandora",
+  "trademark": "Sazandora"
+ },
+ {
+  "id": 636,
+  "en": "Larvesta",
+  "ja": "メラルバ",
+  "romaji": "Meraruba",
+  "trademark": "Merlarva"
+ },
+ {
+  "id": 637,
+  "en": "Volcarona",
+  "ja": "ウルガモス",
+  "romaji": "Urugamosu",
+  "trademark": "Ulgamoth"
+ },
+ {
+  "id": 638,
+  "en": "Cobalion",
+  "ja": "コバルオン",
+  "romaji": "Kobaruon",
+  "trademark": "Cobalon"
+ },
+ {
+  "id": 639,
+  "en": "Terrakion",
+  "ja": "テラキオン",
+  "romaji": "Terakion",
+  "trademark": "Terrakion"
+ },
+ {
+  "id": 640,
+  "en": "Virizion",
+  "ja": "ビリジオン",
+  "romaji": "Birijion",
+  "trademark": "Virizion"
+ },
+ {
+  "id": 641,
+  "en": "Tornadus",
+  "ja": "トルネロス",
+  "romaji": "Torunerosu",
+  "trademark": "Tornelos"
+ },
+ {
+  "id": 642,
+  "en": "Thundurus",
+  "ja": "ボルトロス",
+  "romaji": "Borutorosu",
+  "trademark": "Voltolos"
+ },
+ {
+  "id": 643,
+  "en": "Reshiram",
+  "ja": "レシラム",
+  "romaji": "Reshiramu",
+  "trademark": "Reshiram"
+ },
+ {
+  "id": 644,
+  "en": "Zekrom",
+  "ja": "ゼクロム",
+  "romaji": "Zekuromu",
+  "trademark": "Zekrom"
+ },
+ {
+  "id": 645,
+  "en": "Landorus",
+  "ja": "ランドロス",
+  "romaji": "Randorosu",
+  "trademark": "Landlos"
+ },
+ {
+  "id": 646,
+  "en": "Kyurem",
+  "ja": "キュレム",
+  "romaji": "Kyuremu",
+  "trademark": "Kyurem"
+ },
+ {
+  "id": 647,
+  "en": "Keldeo",
+  "ja": "ケルディオ",
+  "romaji": "Kerudio",
+  "trademark": "Keldeo"
+ },
+ {
+  "id": 648,
+  "en": "Meloetta",
+  "ja": "メロエッタ",
+  "romaji": "Meroetta",
+  "trademark": "Meloetta"
+ },
+ {
+  "id": 649,
+  "en": "Genesect",
+  "ja": "ゲノセクト",
+  "romaji": "Genosekuto",
+  "trademark": "Genesect"
+ },
+ {
+  "id": 650,
+  "en": "Chespin",
+  "ja": "ハリマロン",
+  "romaji": "Harimaron",
+  "trademark": "Harimaron"
+ },
+ {
+  "id": 651,
+  "en": "Quilladin",
+  "ja": "ハリボーグ",
+  "romaji": "Haribōgu",
+  "trademark": "Hariborg"
+ },
+ {
+  "id": 652,
+  "en": "Chesnaught",
+  "ja": "ブリガロン",
+  "romaji": "Burigaron",
+  "trademark": "Brigarron"
+ },
+ {
+  "id": 653,
+  "en": "Fennekin",
+  "ja": "フォッコ",
+  "romaji": "Fokko",
+  "trademark": "Fokko"
+ },
+ {
+  "id": 654,
+  "en": "Braixen",
+  "ja": "テールナー",
+  "romaji": "Tērunā",
+  "trademark": "Tairenar"
+ },
+ {
+  "id": 655,
+  "en": "Delphox",
+  "ja": "マフォクシー",
+  "romaji": "Mafokushī",
+  "trademark": "Mahoxy"
+ },
+ {
+  "id": 656,
+  "en": "Froakie",
+  "ja": "ケロマツ",
+  "romaji": "Keromatsu",
+  "trademark": "Keromatsu"
+ },
+ {
+  "id": 657,
+  "en": "Frogadier",
+  "ja": "ゲコガシラ",
+  "romaji": "Gekogashira",
+  "trademark": "Gekogashira"
+ },
+ {
+  "id": 658,
+  "en": "Greninja",
+  "ja": "ゲッコウガ",
+  "romaji": "Gekkōga",
+  "trademark": "Gekkouga"
+ },
+ {
+  "id": 659,
+  "en": "Bunnelby",
+  "ja": "ホルビー",
+  "romaji": "Horubī",
+  "trademark": "Horubee"
+ },
+ {
+  "id": 660,
+  "en": "Diggersby",
+  "ja": "ホルード",
+  "romaji": "Horūdo",
+  "trademark": "Horudo"
+ },
+ {
+  "id": 661,
+  "en": "Fletchling",
+  "ja": "ヤヤコマ",
+  "romaji": "Yayakoma",
+  "trademark": "Yayakoma"
+ },
+ {
+  "id": 662,
+  "en": "Fletchinder",
+  "ja": "ヒノヤコマ",
+  "romaji": "Hinoyakoma",
+  "trademark": "Hinoyakoma"
+ },
+ {
+  "id": 663,
+  "en": "Talonflame",
+  "ja": "ファイアロー",
+  "romaji": "Faiarō",
+  "trademark": "Fiarrow"
+ },
+ {
+  "id": 664,
+  "en": "Scatterbug",
+  "ja": "コフキムシ",
+  "romaji": "Kofukimushi",
+  "trademark": "Kofukimushi"
+ },
+ {
+  "id": 665,
+  "en": "Spewpa",
+  "ja": "コフーライ",
+  "romaji": "Kofūrai",
+  "trademark": "Kofuurai"
+ },
+ {
+  "id": 666,
+  "en": "Vivillon",
+  "ja": "ビビヨン",
+  "romaji": "Bibiyon",
+  "trademark": "Viviyon"
+ },
+ {
+  "id": 667,
+  "en": "Litleo",
+  "ja": "シシコ",
+  "romaji": "Shishiko",
+  "trademark": "Shishiko"
+ },
+ {
+  "id": 668,
+  "en": "Pyroar",
+  "ja": "カエンジシ",
+  "romaji": "Kaenjishi",
+  "trademark": "Kaenjishi"
+ },
+ {
+  "id": 669,
+  "en": "Flabébé",
+  "ja": "フラベベ",
+  "romaji": "Furabebe",
+  "trademark": "Flabebe"
+ },
+ {
+  "id": 670,
+  "en": "Floette",
+  "ja": "フラエッテ",
+  "romaji": "Furaette",
+  "trademark": "Floette"
+ },
+ {
+  "id": 671,
+  "en": "Florges",
+  "ja": "フラージェス",
+  "romaji": "Furājesu",
+  "trademark": "Florges"
+ },
+ {
+  "id": 672,
+  "en": "Skiddo",
+  "ja": "メェークル",
+  "romaji": "Mēkuru",
+  "trademark": "Meecle"
+ },
+ {
+  "id": 673,
+  "en": "Gogoat",
+  "ja": "ゴーゴート",
+  "romaji": "Gōgōto",
+  "trademark": "Gogoat"
+ },
+ {
+  "id": 674,
+  "en": "Pancham",
+  "ja": "ヤンチャム",
+  "romaji": "Yanchamu",
+  "trademark": "Yancham"
+ },
+ {
+  "id": 675,
+  "en": "Pangoro",
+  "ja": "ゴロンダ",
+  "romaji": "Goronda",
+  "trademark": "Goronda"
+ },
+ {
+  "id": 676,
+  "en": "Furfrou",
+  "ja": "トリミアン",
+  "romaji": "Torimian",
+  "trademark": "Trimmien"
+ },
+ {
+  "id": 677,
+  "en": "Espurr",
+  "ja": "ニャスパー",
+  "romaji": "Nyasupā",
+  "trademark": "Nyasper"
+ },
+ {
+  "id": 678,
+  "en": "Meowstic",
+  "ja": "ニャオニクス",
+  "romaji": "Nyaonikusu",
+  "trademark": "Nyaonix"
+ },
+ {
+  "id": 679,
+  "en": "Honedge",
+  "ja": "ヒトツキ",
+  "romaji": "Hitotsuki",
+  "trademark": "Hitotsuki"
+ },
+ {
+  "id": 680,
+  "en": "Doublade",
+  "ja": "ニダンギル",
+  "romaji": "Nidangiru",
+  "trademark": "Nidangill"
+ },
+ {
+  "id": 681,
+  "en": "Aegislash",
+  "ja": "ギルガルド",
+  "romaji": "Girugarudo",
+  "trademark": "Gillgard"
+ },
+ {
+  "id": 682,
+  "en": "Spritzee",
+  "ja": "シュシュプ",
+  "romaji": "Shushupu",
+  "trademark": "Shushupu"
+ },
+ {
+  "id": 683,
+  "en": "Aromatisse",
+  "ja": "フレフワン",
+  "romaji": "Furefuwan",
+  "trademark": "Frefuwan"
+ },
+ {
+  "id": 684,
+  "en": "Swirlix",
+  "ja": "ペロッパフ",
+  "romaji": "Peroppafu",
+  "trademark": "Peroppafu"
+ },
+ {
+  "id": 685,
+  "en": "Slurpuff",
+  "ja": "ペロリーム",
+  "romaji": "Perorīmu",
+  "trademark": "Peroream"
+ },
+ {
+  "id": 686,
+  "en": "Inkay",
+  "ja": "マーイーカ",
+  "romaji": "Māīka",
+  "trademark": "Maaiika"
+ },
+ {
+  "id": 687,
+  "en": "Malamar",
+  "ja": "カラマネロ",
+  "romaji": "Karamanero",
+  "trademark": "Calamanero"
+ },
+ {
+  "id": 688,
+  "en": "Binacle",
+  "ja": "カメテテ",
+  "romaji": "Kametete",
+  "trademark": "Kametete"
+ },
+ {
+  "id": 689,
+  "en": "Barbaracle",
+  "ja": "ガメノデス",
+  "romaji": "Gamenodesu",
+  "trademark": "Gamenodes"
+ },
+ {
+  "id": 690,
+  "en": "Skrelp",
+  "ja": "クズモー",
+  "romaji": "Kuzumō",
+  "trademark": "Kuzumo"
+ },
+ {
+  "id": 691,
+  "en": "Dragalge",
+  "ja": "ドラミドロ",
+  "romaji": "Doramidoro",
+  "trademark": "Dramidoro"
+ },
+ {
+  "id": 692,
+  "en": "Clauncher",
+  "ja": "ウデッポウ",
+  "romaji": "Udeppō",
+  "trademark": "Udeppou"
+ },
+ {
+  "id": 693,
+  "en": "Clawitzer",
+  "ja": "ブロスター",
+  "romaji": "Burosutā",
+  "trademark": "Bloster"
+ },
+ {
+  "id": 694,
+  "en": "Helioptile",
+  "ja": "エリキテル",
+  "romaji": "Erikiteru",
+  "trademark": "Erikiteru"
+ },
+ {
+  "id": 695,
+  "en": "Heliolisk",
+  "ja": "エレザード",
+  "romaji": "Erezādo",
+  "trademark": "Elezard"
+ },
+ {
+  "id": 696,
+  "en": "Tyrunt",
+  "ja": "チゴラス",
+  "romaji": "Chigorasu",
+  "trademark": "Chigoras"
+ },
+ {
+  "id": 697,
+  "en": "Tyrantrum",
+  "ja": "ガチゴラス",
+  "romaji": "Gachigorasu",
+  "trademark": "Gachigoras"
+ },
+ {
+  "id": 698,
+  "en": "Amaura",
+  "ja": "アマルス",
+  "romaji": "Amarusu",
+  "trademark": "Amarus"
+ },
+ {
+  "id": 699,
+  "en": "Aurorus",
+  "ja": "アマルルガ",
+  "romaji": "Amaruruga",
+  "trademark": "Amaruruga"
+ },
+ {
+  "id": 700,
+  "en": "Sylveon",
+  "ja": "ニンフィア",
+  "romaji": "Ninfia",
+  "trademark": "Nymphia"
+ },
+ {
+  "id": 701,
+  "en": "Hawlucha",
+  "ja": "ルチャブル",
+  "romaji": "Ruchaburu",
+  "trademark": "Luchabull"
+ },
+ {
+  "id": 702,
+  "en": "Dedenne",
+  "ja": "デデンネ",
+  "romaji": "Dedenne",
+  "trademark": "Dedenne"
+ },
+ {
+  "id": 703,
+  "en": "Carbink",
+  "ja": "メレシー",
+  "romaji": "Mereshī",
+  "trademark": "Melecie"
+ },
+ {
+  "id": 704,
+  "en": "Goomy",
+  "ja": "ヌメラ",
+  "romaji": "Numera",
+  "trademark": "Numera"
+ },
+ {
+  "id": 705,
+  "en": "Sliggoo",
+  "ja": "ヌメイル",
+  "romaji": "Numeiru",
+  "trademark": "Numeil"
+ },
+ {
+  "id": 706,
+  "en": "Goodra",
+  "ja": "ヌメルゴン",
+  "romaji": "Numerugon",
+  "trademark": "Numelgon"
+ },
+ {
+  "id": 707,
+  "en": "Klefki",
+  "ja": "クレッフィ",
+  "romaji": "Kureffi",
+  "trademark": "Cleffy"
+ },
+ {
+  "id": 708,
+  "en": "Phantump",
+  "ja": "ボクレー",
+  "romaji": "Bokurē",
+  "trademark": "Bokurei"
+ },
+ {
+  "id": 709,
+  "en": "Trevenant",
+  "ja": "オーロット",
+  "romaji": "Ōrotto",
+  "trademark": "Ohrot"
+ },
+ {
+  "id": 710,
+  "en": "Pumpkaboo",
+  "ja": "バケッチャ",
+  "romaji": "Baketcha",
+  "trademark": "Bakeccha"
+ },
+ {
+  "id": 711,
+  "en": "Gourgeist",
+  "ja": "パンプジン",
+  "romaji": "Panpujin",
+  "trademark": "Pumpjin"
+ },
+ {
+  "id": 712,
+  "en": "Bergmite",
+  "ja": "カチコール",
+  "romaji": "Kachikōru",
+  "trademark": "Kachikohru"
+ },
+ {
+  "id": 713,
+  "en": "Avalugg",
+  "ja": "クレベース",
+  "romaji": "Kurebēsu",
+  "trademark": "Crebase"
+ },
+ {
+  "id": 714,
+  "en": "Noibat",
+  "ja": "オンバット",
+  "romaji": "Onbatto",
+  "trademark": "Onbat"
+ },
+ {
+  "id": 715,
+  "en": "Noivern",
+  "ja": "オンバーン",
+  "romaji": "Onbān",
+  "trademark": "Onvern"
+ },
+ {
+  "id": 716,
+  "en": "Xerneas",
+  "ja": "ゼルネアス",
+  "romaji": "Zeruneasu",
+  "trademark": "Xerneas"
+ },
+ {
+  "id": 717,
+  "en": "Yveltal",
+  "ja": "イベルタル",
+  "romaji": "Iberutaru",
+  "trademark": "Yveltal"
+ },
+ {
+  "id": 718,
+  "en": "Zygarde",
+  "ja": "ジガルデ",
+  "romaji": "Jigarude",
+  "trademark": "Zygarde"
+ },
+ {
+  "id": 719,
+  "en": "Diancie",
+  "ja": "ディアンシー",
+  "romaji": "Dianshī",
+  "trademark": "Diancie"
+ },
+ {
+  "id": 720,
+  "en": "Hoopa",
+  "ja": "フーパ",
+  "romaji": "Fūpa",
+  "trademark": "Hoopa"
+ },
+ {
+  "id": 721,
+  "en": "Volcanion",
+  "ja": "ボルケニオン",
+  "romaji": "Borukenion",
+  "trademark": "Volcanion"
+ },
+ {
+  "id": 722,
+  "en": "Rowlet",
+  "ja": "モクロー",
+  "romaji": "Mokurō",
+  "trademark": "Mokuroh"
+ },
+ {
+  "id": 723,
+  "en": "Dartrix",
+  "ja": "フクスロー",
+  "romaji": "Fukusurō",
+  "trademark": "Fukuthrow"
+ },
+ {
+  "id": 724,
+  "en": "Decidueye",
+  "ja": "ジュナイパー",
+  "romaji": "Junaipā",
+  "trademark": "Junaiper"
+ },
+ {
+  "id": 725,
+  "en": "Litten",
+  "ja": "ニャビー",
+  "romaji": "Nyabī",
+  "trademark": "Nyabby"
+ },
+ {
+  "id": 726,
+  "en": "Torracat",
+  "ja": "ニャヒート",
+  "romaji": "Nyahīto",
+  "trademark": "Nyaheat"
+ },
+ {
+  "id": 727,
+  "en": "Incineroar",
+  "ja": "ガオガエン",
+  "romaji": "Gaogaen",
+  "trademark": "Gaogaen"
+ },
+ {
+  "id": 728,
+  "en": "Popplio",
+  "ja": "アシマリ",
+  "romaji": "Ashimari",
+  "trademark": "Ashimari"
+ },
+ {
+  "id": 729,
+  "en": "Brionne",
+  "ja": "オシャマリ",
+  "romaji": "Oshamari",
+  "trademark": "Osyamari"
+ },
+ {
+  "id": 730,
+  "en": "Primarina",
+  "ja": "アシレーヌ",
+  "romaji": "Ashirēnu",
+  "trademark": "Ashirene"
+ },
+ {
+  "id": 731,
+  "en": "Pikipek",
+  "ja": "ツツケラ",
+  "romaji": "Tsutsukera",
+  "trademark": "Tsutsukera"
+ },
+ {
+  "id": 732,
+  "en": "Trumbeak",
+  "ja": "ケララッパ",
+  "romaji": "Kerarappa",
+  "trademark": "Kerarappa"
+ },
+ {
+  "id": 733,
+  "en": "Toucannon",
+  "ja": "ドデカバシ",
+  "romaji": "Dodekabashi",
+  "trademark": "Dodekabashi"
+ },
+ {
+  "id": 734,
+  "en": "Yungoos",
+  "ja": "ヤングース",
+  "romaji": "Yangūsu",
+  "trademark": "Youngoose"
+ },
+ {
+  "id": 735,
+  "en": "Gumshoos",
+  "ja": "デカグース",
+  "romaji": "Dekagūsu",
+  "trademark": "Dekagoose"
+ },
+ {
+  "id": 736,
+  "en": "Grubbin",
+  "ja": "アゴジムシ",
+  "romaji": "Agojimushi",
+  "trademark": "Agojimushi"
+ },
+ {
+  "id": 737,
+  "en": "Charjabug",
+  "ja": "デンヂムシ",
+  "romaji": "Denjimushi",
+  "trademark": "Dendimushi"
+ },
+ {
+  "id": 738,
+  "en": "Vikavolt",
+  "ja": "クワガノン",
+  "romaji": "Kuwaganon",
+  "trademark": "Kuwagannon"
+ },
+ {
+  "id": 739,
+  "en": "Crabrawler",
+  "ja": "マケンカニ",
+  "romaji": "Makenkani",
+  "trademark": "Makenkani"
+ },
+ {
+  "id": 740,
+  "en": "Crabominable",
+  "ja": "ケケンカニ",
+  "romaji": "Kekenkani",
+  "trademark": "Kekenkani"
+ },
+ {
+  "id": 741,
+  "en": "Oricorio",
+  "ja": "オドリドリ",
+  "romaji": "Odoridori",
+  "trademark": "Odoridori"
+ },
+ {
+  "id": 742,
+  "en": "Cutiefly",
+  "ja": "アブリー",
+  "romaji": "Aburī",
+  "trademark": "Abuly"
+ },
+ {
+  "id": 743,
+  "en": "Ribombee",
+  "ja": "アブリボン",
+  "romaji": "Aburibon",
+  "trademark": "Aburibbon"
+ },
+ {
+  "id": 744,
+  "en": "Rockruff",
+  "ja": "イワンコ",
+  "romaji": "Iwanko",
+  "trademark": "Iwanko"
+ },
+ {
+  "id": 745,
+  "en": "Lycanroc",
+  "ja": "ルガルガン",
+  "romaji": "Rugarugan",
+  "trademark": "Lugarugan"
+ },
+ {
+  "id": 746,
+  "en": "Wishiwashi",
+  "ja": "ヨワシ",
+  "romaji": "Yowashi",
+  "trademark": "Yowashi"
+ },
+ {
+  "id": 747,
+  "en": "Mareanie",
+  "ja": "ヒドイデ",
+  "romaji": "Hidoide",
+  "trademark": "Hidoide"
+ },
+ {
+  "id": 748,
+  "en": "Toxapex",
+  "ja": "ドヒドイデ",
+  "romaji": "Dohidoide",
+  "trademark": "Dohidoide"
+ },
+ {
+  "id": 749,
+  "en": "Mudbray",
+  "ja": "ドロバンコ",
+  "romaji": "Dorobanko",
+  "trademark": "Dorobanko"
+ },
+ {
+  "id": 750,
+  "en": "Mudsdale",
+  "ja": "バンバドロ",
+  "romaji": "Banbadoro",
+  "trademark": "Banbadoro"
+ },
+ {
+  "id": 751,
+  "en": "Dewpider",
+  "ja": "シズクモ",
+  "romaji": "Shizukumo",
+  "trademark": "Shizukumo"
+ },
+ {
+  "id": 752,
+  "en": "Araquanid",
+  "ja": "オニシズクモ",
+  "romaji": "Onishizukumo",
+  "trademark": "Onishizukumo"
+ },
+ {
+  "id": 753,
+  "en": "Fomantis",
+  "ja": "カリキリ",
+  "romaji": "Karikiri",
+  "trademark": "Karikiri"
+ },
+ {
+  "id": 754,
+  "en": "Lurantis",
+  "ja": "ラランテス",
+  "romaji": "Rarantesu",
+  "trademark": "Lalantes"
+ },
+ {
+  "id": 755,
+  "en": "Morelull",
+  "ja": "ネマシュ",
+  "romaji": "Nemashu",
+  "trademark": "Nemasyu"
+ },
+ {
+  "id": 756,
+  "en": "Shiinotic",
+  "ja": "マシェード",
+  "romaji": "Mashēdo",
+  "trademark": "Mashade"
+ },
+ {
+  "id": 757,
+  "en": "Salandit",
+  "ja": "ヤトウモリ",
+  "romaji": "Yatōmori",
+  "trademark": "Yatoumori"
+ },
+ {
+  "id": 758,
+  "en": "Salazzle",
+  "ja": "エンニュート",
+  "romaji": "Ennyūto",
+  "trademark": "Ennewt"
+ },
+ {
+  "id": 759,
+  "en": "Stufful",
+  "ja": "ヌイコグマ",
+  "romaji": "Nuikoguma",
+  "trademark": "Nuikoguma"
+ },
+ {
+  "id": 760,
+  "en": "Bewear",
+  "ja": "キテルグマ",
+  "romaji": "Kiteruguma",
+  "trademark": "Kiteruguma"
+ },
+ {
+  "id": 761,
+  "en": "Bounsweet",
+  "ja": "アマカジ",
+  "romaji": "Amakaji",
+  "trademark": "Amakaji"
+ },
+ {
+  "id": 762,
+  "en": "Steenee",
+  "ja": "アママイコ",
+  "romaji": "Amamaiko",
+  "trademark": "Amamaiko"
+ },
+ {
+  "id": 763,
+  "en": "Tsareena",
+  "ja": "アマージョ",
+  "romaji": "Amājo",
+  "trademark": "Amajo"
+ },
+ {
+  "id": 764,
+  "en": "Comfey",
+  "ja": "キュワワー",
+  "romaji": "Kyuwawā",
+  "trademark": "Cuwawa"
+ },
+ {
+  "id": 765,
+  "en": "Oranguru",
+  "ja": "ヤレユータン",
+  "romaji": "Yareyūtan",
+  "trademark": "Yareyuutan"
+ },
+ {
+  "id": 766,
+  "en": "Passimian",
+  "ja": "ナゲツケサル",
+  "romaji": "Nagetsukesaru",
+  "trademark": "Nagetukesaru"
+ },
+ {
+  "id": 767,
+  "en": "Wimpod",
+  "ja": "コソクムシ",
+  "romaji": "Kosokumushi",
+  "trademark": "Kosokumushi"
+ },
+ {
+  "id": 768,
+  "en": "Golisopod",
+  "ja": "グソクムシャ",
+  "romaji": "Gusokumusha",
+  "trademark": "Gusokumusha"
+ },
+ {
+  "id": 769,
+  "en": "Sandygast",
+  "ja": "スナバァ",
+  "romaji": "Sunabā",
+  "trademark": "Sunaba"
+ },
+ {
+  "id": 770,
+  "en": "Palossand",
+  "ja": "シロデスナ",
+  "romaji": "Shirodesuna",
+  "trademark": "Sirodethna"
+ },
+ {
+  "id": 771,
+  "en": "Pyukumuku",
+  "ja": "ナマコブシ",
+  "romaji": "Namakobushi",
+  "trademark": "Namakobushi"
+ },
+ {
+  "id": 772,
+  "en": "Type: Null",
+  "ja": "タイプ：ヌル",
+  "romaji": "Taipu:Nuru",
+  "trademark": "Type:Null"
+ },
+ {
+  "id": 773,
+  "en": "Silvally",
+  "ja": "シルヴァディ",
+  "romaji": "Shiruvadi",
+  "trademark": "Silvady"
+ },
+ {
+  "id": 774,
+  "en": "Minior",
+  "ja": "メテノ",
+  "romaji": "Meteno",
+  "trademark": "Meteno"
+ },
+ {
+  "id": 775,
+  "en": "Komala",
+  "ja": "ネッコアラ",
+  "romaji": "Nekkoara",
+  "trademark": "Nekkoara"
+ },
+ {
+  "id": 776,
+  "en": "Turtonator",
+  "ja": "バクガメス",
+  "romaji": "Bakugamesu",
+  "trademark": "Bakugames"
+ },
+ {
+  "id": 777,
+  "en": "Togedemaru",
+  "ja": "トゲデマル",
+  "romaji": "Togedemaru",
+  "trademark": "Togedemaru"
+ },
+ {
+  "id": 778,
+  "en": "Mimikyu",
+  "ja": "ミミッキュ",
+  "romaji": "Mimikkyu",
+  "trademark": "Mimikkyu"
+ },
+ {
+  "id": 779,
+  "en": "Bruxish",
+  "ja": "ハギギシリ",
+  "romaji": "Hagigishiri",
+  "trademark": "Hagigishiri"
+ },
+ {
+  "id": 780,
+  "en": "Drampa",
+  "ja": "ジジーロン",
+  "romaji": "Jijīron",
+  "trademark": "Jijilong"
+ },
+ {
+  "id": 781,
+  "en": "Dhelmise",
+  "ja": "ダダリン",
+  "romaji": "Dadarin",
+  "trademark": "Dadarin"
+ },
+ {
+  "id": 782,
+  "en": "Jangmo-o",
+  "ja": "ジャラコ",
+  "romaji": "Jarako",
+  "trademark": "Jyarako"
+ },
+ {
+  "id": 783,
+  "en": "Hakamo-o",
+  "ja": "ジャランゴ",
+  "romaji": "Jarango",
+  "trademark": "Jyarango"
+ },
+ {
+  "id": 784,
+  "en": "Kommo-o",
+  "ja": "ジャラランガ",
+  "romaji": "Jararanga",
+  "trademark": "Jyararanga"
+ },
+ {
+  "id": 785,
+  "en": "Tapu Koko",
+  "ja": "カプ・コケコ",
+  "romaji": "Kapu Kokeko",
+  "trademark": "Kapu-Kokeko"
+ },
+ {
+  "id": 786,
+  "en": "Tapu Lele",
+  "ja": "カプ・テテフ",
+  "romaji": "Kapu Tetefu",
+  "trademark": "Kapu-Tetefu"
+ },
+ {
+  "id": 787,
+  "en": "Tapu Bulu",
+  "ja": "カプ・ブルル",
+  "romaji": "Kapu Bururu",
+  "trademark": "Kapu-Bulul"
+ },
+ {
+  "id": 788,
+  "en": "Tapu Fini",
+  "ja": "カプ・レヒレ",
+  "romaji": "Kapu Rehire",
+  "trademark": "Kapu-Rehire"
+ },
+ {
+  "id": 789,
+  "en": "Cosmog",
+  "ja": "コスモッグ",
+  "romaji": "Kosumoggu",
+  "trademark": "Cosmog"
+ },
+ {
+  "id": 790,
+  "en": "Cosmoem",
+  "ja": "コスモウム",
+  "romaji": "Kosumoumu",
+  "trademark": "Cosmovum"
+ },
+ {
+  "id": 791,
+  "en": "Solgaleo",
+  "ja": "ソルガレオ",
+  "romaji": "Sorugareo",
+  "trademark": "Solgaleo"
+ },
+ {
+  "id": 792,
+  "en": "Lunala",
+  "ja": "ルナアーラ",
+  "romaji": "Runaāra",
+  "trademark": "Lunala"
+ },
+ {
+  "id": 793,
+  "en": "Nihilego",
+  "ja": "ウツロイド",
+  "romaji": "Utsuroido",
+  "trademark": "Uturoid"
+ },
+ {
+  "id": 794,
+  "en": "Buzzwole",
+  "ja": "マッシブーン",
+  "romaji": "Masshibūn",
+  "trademark": "Massivoon"
+ },
+ {
+  "id": 795,
+  "en": "Pheromosa",
+  "ja": "フェローチェ",
+  "romaji": "Ferōche",
+  "trademark": "Pheroache"
+ },
+ {
+  "id": 796,
+  "en": "Xurkitree",
+  "ja": "デンジュモク",
+  "romaji": "Denjumoku",
+  "trademark": "Denjyumoku"
+ },
+ {
+  "id": 797,
+  "en": "Celesteela",
+  "ja": "テッカグヤ",
+  "romaji": "Tekkaguya",
+  "trademark": "Tekkaguya"
+ },
+ {
+  "id": 798,
+  "en": "Kartana",
+  "ja": "カミツルギ",
+  "romaji": "Kamitsurugi",
+  "trademark": "Kamiturugi"
+ },
+ {
+  "id": 799,
+  "en": "Guzzlord",
+  "ja": "アクジキング",
+  "romaji": "Akujikingu",
+  "trademark": "Akuziking"
+ },
+ {
+  "id": 800,
+  "en": "Necrozma",
+  "ja": "ネクロズマ",
+  "romaji": "Nekurozuma",
+  "trademark": "Necrozma"
+ },
+ {
+  "id": 801,
+  "en": "Magearna",
+  "ja": "マギアナ",
+  "romaji": "Magiana",
+  "trademark": "Magearna"
+ },
+ {
+  "id": 802,
+  "en": "Marshadow",
+  "ja": "マーシャドー",
+  "romaji": "Māshadō",
+  "trademark": "Marshadow"
+ },
+ {
+  "id": 803,
+  "en": "Poipole",
+  "ja": "ベベノム",
+  "romaji": "Bebenomu",
+  "trademark": "Bevenom"
+ },
+ {
+  "id": 804,
+  "en": "Naganadel",
+  "ja": "アーゴヨン",
+  "romaji": "Āgoyon",
+  "trademark": "Agoyon"
+ },
+ {
+  "id": 805,
+  "en": "Stakataka",
+  "ja": "ツンデツンデ",
+  "romaji": "Tsundetsunde",
+  "trademark": "Tundetunde"
+ },
+ {
+  "id": 806,
+  "en": "Blacephalon",
+  "ja": "ズガドーン",
+  "romaji": "Zugadōn",
+  "trademark": "Zugadoon"
+ },
+ {
+  "id": 807,
+  "en": "Zeraora",
+  "ja": "ゼラオラ",
+  "romaji": "Zeraora",
+  "trademark": "Zeraora"
+ },
+ {
+  "id": 808,
+  "en": "Meltan",
+  "ja": "メルタン",
+  "romaji": "Merutan",
+  "trademark": "Meltan"
+ },
+ {
+  "id": 809,
+  "en": "Melmetal",
+  "ja": "メルメタル",
+  "romaji": "Merumetaru",
+  "trademark": "Melmetal"
+ },
+ {
+  "id": 810,
+  "en": "Grookey",
+  "ja": "サルノリ",
+  "romaji": "Sarunori",
+  "trademark": "Sarunori"
+ },
+ {
+  "id": 811,
+  "en": "Thwackey",
+  "ja": "バチンキー",
+  "romaji": "Bachinkī",
+  "trademark": "Bachinkey"
+ },
+ {
+  "id": 812,
+  "en": "Rillaboom",
+  "ja": "ゴリランダー",
+  "romaji": "Gorirandā",
+  "trademark": "Gorirander"
+ },
+ {
+  "id": 813,
+  "en": "Scorbunny",
+  "ja": "ヒバニー",
+  "romaji": "Hibanī",
+  "trademark": "Hibanny"
+ },
+ {
+  "id": 814,
+  "en": "Raboot",
+  "ja": "ラビフット",
+  "romaji": "Rabifutto",
+  "trademark": "Rabbifuto"
+ },
+ {
+  "id": 815,
+  "en": "Cinderace",
+  "ja": "エースバーン",
+  "romaji": "Ēsubān",
+  "trademark": "Aceburn"
+ },
+ {
+  "id": 816,
+  "en": "Sobble",
+  "ja": "メッソン",
+  "romaji": "Messon",
+  "trademark": "Messon"
+ },
+ {
+  "id": 817,
+  "en": "Drizzile",
+  "ja": "ジメレオン",
+  "romaji": "Jimereon",
+  "trademark": "Jimereon"
+ },
+ {
+  "id": 818,
+  "en": "Inteleon",
+  "ja": "インテレオン",
+  "romaji": "Intereon",
+  "trademark": "Intereon"
+ },
+ {
+  "id": 819,
+  "en": "Skwovet",
+  "ja": "ホシガリス",
+  "romaji": "Hoshigarisu",
+  "trademark": "Hoshigarisu"
+ },
+ {
+  "id": 820,
+  "en": "Greedent",
+  "ja": "ヨクバリス",
+  "romaji": "Yokubarisu",
+  "trademark": "Yokubarisu"
+ },
+ {
+  "id": 821,
+  "en": "Rookidee",
+  "ja": "ココガラ",
+  "romaji": "Kokogara",
+  "trademark": "Kokogara"
+ },
+ {
+  "id": 822,
+  "en": "Corvisquire",
+  "ja": "アオガラス",
+  "romaji": "Aogarasu",
+  "trademark": "Aogarasu"
+ },
+ {
+  "id": 823,
+  "en": "Corviknight",
+  "ja": "アーマーガア",
+  "romaji": "Āmāgā",
+  "trademark": "Armorga"
+ },
+ {
+  "id": 824,
+  "en": "Blipbug",
+  "ja": "サッチムシ",
+  "romaji": "Satchimushi",
+  "trademark": "Sacchimushi"
+ },
+ {
+  "id": 825,
+  "en": "Dottler",
+  "ja": "レドームシ",
+  "romaji": "Redōmushi",
+  "trademark": "Redomushi"
+ },
+ {
+  "id": 826,
+  "en": "Orbeetle",
+  "ja": "イオルブ",
+  "romaji": "Iorubu",
+  "trademark": "Eolb"
+ },
+ {
+  "id": 827,
+  "en": "Nickit",
+  "ja": "クスネ",
+  "romaji": "Kusune",
+  "trademark": "Kusune"
+ },
+ {
+  "id": 828,
+  "en": "Thievul",
+  "ja": "フォクスライ",
+  "romaji": "Fokusurai",
+  "trademark": "Foxly"
+ },
+ {
+  "id": 829,
+  "en": "Gossifleur",
+  "ja": "ヒメンカ",
+  "romaji": "Himenka",
+  "trademark": "Himenka"
+ },
+ {
+  "id": 830,
+  "en": "Eldegoss",
+  "ja": "ワタシラガ",
+  "romaji": "Watashiraga",
+  "trademark": "Watashiraga"
+ },
+ {
+  "id": 831,
+  "en": "Wooloo",
+  "ja": "ウールー",
+  "romaji": "Ūrū",
+  "trademark": "Wooluu"
+ },
+ {
+  "id": 832,
+  "en": "Dubwool",
+  "ja": "バイウールー",
+  "romaji": "Baiūrū",
+  "trademark": "Baiwooluu"
+ },
+ {
+  "id": 833,
+  "en": "Chewtle",
+  "ja": "カムカメ",
+  "romaji": "Kamukame",
+  "trademark": "Kamukame"
+ },
+ {
+  "id": 834,
+  "en": "Drednaw",
+  "ja": "カジリガメ",
+  "romaji": "Kajirigame",
+  "trademark": "Kajirigame"
+ },
+ {
+  "id": 835,
+  "en": "Yamper",
+  "ja": "ワンパチ",
+  "romaji": "Wanpachi",
+  "trademark": "Wanpachi"
+ },
+ {
+  "id": 836,
+  "en": "Boltund",
+  "ja": "パルスワン",
+  "romaji": "Parusuwan",
+  "trademark": "Pulsewan"
+ },
+ {
+  "id": 837,
+  "en": "Rolycoly",
+  "ja": "タンドン",
+  "romaji": "Tandon",
+  "trademark": "Tandon"
+ },
+ {
+  "id": 838,
+  "en": "Carkol",
+  "ja": "トロッゴン",
+  "romaji": "Toroggon",
+  "trademark": "Toroggon"
+ },
+ {
+  "id": 839,
+  "en": "Coalossal",
+  "ja": "セキタンザン",
+  "romaji": "Sekitanzan",
+  "trademark": "Sekitanzan"
+ },
+ {
+  "id": 840,
+  "en": "Applin",
+  "ja": "カジッチュ",
+  "romaji": "Kajitchu",
+  "trademark": "Kajicchu"
+ },
+ {
+  "id": 841,
+  "en": "Flapple",
+  "ja": "アップリュー",
+  "romaji": "Appuryū",
+  "trademark": "Appryu"
+ },
+ {
+  "id": 842,
+  "en": "Appletun",
+  "ja": "タルップル",
+  "romaji": "Taruppuru",
+  "trademark": "Tarupple"
+ },
+ {
+  "id": 843,
+  "en": "Silicobra",
+  "ja": "スナヘビ",
+  "romaji": "Sunahebi",
+  "trademark": "Sunahebi"
+ },
+ {
+  "id": 844,
+  "en": "Sandaconda",
+  "ja": "サダイジャ",
+  "romaji": "Sadaija",
+  "trademark": "Sadaija"
+ },
+ {
+  "id": 845,
+  "en": "Cramorant",
+  "ja": "ウッウ",
+  "romaji": "U'u",
+  "trademark": "Uu"
+ },
+ {
+  "id": 846,
+  "en": "Arrokuda",
+  "ja": "サシカマス",
+  "romaji": "Sashikamasu",
+  "trademark": "Sasikamasu"
+ },
+ {
+  "id": 847,
+  "en": "Barraskewda",
+  "ja": "カマスジョー",
+  "romaji": "Kamasujō",
+  "trademark": "Kamasujaw"
+ },
+ {
+  "id": 848,
+  "en": "Toxel",
+  "ja": "エレズン",
+  "romaji": "Erezun",
+  "trademark": "Eleson"
+ },
+ {
+  "id": 849,
+  "en": "Toxtricity",
+  "ja": "ストリンダー",
+  "romaji": "Sutorindā",
+  "trademark": "Strinder"
+ },
+ {
+  "id": 850,
+  "en": "Sizzlipede",
+  "ja": "ヤクデ",
+  "romaji": "Yakude",
+  "trademark": "Yakude"
+ },
+ {
+  "id": 851,
+  "en": "Centiskorch",
+  "ja": "マルヤクデ",
+  "romaji": "Maruyakude",
+  "trademark": "Maruyakude"
+ },
+ {
+  "id": 852,
+  "en": "Clobbopus",
+  "ja": "タタッコ",
+  "romaji": "Tatakko",
+  "trademark": "Tatakko"
+ },
+ {
+  "id": 853,
+  "en": "Grapploct",
+  "ja": "オトスパス",
+  "romaji": "Otosupasu",
+  "trademark": "Otosupus"
+ },
+ {
+  "id": 854,
+  "en": "Sinistea",
+  "ja": "ヤバチャ",
+  "romaji": "Yabacha",
+  "trademark": "Yabacha"
+ },
+ {
+  "id": 855,
+  "en": "Polteageist",
+  "ja": "ポットデス",
+  "romaji": "Pottodesu",
+  "trademark": "Potdeath"
+ },
+ {
+  "id": 856,
+  "en": "Hatenna",
+  "ja": "ミブリム",
+  "romaji": "Miburimu",
+  "trademark": "Mibrim"
+ },
+ {
+  "id": 857,
+  "en": "Hattrem",
+  "ja": "テブリム",
+  "romaji": "Teburimu",
+  "trademark": "Tebrim"
+ },
+ {
+  "id": 858,
+  "en": "Hatterene",
+  "ja": "ブリムオン",
+  "romaji": "Burimuon",
+  "trademark": "Brimuon"
+ },
+ {
+  "id": 859,
+  "en": "Impidimp",
+  "ja": "ベロバー",
+  "romaji": "Berobā",
+  "trademark": "Beroba"
+ },
+ {
+  "id": 860,
+  "en": "Morgrem",
+  "ja": "ギモー",
+  "romaji": "Gimō",
+  "trademark": "Gimoh"
+ },
+ {
+  "id": 861,
+  "en": "Grimmsnarl",
+  "ja": "オーロンゲ",
+  "romaji": "Ōronge",
+  "trademark": "Ohlonge"
+ },
+ {
+  "id": 862,
+  "en": "Obstagoon",
+  "ja": "タチフサグマ",
+  "romaji": "Tachifusaguma",
+  "trademark": "Tachifusaguma"
+ },
+ {
+  "id": 863,
+  "en": "Perrserker",
+  "ja": "ニャイキング",
+  "romaji": "Nyaikingu",
+  "trademark": "Nyaiking"
+ },
+ {
+  "id": 864,
+  "en": "Cursola",
+  "ja": "サニゴーン",
+  "romaji": "Sanigōn",
+  "trademark": "Sunigoon"
+ },
+ {
+  "id": 865,
+  "en": "Sirfetch'd",
+  "ja": "ネギガナイト",
+  "romaji": "Negiganaito",
+  "trademark": "Negigaknight"
+ },
+ {
+  "id": 866,
+  "en": "Mr. Rime",
+  "ja": "バリコオル",
+  "romaji": "Barikōru",
+  "trademark": "Barrikohru"
+ },
+ {
+  "id": 867,
+  "en": "Runerigus",
+  "ja": "デスバーン",
+  "romaji": "Desubān",
+  "trademark": "Deathbarn"
+ },
+ {
+  "id": 868,
+  "en": "Milcery",
+  "ja": "マホミル",
+  "romaji": "Mahomiru",
+  "trademark": "Mahomil"
+ },
+ {
+  "id": 869,
+  "en": "Alcremie",
+  "ja": "マホイップ",
+  "romaji": "Mahoippu",
+  "trademark": "Mawhip"
+ },
+ {
+  "id": 870,
+  "en": "Falinks",
+  "ja": "タイレーツ",
+  "romaji": "Tairētsu",
+  "trademark": "Tairetsu"
+ },
+ {
+  "id": 871,
+  "en": "Pincurchin",
+  "ja": "バチンウニ",
+  "romaji": "Bachin'uni",
+  "trademark": "Bachinuni"
+ },
+ {
+  "id": 872,
+  "en": "Snom",
+  "ja": "ユキハミ",
+  "romaji": "Yukihami",
+  "trademark": "Yukihami"
+ },
+ {
+  "id": 873,
+  "en": "Frosmoth",
+  "ja": "モスノウ",
+  "romaji": "Mosunō",
+  "trademark": "Mothnow"
+ },
+ {
+  "id": 874,
+  "en": "Stonjourner",
+  "ja": "イシヘンジン",
+  "romaji": "Ishihenjin",
+  "trademark": "Ishihengin"
+ },
+ {
+  "id": 875,
+  "en": "Eiscue",
+  "ja": "コオリッポ",
+  "romaji": "Kōrippo",
+  "trademark": "Korippo"
+ },
+ {
+  "id": 876,
+  "en": "Indeedee",
+  "ja": "イエッサン",
+  "romaji": "Iessan",
+  "trademark": "Yessan"
+ },
+ {
+  "id": 877,
+  "en": "Morpeko",
+  "ja": "モルペコ",
+  "romaji": "Morupeko",
+  "trademark": "Morpeko"
+ },
+ {
+  "id": 878,
+  "en": "Cufant",
+  "ja": "ゾウドウ",
+  "romaji": "Zōdō",
+  "trademark": "Zoudou"
+ },
+ {
+  "id": 879,
+  "en": "Copperajah",
+  "ja": "ダイオウドウ",
+  "romaji": "Daiōdō",
+  "trademark": "Daioudou"
+ },
+ {
+  "id": 880,
+  "en": "Dracozolt",
+  "ja": "パッチラゴン",
+  "romaji": "Patchiragon",
+  "trademark": "Patchiragon"
+ },
+ {
+  "id": 881,
+  "en": "Arctozolt",
+  "ja": "パッチルドン",
+  "romaji": "Patchirudon",
+  "trademark": "Patchilldon"
+ },
+ {
+  "id": 882,
+  "en": "Dracovish",
+  "ja": "ウオノラゴン",
+  "romaji": "Uonoragon",
+  "trademark": "Uonoragon"
+ },
+ {
+  "id": 883,
+  "en": "Arctovish",
+  "ja": "ウオチルドン",
+  "romaji": "Uochirudon",
+  "trademark": "Uochilldon"
+ },
+ {
+  "id": 884,
+  "en": "Duraludon",
+  "ja": "ジュラルドン",
+  "romaji": "Jurarudon",
+  "trademark": "Duraludon"
+ },
+ {
+  "id": 885,
+  "en": "Dreepy",
+  "ja": "ドラメシヤ",
+  "romaji": "Dorameshiya",
+  "trademark": "Dorameshiya"
+ },
+ {
+  "id": 886,
+  "en": "Drakloak",
+  "ja": "ドロンチ",
+  "romaji": "Doronchi",
+  "trademark": "Doronch"
+ },
+ {
+  "id": 887,
+  "en": "Dragapult",
+  "ja": "ドラパルト",
+  "romaji": "Doraparuto",
+  "trademark": "Dorapult"
+ },
+ {
+  "id": 888,
+  "en": "Zacian",
+  "ja": "ザシアン",
+  "romaji": "Zashian",
+  "trademark": "Zacian"
+ },
+ {
+  "id": 889,
+  "en": "Zamazenta",
+  "ja": "ザマゼンタ",
+  "romaji": "Zamazenta",
+  "trademark": "Zamazenta"
+ },
+ {
+  "id": 890,
+  "en": "Eternatus",
+  "ja": "ムゲンダイナ",
+  "romaji": "Mugendaina",
+  "trademark": "Mugendina"
+ },
+ {
+  "id": 891,
+  "en": "Kubfu",
+  "ja": "ダクマ",
+  "romaji": "Dakuma",
+  "trademark": "Dakuma"
+ },
+ {
+  "id": 892,
+  "en": "Urshifu",
+  "ja": "ウーラオス",
+  "romaji": "Ūraosu",
+  "trademark": "Wulaosu"
+ },
+ {
+  "id": 893,
+  "en": "Zarude",
+  "ja": "ザルード",
+  "romaji": "Zarūdo",
+  "trademark": "Zarude"
+ },
+ {
+  "id": 894,
+  "en": "Regieleki",
+  "ja": "レジエレキ",
+  "romaji": "Rejiereki",
+  "trademark": "Regieleki"
+ },
+ {
+  "id": 895,
+  "en": "Regidrago",
+  "ja": "レジドラゴ",
+  "romaji": "Rejidorago",
+  "trademark": "Regidorago"
+ },
+ {
+  "id": 896,
+  "en": "Glastrier",
+  "ja": "ブリザポス",
+  "romaji": "Burizaposu",
+  "trademark": "Blizzapos"
+ },
+ {
+  "id": 897,
+  "en": "Spectrier",
+  "ja": "レイスポス",
+  "romaji": "Reisuposu",
+  "trademark": "Wraithpos"
+ },
+ {
+  "id": 898,
+  "en": "Calyrex",
+  "ja": "バドレックス",
+  "romaji": "Badorekkusu",
+  "trademark": "Budrex"
+ },
+ {
+  "id": 899,
+  "en": "Wyrdeer",
+  "ja": "アヤシシ",
+  "romaji": "Ayashishi",
+  "trademark": "Ayashishi"
+ },
+ {
+  "id": 900,
+  "en": "Kleavor",
+  "ja": "バサギリ",
+  "romaji": "Basagiri",
+  "trademark": "Basagiri"
+ },
+ {
+  "id": 901,
+  "en": "Ursaluna",
+  "ja": "ガチグマ",
+  "romaji": "Gachiguma",
+  "trademark": "Gachiguma"
+ },
+ {
+  "id": 902,
+  "en": "Basculegion",
+  "ja": "イダイトウ",
+  "romaji": "Idaitō",
+  "trademark": "Idaitou"
+ },
+ {
+  "id": 903,
+  "en": "Sneasler",
+  "ja": "オオニューラ",
+  "romaji": "Ōnyūra",
+  "trademark": "Ohnyula"
+ },
+ {
+  "id": 904,
+  "en": "Overqwil",
+  "ja": "ハリーマン",
+  "romaji": "Harīman",
+  "trademark": "Haryman"
+ },
+ {
+  "id": 905,
+  "en": "Enamorus",
+  "ja": "ラブトロス",
+  "romaji": "Rabutorosu",
+  "trademark": "Lovetolos"
+ },
+ {
+  "id": 906,
+  "en": "Sprigatito",
+  "ja": "ニャオハ",
+  "romaji": "Nyaoha",
+  "trademark": "Nyahoja"
+ },
+ {
+  "id": 907,
+  "en": "Floragato",
+  "ja": "ニャローテ",
+  "romaji": "Nyarōte",
+  "trademark": "Nyarote"
+ },
+ {
+  "id": 908,
+  "en": "Meowscarada",
+  "ja": "マスカーニャ",
+  "romaji": "Masukānya",
+  "trademark": "Masquernya"
+ },
+ {
+  "id": 909,
+  "en": "Fuecoco",
+  "ja": "ホゲータ",
+  "romaji": "Hogēta",
+  "trademark": "Hogator"
+ },
+ {
+  "id": 910,
+  "en": "Crocalor",
+  "ja": "アチゲータ",
+  "romaji": "Achigēta",
+  "trademark": "Achigator"
+ },
+ {
+  "id": 911,
+  "en": "Skeledirge",
+  "ja": "ラウドボーン",
+  "romaji": "Raudobōn",
+  "trademark": "Laudbon"
+ },
+ {
+  "id": 912,
+  "en": "Quaxly",
+  "ja": "クワッス",
+  "romaji": "Kuwassu",
+  "trademark": "Kuwassu"
+ },
+ {
+  "id": 913,
+  "en": "Quaxwell",
+  "ja": "ウェルカモ",
+  "romaji": "Werukamo",
+  "trademark": "Welkamo"
+ },
+ {
+  "id": 914,
+  "en": "Quaquaval",
+  "ja": "ウェーニバル",
+  "romaji": "Wēnibaru",
+  "trademark": "Wanival"
+ },
+ {
+  "id": 915,
+  "en": "Lechonk",
+  "ja": "グルトン",
+  "romaji": "Guruton",
+  "trademark": "Gourton"
+ },
+ {
+  "id": 916,
+  "en": "Oinkologne",
+  "ja": "パフュートン",
+  "romaji": "Pafyūton",
+  "trademark": "Perfuton"
+ },
+ {
+  "id": 917,
+  "en": "Tarountula",
+  "ja": "タマンチュラ",
+  "romaji": "Tamanchura",
+  "trademark": "Tamantula"
+ },
+ {
+  "id": 918,
+  "en": "Spidops",
+  "ja": "ワナイダー",
+  "romaji": "Wanaidā",
+  "trademark": "Wanaider"
+ },
+ {
+  "id": 919,
+  "en": "Nymble",
+  "ja": "マメバッタ",
+  "romaji": "Mamebatta",
+  "trademark": "Mamebatta"
+ },
+ {
+  "id": 920,
+  "en": "Lokix",
+  "ja": "エクスレッグ",
+  "romaji": "Ekusureggu",
+  "trademark": "Exleg"
+ },
+ {
+  "id": 921,
+  "en": "Pawmi",
+  "ja": "パモ",
+  "romaji": "Pamo",
+  "trademark": "Pamo"
+ },
+ {
+  "id": 922,
+  "en": "Pawmo",
+  "ja": "パモット",
+  "romaji": "Pamotto",
+  "trademark": "Pamot"
+ },
+ {
+  "id": 923,
+  "en": "Pawmot",
+  "ja": "パーモット",
+  "romaji": "Pāmotto",
+  "trademark": "Parmot"
+ },
+ {
+  "id": 924,
+  "en": "Tandemaus",
+  "ja": "ワッカネズミ",
+  "romaji": "Wakkanezumi",
+  "trademark": "Wakkanezumi"
+ },
+ {
+  "id": 925,
+  "en": "Maushold",
+  "ja": "イッカネズミ",
+  "romaji": "Ikkanezumi",
+  "trademark": "Ikkanezumi"
+ },
+ {
+  "id": 926,
+  "en": "Fidough",
+  "ja": "パピモッチ",
+  "romaji": "Papimotchi",
+  "trademark": "Pupimocchi"
+ },
+ {
+  "id": 927,
+  "en": "Dachsbun",
+  "ja": "バウッツェル",
+  "romaji": "Bauttseru",
+  "trademark": "Bowtzel"
+ },
+ {
+  "id": 928,
+  "en": "Smoliv",
+  "ja": "ミニーブ",
+  "romaji": "Minību",
+  "trademark": "Minive"
+ },
+ {
+  "id": 929,
+  "en": "Dolliv",
+  "ja": "オリーニョ",
+  "romaji": "Orīnyo",
+  "trademark": "Olinyo"
+ },
+ {
+  "id": 930,
+  "en": "Arboliva",
+  "ja": "オリーヴァ",
+  "romaji": "Orīva",
+  "trademark": "Oliva"
+ },
+ {
+  "id": 931,
+  "en": "Squawkabilly",
+  "ja": "イキリンコ",
+  "romaji": "Ikirinko",
+  "trademark": "Ikirinko"
+ },
+ {
+  "id": 932,
+  "en": "Nacli",
+  "ja": "コジオ",
+  "romaji": "Kojio",
+  "trademark": "Kojio"
+ },
+ {
+  "id": 933,
+  "en": "Naclstack",
+  "ja": "ジオヅム",
+  "romaji": "Jiodzumu",
+  "trademark": "Jiodumu"
+ },
+ {
+  "id": 934,
+  "en": "Garganacl",
+  "ja": "キョジオーン",
+  "romaji": "Kyojiōn",
+  "trademark": "Kyojiohn"
+ },
+ {
+  "id": 935,
+  "en": "Charcadet",
+  "ja": "カルボウ",
+  "romaji": "Karubō",
+  "trademark": "Carbou"
+ },
+ {
+  "id": 936,
+  "en": "Armarouge",
+  "ja": "グレンアルマ",
+  "romaji": "Guren'aruma",
+  "trademark": "Gurenarma"
+ },
+ {
+  "id": 937,
+  "en": "Ceruledge",
+  "ja": "ソウブレイズ",
+  "romaji": "Soubureizu",
+  "trademark": "Soublades"
+ },
+ {
+  "id": 938,
+  "en": "Tadbulb",
+  "ja": "ズピカ",
+  "romaji": "Zupika",
+  "trademark": "Zupika"
+ },
+ {
+  "id": 939,
+  "en": "Bellibolt",
+  "ja": "ハラバリー",
+  "romaji": "Harabarī",
+  "trademark": "Harabarie"
+ },
+ {
+  "id": 940,
+  "en": "Wattrel",
+  "ja": "カイデン",
+  "romaji": "Kaiden",
+  "trademark": "Kaiden"
+ },
+ {
+  "id": 941,
+  "en": "Kilowattrel",
+  "ja": "タイカイデン",
+  "romaji": "Taikaiden",
+  "trademark": "Taikaiden"
+ },
+ {
+  "id": 942,
+  "en": "Maschiff",
+  "ja": "オラチフ",
+  "romaji": "Orachifu",
+  "trademark": "Orachifu"
+ },
+ {
+  "id": 943,
+  "en": "Mabosstiff",
+  "ja": "マフィティフ",
+  "romaji": "Mafitifu",
+  "trademark": "Mafitiff"
+ },
+ {
+  "id": 944,
+  "en": "Shroodle",
+  "ja": "シルシュルー",
+  "romaji": "Shirushurū",
+  "trademark": "Shirushrew"
+ },
+ {
+  "id": 945,
+  "en": "Grafaiai",
+  "ja": "タギングル",
+  "romaji": "Taginguru",
+  "trademark": "Taggingru"
+ },
+ {
+  "id": 946,
+  "en": "Bramblin",
+  "ja": "アノクサ",
+  "romaji": "Anokusa",
+  "trademark": "Anokusa"
+ },
+ {
+  "id": 947,
+  "en": "Brambleghast",
+  "ja": "アノホラグサ",
+  "romaji": "Anohoragusa",
+  "trademark": "Anohoragusa"
+ },
+ {
+  "id": 948,
+  "en": "Toedscool",
+  "ja": "ノノクラゲ",
+  "romaji": "Nonokurage",
+  "trademark": "Nonokurage"
+ },
+ {
+  "id": 949,
+  "en": "Toedscruel",
+  "ja": "リククラゲ",
+  "romaji": "Rikukurage",
+  "trademark": "Rikukurage"
+ },
+ {
+  "id": 950,
+  "en": "Klawf",
+  "ja": "ガケガニ",
+  "romaji": "Gakegani",
+  "trademark": "Gakegani"
+ },
+ {
+  "id": 951,
+  "en": "Capsakid",
+  "ja": "カプサイジ",
+  "romaji": "Kapusaiji",
+  "trademark": "Capsaiji"
+ },
+ {
+  "id": 952,
+  "en": "Scovillain",
+  "ja": "スコヴィラン",
+  "romaji": "Sukoviran",
+  "trademark": "Scovillain"
+ },
+ {
+  "id": 953,
+  "en": "Rellor",
+  "ja": "シガロコ",
+  "romaji": "Shigaroko",
+  "trademark": "Shigaroko"
+ },
+ {
+  "id": 954,
+  "en": "Rabsca",
+  "ja": "ベラカス",
+  "romaji": "Berakasu",
+  "trademark": "Beracas"
+ },
+ {
+  "id": 955,
+  "en": "Flittle",
+  "ja": "ヒラヒナ",
+  "romaji": "Hirahina",
+  "trademark": "Hirahina"
+ },
+ {
+  "id": 956,
+  "en": "Espathra",
+  "ja": "クエスパトラ",
+  "romaji": "Kuesupatora",
+  "trademark": "Cuespatra"
+ },
+ {
+  "id": 957,
+  "en": "Tinkatink",
+  "ja": "カヌチャン",
+  "romaji": "Kanuchan",
+  "trademark": "Kanuchan"
+ },
+ {
+  "id": 958,
+  "en": "Tinkatuff",
+  "ja": "ナカヌチャン",
+  "romaji": "Nakanuchan",
+  "trademark": "Nakanuchan"
+ },
+ {
+  "id": 959,
+  "en": "Tinkaton",
+  "ja": "デカヌチャン",
+  "romaji": "Dekanuchan",
+  "trademark": "Dekanuchan"
+ },
+ {
+  "id": 960,
+  "en": "Wiglett",
+  "ja": "ウミディグダ",
+  "romaji": "Umidiguda",
+  "trademark": "Umidigda"
+ },
+ {
+  "id": 961,
+  "en": "Wugtrio",
+  "ja": "ウミトリオ",
+  "romaji": "Umitorio",
+  "trademark": "Umitrio"
+ },
+ {
+  "id": 962,
+  "en": "Bombirdier",
+  "ja": "オトシドリ",
+  "romaji": "Otoshidori",
+  "trademark": "Otoshidori"
+ },
+ {
+  "id": 963,
+  "en": "Finizen",
+  "ja": "ナミイルカ",
+  "romaji": "Namiiruka",
+  "trademark": "Namiiruka"
+ },
+ {
+  "id": 964,
+  "en": "Palafin",
+  "ja": "イルカマン",
+  "romaji": "Irukaman",
+  "trademark": "Irukaman"
+ },
+ {
+  "id": 965,
+  "en": "Varoom",
+  "ja": "ブロロン",
+  "romaji": "Buroron",
+  "trademark": "Buroron"
+ },
+ {
+  "id": 966,
+  "en": "Revavroom",
+  "ja": "ブロロローム",
+  "romaji": "Burororōmu",
+  "trademark": "Burororoom"
+ },
+ {
+  "id": 967,
+  "en": "Cyclizar",
+  "ja": "モトトカゲ",
+  "romaji": "Mototokage",
+  "trademark": "Mototokage"
+ },
+ {
+  "id": 968,
+  "en": "Orthworm",
+  "ja": "ミミズズ",
+  "romaji": "Mimizuzu",
+  "trademark": "Mimizuzu"
+ },
+ {
+  "id": 969,
+  "en": "Glimmet",
+  "ja": "キラーメ",
+  "romaji": "Kirāme",
+  "trademark": "Kirame"
+ },
+ {
+  "id": 970,
+  "en": "Glimmora",
+  "ja": "キラフロル",
+  "romaji": "Kirafuroru",
+  "trademark": "Kiraflor"
+ },
+ {
+  "id": 971,
+  "en": "Greavard",
+  "ja": "ボチ",
+  "romaji": "Bochi",
+  "trademark": "Bochi"
+ },
+ {
+  "id": 972,
+  "en": "Houndstone",
+  "ja": "ハカドッグ",
+  "romaji": "Hakadoggu",
+  "trademark": "Hakadog"
+ },
+ {
+  "id": 973,
+  "en": "Flamigo",
+  "ja": "カラミンゴ",
+  "romaji": "Karamingo",
+  "trademark": "Karamingo"
+ },
+ {
+  "id": 974,
+  "en": "Cetoddle",
+  "ja": "アルクジラ",
+  "romaji": "Arukujira",
+  "trademark": "Arukujira"
+ },
+ {
+  "id": 975,
+  "en": "Cetitan",
+  "ja": "ハルクジラ",
+  "romaji": "Harukujira",
+  "trademark": "Hulkujira"
+ },
+ {
+  "id": 976,
+  "en": "Veluza",
+  "ja": "ミガルーサ",
+  "romaji": "Migarūsa",
+  "trademark": "Migalusa"
+ },
+ {
+  "id": 977,
+  "en": "Dondozo",
+  "ja": "ヘイラッシャ",
+  "romaji": "Heirassha",
+  "trademark": "Heyrusher"
+ },
+ {
+  "id": 978,
+  "en": "Tatsugiri",
+  "ja": "シャリタツ",
+  "romaji": "Sharitatsu",
+  "trademark": "Syaritatsu"
+ },
+ {
+  "id": 979,
+  "en": "Annihilape",
+  "ja": "コノヨザル",
+  "romaji": "Konoyozaru",
+  "trademark": "Konoyozaru"
+ },
+ {
+  "id": 980,
+  "en": "Clodsire",
+  "ja": "ドオー",
+  "romaji": "Do'ō",
+  "trademark": "Dooh"
+ },
+ {
+  "id": 981,
+  "en": "Farigiraf",
+  "ja": "リキキリン",
+  "romaji": "Rikikirin",
+  "trademark": "Rikikirin"
+ },
+ {
+  "id": 982,
+  "en": "Dudunsparce",
+  "ja": "ノココッチ",
+  "romaji": "Nokokotchi",
+  "trademark": "Nokokocchi"
+ },
+ {
+  "id": 983,
+  "en": "Kingambit",
+  "ja": "ドドゲザン",
+  "romaji": "Dodogezan",
+  "trademark": "Dodogezan"
+ },
+ {
+  "id": 984,
+  "en": "Great Tusk",
+  "ja": "イダイナキバ",
+  "romaji": "Idainakiba",
+  "trademark": "Idainakiba"
+ },
+ {
+  "id": 985,
+  "en": "Scream Tail",
+  "ja": "サケブシッポ",
+  "romaji": "Sakebushippo",
+  "trademark": "Sakebushippo"
+ },
+ {
+  "id": 986,
+  "en": "Brute Bonnet",
+  "ja": "アラブルタケ",
+  "romaji": "Araburutake",
+  "trademark": "Araburutake"
+ },
+ {
+  "id": 987,
+  "en": "Flutter Mane",
+  "ja": "ハバタクカミ",
+  "romaji": "Habatakukami",
+  "trademark": "Habatakukami"
+ },
+ {
+  "id": 988,
+  "en": "Slither Wing",
+  "ja": "チヲハウハネ",
+  "romaji": "Chiohauhane",
+  "trademark": "Chiwohauhane"
+ },
+ {
+  "id": 989,
+  "en": "Sandy Shocks",
+  "ja": "スナノケガワ",
+  "romaji": "Sunanokegawa",
+  "trademark": "Sunanokegawa"
+ },
+ {
+  "id": 990,
+  "en": "Iron Treads",
+  "ja": "テツノワダチ",
+  "romaji": "Tetsunowadachi",
+  "trademark": "Tetsunowadachi"
+ },
+ {
+  "id": 991,
+  "en": "Iron Bundle",
+  "ja": "テツノツツミ",
+  "romaji": "Tetsunotsutsumi",
+  "trademark": "Tetsunotsutsumi"
+ },
+ {
+  "id": 992,
+  "en": "Iron Hands",
+  "ja": "テツノカイナ",
+  "romaji": "Tetsunokaina",
+  "trademark": "Tetsunokaina"
+ },
+ {
+  "id": 993,
+  "en": "Iron Jugulis",
+  "ja": "テツノコウベ",
+  "romaji": "Tetsunokōbe",
+  "trademark": "Tetsunokoube"
+ },
+ {
+  "id": 994,
+  "en": "Iron Moth",
+  "ja": "テツノドクガ",
+  "romaji": "Tetsunodokuga",
+  "trademark": "Tetsunodokuga"
+ },
+ {
+  "id": 995,
+  "en": "Iron Thorns",
+  "ja": "テツノイバラ",
+  "romaji": "Tetsunoibara",
+  "trademark": "Tetsunoibara"
+ },
+ {
+  "id": 996,
+  "en": "Frigibax",
+  "ja": "セビエ",
+  "romaji": "Sebie",
+  "trademark": "Sebie"
+ },
+ {
+  "id": 997,
+  "en": "Arctibax",
+  "ja": "セゴール",
+  "romaji": "Segōru",
+  "trademark": "Segohru"
+ },
+ {
+  "id": 998,
+  "en": "Baxcalibur",
+  "ja": "セグレイブ",
+  "romaji": "Segureibu",
+  "trademark": "Seglaive"
+ },
+ {
+  "id": 999,
+  "en": "Gimmighoul",
+  "ja": "コレクレー",
+  "romaji": "Korekurē",
+  "trademark": "Collecurei"
+ },
+ {
+  "id": 1000,
+  "en": "Gholdengo",
+  "ja": "サーフゴー",
+  "romaji": "Sāfugō",
+  "trademark": "Surfugo"
+ },
+ {
+  "id": 1001,
+  "en": "Wo-Chien",
+  "ja": "チオンジェン",
+  "romaji": "Chionjen",
+  "trademark": "Chionjen"
+ },
+ {
+  "id": 1002,
+  "en": "Chien-Pao",
+  "ja": "パオジアン",
+  "romaji": "Paojian",
+  "trademark": "Paojian"
+ },
+ {
+  "id": 1003,
+  "en": "Ting-Lu",
+  "ja": "ディンルー",
+  "romaji": "Dinrū",
+  "trademark": "Dinlu"
+ },
+ {
+  "id": 1004,
+  "en": "Chi-Yu",
+  "ja": "イーユイ",
+  "romaji": "Īyui",
+  "trademark": "Yiyui"
+ },
+ {
+  "id": 1005,
+  "en": "Roaring Moon",
+  "ja": "トドロクツキ",
+  "romaji": "Todorokutsuki",
+  "trademark": "Todorokutsuki"
+ },
+ {
+  "id": 1006,
+  "en": "Iron Valiant",
+  "ja": "テツノブジン",
+  "romaji": "Tetsunobujin",
+  "trademark": "Tetsunobujin"
+ },
+ {
+  "id": 1007,
+  "en": "Koraidon",
+  "ja": "コライドン",
+  "romaji": "Koraidon",
+  "trademark": "Koraidon"
+ },
+ {
+  "id": 1008,
+  "en": "Miraidon",
+  "ja": "ミライドン",
+  "romaji": "Miraidon",
+  "trademark": "Miraidon"
+ },
+ {
+  "id": 1009,
+  "en": "Walking Wake",
+  "ja": "ウネルミナモ",
+  "romaji": "Uneruminamo",
+  "trademark": "Uneruminamo"
+ },
+ {
+  "id": 1010,
+  "en": "Iron Leaves",
+  "ja": "テツノイサハ",
+  "romaji": "Tetsunoisaha",
+  "trademark": "Tetsunoisaha"
+ },
+ {
+  "id": 1011,
+  "en": "Dipplin",
+  "ja": "カミッチュ",
+  "romaji": "Kamitchu",
+  "trademark": "Kamicchu"
+ },
+ {
+  "id": 1012,
+  "en": "Poltchageist",
+  "ja": "チャデス",
+  "romaji": "Chadesu",
+  "trademark": "Chadeath"
+ },
+ {
+  "id": 1013,
+  "en": "Sinistcha",
+  "ja": "ヤバソチャ",
+  "romaji": "Yabasocha",
+  "trademark": "Yabasocha"
+ },
+ {
+  "id": 1014,
+  "en": "Okidogi",
+  "ja": "イイネイヌ",
+  "romaji": "Iineinu",
+  "trademark": "Iineinu"
+ },
+ {
+  "id": 1015,
+  "en": "Munkidori",
+  "ja": "マシマシラ",
+  "romaji": "Mashimashira",
+  "trademark": "Mashimashira"
+ },
+ {
+  "id": 1016,
+  "en": "Fezandipiti",
+  "ja": "キチキギス",
+  "romaji": "Kichikigisu",
+  "trademark": "Kichikigisu"
+ },
+ {
+  "id": 1017,
+  "en": "Ogerpon",
+  "ja": "オーガポン",
+  "romaji": "Ōgapon",
+  "trademark": "Ogerpon"
+ },
+ {
+  "id": 1018,
+  "en": "Archaludon",
+  "ja": "ブリジュラス",
+  "romaji": "Burijurasu",
+  "trademark": "Briduras"
+ },
+ {
+  "id": 1019,
+  "en": "Hydrapple",
+  "ja": "カミツオロチ",
+  "romaji": "Kamitsuorochi",
+  "trademark": "Kamitsuorochi"
+ },
+ {
+  "id": 1020,
+  "en": "Gouging Fire",
+  "ja": "ウガツホムラ",
+  "romaji": "Ugatsuhomura",
+  "trademark": "Ugatsuhomura"
+ },
+ {
+  "id": 1021,
+  "en": "Raging Bolt",
+  "ja": "タケルライコ",
+  "romaji": "Takeruraiko",
+  "trademark": "Takeruraiko"
+ },
+ {
+  "id": 1022,
+  "en": "Iron Boulder",
+  "ja": "テツノイワオ",
+  "romaji": "Tetsunoiwao",
+  "trademark": "Tetsunoiwao"
+ },
+ {
+  "id": 1023,
+  "en": "Iron Crown",
+  "ja": "テツノカシラ",
+  "romaji": "Tetsunokashira",
+  "trademark": "Tetsunokashira"
+ },
+ {
+  "id": 1024,
+  "en": "Terapagos",
+  "ja": "テラパゴス",
+  "romaji": "Terapagosu",
+  "trademark": "Terapagos"
+ },
+ {
+  "id": 1025,
+  "en": "Pecharunt",
+  "ja": "モモワロウ",
+  "romaji": "Momowarou",
+  "trademark": "Momowarou"
+ }
+]

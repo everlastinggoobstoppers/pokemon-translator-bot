@@ -79,16 +79,26 @@ const dex = (p) => `#${String(p.id).padStart(4, '0')}`;
  *  'en'   → always answer with the English name
  *  'auto' → Japanese input gets English back, anything else gets Japanese back
  */
-function translate(query, direction = 'auto') {
+function translateDetailed(query, direction = 'auto') {
   const r = lookup(query);
   if (!r) return null;
   const p = r.pokemon;
   let dir = direction;
   if (dir === 'auto') dir = isJapanese(query) ? 'en' : 'jp';
   const fuzzy = r.exact ? '' : ' (did you mean this?)';
-  if (dir === 'en') return `${p.ja} → ${p.en} ${dex(p)}${fuzzy}`;
-  const tm = normalize(p.trademark) === normalize(p.romaji) ? '' : ` / ${p.trademark}`;
-  return `${p.en} → ${p.ja} (${p.romaji}${tm}) ${dex(p)}${fuzzy}`;
+  let text;
+  if (dir === 'en') {
+    text = `${p.ja} → ${p.en} ${dex(p)}${fuzzy}`;
+  } else {
+    const tm = normalize(p.trademark) === normalize(p.romaji) ? '' : ` / ${p.trademark}`;
+    text = `${p.en} → ${p.ja} (${p.romaji}${tm}) ${dex(p)}${fuzzy}`;
+  }
+  return { pokemon: { ...p }, exact: r.exact, direction: dir, text };
 }
 
-module.exports = { lookup, translate, normalize, count: DATA.length };
+/** Same as translateDetailed, but returns only the chat-ready text (or null). */
+function translate(query, direction = 'auto') {
+  return translateDetailed(query, direction)?.text ?? null;
+}
+
+module.exports = { lookup, translate, translateDetailed, normalize, count: DATA.length };

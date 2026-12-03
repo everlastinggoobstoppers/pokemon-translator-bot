@@ -1,0 +1,25 @@
+# Fly.io config for the standalone Twitch chat bot (logs in to chat itself).
+# Deploy with: fly deploy --config fly.bot.toml
+# The bot is a background worker: no web server, no public ports.
+# App names are unique across Fly.io: change this to your own before deploying.
+app = "pokemon-translator-bot"
+primary_region = "sjc"
+
+[build]
+
+[env]
+  TOKEN_FILE = "/data/tokens.json"
+  COOLDOWN_SECONDS = "3"
+
+# Persists the renewed Twitch token across restarts and deploys.
+# Create once with: fly volumes create bot_data --size 1 --region sjc
+[mounts]
+  source = "bot_data"
+  destination = "/data"
+
+[[restart]]
+  policy = "always"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

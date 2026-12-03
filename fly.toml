@@ -1,22 +1,35 @@
-# Fly.io config. The bot is a background worker: no web server, no public ports.
+# Fly.io config for the web API (default). Any chat bot can call it; no Twitch login needed.
+# For the standalone Twitch chat bot instead, see fly.bot.toml.
 # App names are unique across Fly.io: change this to your own before deploying.
 app = "pokemon-translator-bot"
 primary_region = "sjc"
 
 [build]
 
+[processes]
+  app = "node src/server.js"
+
 [env]
-  TOKEN_FILE = "/data/tokens.json"
-  COOLDOWN_SECONDS = "3"
+  PORT = "8080"
+  RATE_LIMIT_PER_MIN = "120"
 
-# Persists the renewed Twitch token across restarts and deploys.
-# Create once with: fly volumes create bot_data --size 1 --region sjc
-[mounts]
-  source = "bot_data"
-  destination = "/data"
+[http_service]
+  internal_port = 8080
+  force_https = true
+  processes = ["app"]
+  # One machine always runs so chat bots (StreamElements customapi, Nightbot urlfetch) never wait
+  # for a cold start. To save money, set min_machines_running = 0: the machine then stops when
+  # idle and the first request after that takes ~1-2s.
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 1
 
-[[restart]]
-  policy = "always"
+  [[http_service.checks]]
+    grace_period = "5s"
+    interval = "30s"
+    method = "GET"
+    path = "/health"
+    timeout = "5s"
 
 [[vm]]
   size = "shared-cpu-1x"

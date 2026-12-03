@@ -1,10 +1,15 @@
-# Pokémon EN ⇄ JP Translator Bot (Twitch)
+# Pokémon EN ⇄ JP Translator for Twitch
 
 [![tests](../../actions/workflows/test.yml/badge.svg)](../../actions/workflows/test.yml)
 
-A Twitch chat bot that translates Pokémon names between English and Japanese, for streams with viewers from both languages. Type `!poke ピカチュウ` and it answers `Pikachu`; type `!poke Charizard` and it answers `リザードン (Rizādon / Lizardon)`.
+Translates Pokémon names between English and Japanese in Twitch chat, for streams with viewers from both languages. Type `!poke ピカチュウ` and it answers `Pikachu`; type `!poke Charizard` and it answers `リザードン (Rizādon / Lizardon)`.
 
-It covers all 1025 Pokémon, using names from Bulbapedia's [List of Japanese Pokémon names](https://bulbapedia.bulbagarden.net/wiki/List_of_Japanese_Pok%C3%A9mon_names). Names are looked up in a table rather than machine-translated, because Pokémon have different official names in each language. The bot needs no paid APIs and renews its own Twitch login, so it can run unattended.
+It covers all 1025 Pokémon, using names from Bulbapedia's [List of Japanese Pokémon names](https://bulbapedia.bulbagarden.net/wiki/List_of_Japanese_Pok%C3%A9mon_names). Names are looked up in a table rather than machine-translated, because Pokémon have different official names in each language. No paid APIs are needed.
+
+There are two ways to use it:
+
+- **Web API (recommended if you already have a bot):** run a small web service and add a `!poke` command to the bot you already use: [StreamElements](#streamelements), [Nightbot](#nightbot) or [your own JavaScript bot](#your-own-javascript-bot). The service never logs in to Twitch, so it needs no Twitch credentials.
+- **Standalone chat bot:** run the included Twitch bot, which joins chat with its own account. See [Standalone Twitch bot](#standalone-twitch-bot).
 
 ## Chat commands
 
@@ -24,9 +29,96 @@ Names can be typed in any of these forms:
 - Pokédex number: `25`, `#0006`
 - Names with small typos, such as `charzard`. The bot still finds the Pokémon and adds "(did you mean this?)" to the reply.
 
-Each user has a cooldown (3 seconds by default). Mods and the broadcaster skip it.
+In the standalone bot, each user has a cooldown (3 seconds by default) that mods and the broadcaster skip. With the web API, cooldowns are set in your own bot (StreamElements and Nightbot have their own cooldown settings).
 
-## Setup
+## Web API
+
+### Endpoints
+
+`GET /translate?q=<name>`
+
+| Parameter | Values | Default |
+|---|---|---|
+| `q` | Any name form listed above, URL-encoded | required |
+| `dir` | `auto` (Japanese input → English, anything else → Japanese), `jp`, `en` | `auto` |
+| `format` | `text` (chat-ready reply) or `json` | `text` |
+
+```
+GET /translate?q=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6
+ピカチュウ → Pikachu #0025
+
+GET /translate?q=6&format=json
+{"query":"6","found":true,"exact":true,"direction":"jp","text":"Charizard → リザードン (Rizādon / Lizardon) #0006",
+ "pokemon":{"id":6,"en":"Charizard","ja":"リザードン","romaji":"Rizādon","trademark":"Lizardon"}}
+```
+
+- Text replies always return HTTP 200, including "not found" and usage messages, so chat bots post them instead of an error.
+- JSON returns 404 when nothing matches, and 400 for a missing `q` or a bad `dir`.
+- Replies never start with `/` or `.` and never contain line breaks, so a bot can't be tricked into running a Twitch command.
+- Each IP address gets 120 requests per minute (`RATE_LIMIT_PER_MIN`). Past that, it returns HTTP 429.
+- `GET /health` returns `{"ok":true,"pokemon":1025}`.
+
+Run it locally with `npm run start:api` (port 8080, or set `PORT`).
+
+### StreamElements
+
+In the StreamElements dashboard, go to **Chatbot → Chat commands → Custom commands → Add new command**. Replace `your-app.fly.dev` with your deployment's address.
+
+| Command | Response |
+|---|---|
+| `poke` | `${customapi.https://your-app.fly.dev/translate?q=${queryescape ${1:}}}` |
+| `jp` | `${customapi.https://your-app.fly.dev/translate?dir=jp&q=${queryescape ${1:}}}` |
+| `en` | `${customapi.https://your-app.fly.dev/translate?dir=en&q=${queryescape ${1:}}}` |
+
+`${1:}` is everything typed after the command, and `${queryescape …}` URL-encodes it. To mention the viewer, start the response with `${user} `. Set a cooldown in the command's settings.
+
+### Nightbot
+
+```
+!addcom !poke $(urlfetch https://your-app.fly.dev/translate?q=$(querystring))
+```
+
+For `!jp` and `!en`, add `dir=jp&` or `dir=en&` before `q=`.
+
+### Your own JavaScript bot
+
+[`examples/js-bot-command.js`](examples/js-bot-command.js) has a dependency-free `pokemonCommandReply(message)` function to copy into your bot. It handles `!poke`, `!pkmn`, `!jp` and `!en`, and returns `null` for other messages. It includes a tmi.js usage example. Set `POKE_API_URL` to your deployment's `/translate` address.
+
+```js
+const reply = await pokemonCommandReply(message);
+if (reply) client.say(channel, `@${tags['display-name']} ${reply}`);
+```
+
+### Deploying the web API to Fly.io
+
+`fly.toml` deploys the web API. It keeps one small machine running (`min_machines_running = 1`), so StreamElements and Nightbot never wait for a cold start. Set it to `0` to save money: the machine then stops when idle, and the first request after that takes about 1–2 seconds.
+
+1. Install flyctl and log in:
+   ```bash
+   brew install flyctl
+   ```
+   ```bash
+   fly auth login
+   ```
+2. **Choose your own app name.** App names are unique across all of Fly.io, and `pokemon-translator-bot` is already taken. Edit the `app` line in `fly.toml` (and in `fly.bot.toml` if you use it), then create the app:
+   ```bash
+   fly apps create your-app-name
+   ```
+   You can also change `primary_region` to a region near you (`fly platform regions` lists them).
+3. Deploy:
+   ```bash
+   fly deploy
+   ```
+4. Try it:
+   ```bash
+   curl "https://your-app-name.fly.dev/translate?q=pikachu"
+   ```
+
+No secrets are needed.
+
+## Standalone Twitch bot
+
+### Setup
 
 1. **Create a bot account** on Twitch, or use your own account.
 2. **Register an app** at <https://dev.twitch.tv/console> while logged in as the bot account. Use `http://localhost:3000` as the OAuth Redirect URL and choose the "Chat Bot" category. Note its **Client ID**, then click **New Secret** and note the **Client Secret**.
@@ -56,35 +148,23 @@ Each user has a cooldown (3 seconds by default). Mods and the broadcaster skip i
    The bot renews its own login token and saves it to `tokens.json` (git ignores this file).
 6. In your channel, type `/mod your_bot_account`. Twitch rate-limits messages from accounts that aren't mods more strictly.
 
-## Deploying to Fly.io
+### Deploying the standalone bot to Fly.io
 
-Fly.io runs the bot 24/7 as a background program with no website. The renewed token is saved on a 1 GB Fly volume (`/data`) so it survives restarts and deploys.
+`fly.bot.toml` runs the bot 24/7 as a background program with no website. The renewed token is saved on a 1 GB Fly volume (`/data`) so it survives restarts and deploys. Follow steps 1–2 of [Deploying the web API](#deploying-the-web-api-to-flyio), using `fly.bot.toml`, then:
 
-1. Install flyctl and log in:
-   ```bash
-   brew install flyctl
-   ```
-   ```bash
-   fly auth login
-   ```
-2. **Choose your own app name.** App names are unique across all of Fly.io, and `pokemon-translator-bot` is already taken. Edit the `app` line in `fly.toml` to a name of your own, then create the app with that name:
-   ```bash
-   fly apps create your-app-name
-   ```
-   You can also change `primary_region` in `fly.toml` to a region near you (`fly platform regions` lists them). Use the same region in the next step.
-3. Create the volume for the token file, in your `primary_region`:
+1. Create the volume for the token file, in your `primary_region`:
    ```bash
    fly volumes create bot_data --size 1 --region sjc
    ```
-4. Set your Twitch settings as Fly secrets. Run this yourself so your secrets stay out of chat logs and shell history you share:
+2. Set your Twitch settings as Fly secrets. Run this yourself so your secrets stay out of chat logs and shell history you share:
    ```bash
    fly secrets set TWITCH_USERNAME=your_bot_account TWITCH_CHANNELS=your_channel TWITCH_CLIENT_ID=xxx TWITCH_CLIENT_SECRET=xxx TWITCH_REFRESH_TOKEN=xxx
    ```
-5. Deploy:
+3. Deploy:
    ```bash
-   fly deploy
+   fly deploy --config fly.bot.toml
    ```
-6. Check that it connected:
+4. Check that it connected:
    ```bash
    fly logs
    ```
@@ -114,9 +194,11 @@ npm test
 ## Files
 
 - `src/translator.js`: name normalization, lookup, and fuzzy matching. It doesn't depend on Twitch, so you can reuse it in a Discord bot or elsewhere.
-- `src/bot.js`: the Twitch chat client (tmi.js), commands, and cooldowns
+- `src/server.js`: the web API (no dependencies beyond Node)
+- `src/bot.js`: the standalone Twitch chat bot (tmi.js), commands, and cooldowns
 - `src/auth.js`: renews the Twitch login token with the refresh token and saves it
-- `Dockerfile`, `fly.toml`: Fly.io deployment
+- `Dockerfile`, `fly.toml` (web API), `fly.bot.toml` (standalone bot): Fly.io deployment
+- `examples/js-bot-command.js`: adds `!poke` to an existing JavaScript bot via the web API
 - `data/pokemon.json`: `{ id, en, ja, romaji, trademark }` for each Pokémon
 - `scripts/build-data.py`: script that scrapes the Bulbapedia data
 

@@ -1,6 +1,6 @@
 {
   "name": "pokemon-translator-bot",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Twitch chat bot that translates Pokémon names between English and Japanese",
   "license": "MIT",
@@ -13,14 +13,16 @@
     "translation",
     "katakana",
     "romaji",
-    "tmi.js"
+    "tmi.js",
+    "api"
   ],
   "engines": {
     "node": ">=18"
   },
-  "main": "src/bot.js",
+  "main": "src/translator.js",
   "scripts": {
     "start": "node src/bot.js",
+    "start:api": "node src/server.js",
     "test": "node --test",
     "build-data": "python3 scripts/build-data.py"
   },

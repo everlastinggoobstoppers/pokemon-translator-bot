@@ -2,6 +2,18 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-03
+
+### Added
+
+- Web API (`npm run start:api`): `GET /translate?q=…&dir=…&format=text|json`, with per-IP rate limiting, CORS and a `/health` check. Lets StreamElements, Nightbot or any existing bot add the commands without Twitch credentials.
+- Setup instructions for StreamElements and Nightbot, and `examples/js-bot-command.js` for JavaScript bots
+- `translateDetailed()` in `src/translator.js`, returning structured results
+
+### Changed
+
+- `fly.toml` now deploys the web API. The standalone bot's Fly config moved to `fly.bot.toml`.
+
 ## [1.0.0] - 2026-12-03
 
 First public release.

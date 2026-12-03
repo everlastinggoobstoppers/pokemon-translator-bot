@@ -5,8 +5,46 @@
 //
 // Plain text (the default) is ready to post in chat, which suits Nightbot/StreamElements urlfetch.
 // JSON gives structured data for custom bots.
+//
+// API keys: every environment variable named API_KEY_<CLIENT> holds one client's key, e.g.
+// API_KEY_STREAMELEMENTS. When at least one is set, /translate requires a key, sent as
+// "Authorization: Bearer <key>", an "X-API-Key" header, or a "key" query parameter (for bots
+// like StreamElements that can only fetch a URL). With no keys set, the API is open.
 const http = require('http');
+const crypto = require('crypto');
 const { translateDetailed, count } = require('./translator');
+
+const sha256 = (s) => crypto.createHash('sha256').update(String(s)).digest();
+
+/** Reads API_KEY_<CLIENT> variables into [{ client, hash }]. Keys shorter than 16 chars are ignored. */
+function loadApiKeys(env = process.env) {
+  const keys = [];
+  for (const [name, value] of Object.entries(env)) {
+    const m = /^API_KEY_([A-Z0-9_]+)$/.exec(name);
+    if (!m || !value) continue;
+    if (value.length < 16) {
+      console.warn(`Ignoring ${name}: keys must be at least 16 characters.`);
+      continue;
+    }
+    keys.push({ client: m[1].toLowerCase(), hash: sha256(value) });
+  }
+  return keys;
+}
+
+/** Returns the client name for a valid key, or null. Compares hashes in constant time. */
+function findClient(keys, presented) {
+  if (!presented) return null;
+  const h = sha256(presented);
+  let found = null;
+  for (const k of keys) if (crypto.timingSafeEqual(h, k.hash)) found = k.client;
+  return found;
+}
+
+function keyFromRequest(req, url) {
+  const auth = req.headers.authorization || '';
+  if (/^Bearer\s+/i.test(auth)) return auth.replace(/^Bearer\s+/i, '').trim();
+  return req.headers['x-api-key'] || url.searchParams.get('key') || '';
+}
 
 const MAX_QUERY = 100;
 const DIRECTIONS = new Set(['auto', 'jp', 'en']);
@@ -36,15 +74,24 @@ function createRateLimiter(limitPerMinute) {
   };
 }
 
-function createApp({ rateLimitPerMinute = 120, trustProxy = false } = {}) {
+function createApp({ rateLimitPerMinute = 120, trustProxy = false, apiKeys = [] } = {}) {
   const allow = createRateLimiter(rateLimitPerMinute);
+  const usage = new Map(); // client → requests since start, logged hourly so you can see who uses it
+  if (apiKeys.length) {
+    const t = setInterval(() => {
+      if (!usage.size) return;
+      console.log('Requests in the last hour by client:', Object.fromEntries(usage));
+      usage.clear();
+    }, 60 * 60 * 1000);
+    t.unref();
+  }
 
   return http.createServer((req, res) => {
     const send = (status, body, type = 'text/plain; charset=utf-8') => {
       res.writeHead(status, {
         'Content-Type': type,
         'Access-Control-Allow-Origin': '*',
-        'Cache-Control': status === 200 ? 'public, max-age=86400' : 'no-store',
+        'Cache-Control': status === 200 ? 'private, max-age=86400' : 'no-store',
         'X-Content-Type-Options': 'nosniff',
       });
       res.end(req.method === 'HEAD' ? undefined : body);
@@ -64,7 +111,7 @@ function createApp({ rateLimitPerMinute = 120, trustProxy = false } = {}) {
     if (url.pathname === '/health') return sendJson(200, { ok: true, pokemon: count });
     if (url.pathname === '/') {
       return send(200, `Pokémon EN⇄JP translator API (${count} Pokémon).\n`
-        + 'GET /translate?q=<name>[&dir=auto|jp|en][&format=text|json]\n'
+        + 'GET /translate?q=<name>[&dir=auto|jp|en][&format=text|json] (API key may be required)\n'
         + 'Source: https://github.com/everlastinggoobstoppers/pokemon-translator-bot\n');
     }
     if (url.pathname !== '/translate') return send(404, 'Not found. Try /translate?q=pikachu');
@@ -72,10 +119,24 @@ function createApp({ rateLimitPerMinute = 120, trustProxy = false } = {}) {
     // Behind Fly.io the real client IP is in Fly-Client-IP; elsewhere use the socket address.
     const ip = (trustProxy && req.headers['fly-client-ip']) || req.socket.remoteAddress || 'unknown';
     const json = url.searchParams.get('format') === 'json';
-    if (!allow(ip)) {
+    const tooMany = () => {
       res.setHeader('Retry-After', '60');
       return json ? sendJson(429, { error: 'rate_limited' }) : send(429, 'Too many requests, try again in a minute.');
+    };
+
+    // With keys configured, valid clients are rate-limited per key (bots like StreamElements share
+    // IPs between channels); failed attempts count against the caller's IP to slow guessing.
+    let bucket = `ip:${ip}`;
+    if (apiKeys.length) {
+      const client = findClient(apiKeys, keyFromRequest(req, url));
+      if (!client) {
+        if (!allow(bucket)) return tooMany();
+        return json ? sendJson(401, { error: 'unauthorized' }) : send(401, 'Unauthorized: missing or invalid API key');
+      }
+      bucket = `client:${client}`;
+      usage.set(client, (usage.get(client) || 0) + 1);
     }
+    if (!allow(bucket)) return tooMany();
 
     const q = cleanForChat(url.searchParams.get('q') || '');
     let dir = (url.searchParams.get('dir') || 'auto').toLowerCase();
@@ -101,14 +162,21 @@ function createApp({ rateLimitPerMinute = 120, trustProxy = false } = {}) {
 
 if (require.main === module) {
   const port = Number(process.env.PORT || 8080);
+  const apiKeys = loadApiKeys();
   const app = createApp({
     rateLimitPerMinute: Number(process.env.RATE_LIMIT_PER_MIN ?? 120),
     trustProxy: Boolean(process.env.FLY_APP_NAME) || process.env.TRUST_PROXY === '1',
+    apiKeys,
   });
-  app.listen(port, () => console.log(`Pokémon translator API listening on :${port}`));
+  app.listen(port, () => {
+    console.log(`Pokémon translator API listening on :${port}`);
+    console.log(apiKeys.length
+      ? `API keys required. Allowed clients: ${apiKeys.map((k) => k.client).join(', ')}`
+      : 'WARNING: no API_KEY_* variables set, so /translate is open to anyone.');
+  });
   const stop = () => app.close(() => process.exit(0));
   process.on('SIGTERM', stop);
   process.on('SIGINT', stop);
 }
 
-module.exports = { createApp, cleanForChat };
+module.exports = { createApp, cleanForChat, loadApiKeys };

@@ -42,6 +42,7 @@ In the standalone bot, each user has a cooldown (3 seconds by default) that mods
 | `q` | Any name form listed above, URL-encoded | required |
 | `dir` | `auto` (Japanese input → English, anything else → Japanese), `jp`, `en` | `auto` |
 | `format` | `text` (chat-ready reply) or `json` | `text` |
+| `key` | The client's API key, for bots that can only fetch a URL (see [API keys](#api-keys)) | |
 
 ```
 GET /translate?q=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6
@@ -55,34 +56,73 @@ GET /translate?q=6&format=json
 - Text replies always return HTTP 200, including "not found" and usage messages, so chat bots post them instead of an error.
 - JSON returns 404 when nothing matches, and 400 for a missing `q` or a bad `dir`.
 - Replies never start with `/` or `.` and never contain line breaks, so a bot can't be tricked into running a Twitch command.
-- Each IP address gets 120 requests per minute (`RATE_LIMIT_PER_MIN`). Past that, it returns HTTP 429.
+- Each API key, or each IP address when no keys are set, gets 120 requests per minute (`RATE_LIMIT_PER_MIN`). Past that, it returns HTTP 429.
 - `GET /health` returns `{"ok":true,"pokemon":1025}`.
 
 Run it locally with `npm run start:api` (port 8080, or set `PORT`).
 
+### API keys
+
+When any `API_KEY_<CLIENT>` environment variable is set, `/translate` only answers requests with a valid key. Each client (each bot that may use the API) gets its own key, so you can replace or revoke one without affecting the others. With no keys set, the API is open to anyone.
+
+A client sends its key in one of these ways:
+- `Authorization: Bearer <key>` header (preferred: keeps the key out of the URL)
+- `X-API-Key: <key>` header
+- `key=<key>` in the URL, for bots like StreamElements and Nightbot that can't set headers
+
+Requests without a valid key get HTTP 401 (`Unauthorized: missing or invalid API key`). `/health` and `/` stay open.
+
+**Managing keys on Fly.io** with [`scripts/api-key.sh`](scripts/api-key.sh):
+
+```bash
+scripts/api-key.sh add streamelements
+```
+```bash
+scripts/api-key.sh list
+```
+```bash
+scripts/api-key.sh rotate streamelements
+```
+```bash
+scripts/api-key.sh revoke streamelements
+```
+```bash
+scripts/api-key.sh show streamelements
+```
+
+- `add` and `rotate` create a random key, save it in 1Password as "Pokémon translator API key - <client> (<app>)", and set it as the Fly secret `API_KEY_<CLIENT>`. The app restarts with the new key in a few seconds.
+- `list` shows which clients have keys, never the key values.
+- `show` prints a key from 1Password, for example to set up a command or send it to a collaborator.
+- Without the 1Password CLI, add `--print` before the command to print the new key once instead: `scripts/api-key.sh --print add streamelements`.
+- Fly never shows secret values again once they're set, so keep the 1Password copy (or your own) to look a key up later.
+
+Each key is also logged hourly with its request count (`fly logs`), so you can see which clients use the API.
+
 ### StreamElements
 
-In the StreamElements dashboard, go to **Chatbot → Chat commands → Custom commands → Add new command**. Replace `your-app.fly.dev` with your deployment's address.
+In the StreamElements dashboard, go to **Chatbot → Chat commands → Custom commands → Add new command**. Replace `your-app.fly.dev` with your deployment's address and `YOUR_KEY` with the StreamElements key (`scripts/api-key.sh show streamelements`). Leave out `key=YOUR_KEY&` if your API has no keys.
 
 | Command | Response |
 |---|---|
-| `poke` | `${customapi.https://your-app.fly.dev/translate?q=${queryescape ${1:}}}` |
-| `jp` | `${customapi.https://your-app.fly.dev/translate?dir=jp&q=${queryescape ${1:}}}` |
-| `en` | `${customapi.https://your-app.fly.dev/translate?dir=en&q=${queryescape ${1:}}}` |
+| `poke` | `${customapi.https://your-app.fly.dev/translate?key=YOUR_KEY&q=${queryescape ${1:}}}` |
+| `jp` | `${customapi.https://your-app.fly.dev/translate?key=YOUR_KEY&dir=jp&q=${queryescape ${1:}}}` |
+| `en` | `${customapi.https://your-app.fly.dev/translate?key=YOUR_KEY&dir=en&q=${queryescape ${1:}}}` |
 
 `${1:}` is everything typed after the command, and `${queryescape …}` URL-encodes it. To mention the viewer, start the response with `${user} `. Set a cooldown in the command's settings.
+
+Viewers only see the reply, never the key. Anyone you've made a dashboard editor can see the key in the command. StreamElements also has a public command list for each channel: open it while logged out and check that it doesn't show the response text, or hide these commands from it.
 
 ### Nightbot
 
 ```
-!addcom !poke $(urlfetch https://your-app.fly.dev/translate?q=$(querystring))
+!addcom !poke $(urlfetch https://your-app.fly.dev/translate?key=YOUR_KEY&q=$(querystring))
 ```
 
-For `!jp` and `!en`, add `dir=jp&` or `dir=en&` before `q=`.
+For `!jp` and `!en`, add `dir=jp&` or `dir=en&` before `q=`. Leave out `key=YOUR_KEY&` if your API has no keys.
 
 ### Your own JavaScript bot
 
-[`examples/js-bot-command.js`](examples/js-bot-command.js) has a dependency-free `pokemonCommandReply(message)` function to copy into your bot. It handles `!poke`, `!pkmn`, `!jp` and `!en`, and returns `null` for other messages. It includes a tmi.js usage example. Set `POKE_API_URL` to your deployment's `/translate` address.
+[`examples/js-bot-command.js`](examples/js-bot-command.js) has a dependency-free `pokemonCommandReply(message)` function to copy into your bot. It handles `!poke`, `!pkmn`, `!jp` and `!en`, and returns `null` for other messages. It includes a tmi.js usage example. Set `POKE_API_URL` to your deployment's `/translate` address and `POKE_API_KEY` to the bot's key; the key is sent in a header, not the URL. Keep the key in your bot's `.env` or secret store, not in its code.
 
 ```js
 const reply = await pokemonCommandReply(message);
@@ -109,12 +149,14 @@ if (reply) client.say(channel, `@${tags['display-name']} ${reply}`);
    ```bash
    fly deploy
    ```
-4. Try it:
+4. Add a key for each bot that will use it (see [API keys](#api-keys)), for example:
    ```bash
-   curl "https://your-app-name.fly.dev/translate?q=pikachu"
+   scripts/api-key.sh add streamelements
    ```
-
-No secrets are needed.
+5. Try it:
+   ```bash
+   curl -H "Authorization: Bearer $(scripts/api-key.sh show streamelements)" "https://your-app-name.fly.dev/translate?q=pikachu"
+   ```
 
 ## Standalone Twitch bot
 
@@ -201,6 +243,7 @@ npm test
 - `examples/js-bot-command.js`: adds `!poke` to an existing JavaScript bot via the web API
 - `data/pokemon.json`: `{ id, en, ja, romaji, trademark }` for each Pokémon
 - `scripts/build-data.py`: script that scrapes the Bulbapedia data
+- `scripts/api-key.sh`: adds, rotates and revokes web API keys on Fly.io
 
 ## Contributing
 

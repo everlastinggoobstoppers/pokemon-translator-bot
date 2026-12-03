@@ -81,3 +81,52 @@ test('rate limit returns 429 after the per-minute limit', async () => {
   limited.close();
   assert.deepStrictEqual(codes, [200, 200, 429]);
 });
+
+// --- API keys ---------------------------------------------------------------
+const { loadApiKeys } = require('../src/server');
+const SE_KEY = 'se-test-key-0123456789abcdef';
+const BOT_KEY = 'bot-test-key-0123456789abcdef';
+
+test('loadApiKeys reads API_KEY_* and ignores short keys', () => {
+  const keys = loadApiKeys({ API_KEY_STREAMELEMENTS: SE_KEY, API_KEY_COLLAB_BOT: BOT_KEY, API_KEY_SHORT: 'abc', OTHER: 'x' });
+  assert.deepStrictEqual(keys.map((k) => k.client).sort(), ['collab_bot', 'streamelements']);
+});
+
+test('with keys set, /translate needs a valid key; /health stays open', async () => {
+  const keyed = createApp({ rateLimitPerMinute: 0, apiKeys: loadApiKeys({ API_KEY_STREAMELEMENTS: SE_KEY, API_KEY_COLLAB_BOT: BOT_KEY }) });
+  await new Promise((r) => keyed.listen(0, '127.0.0.1', r));
+  const b = `http://127.0.0.1:${keyed.address().port}`;
+  try {
+    const none = await fetch(`${b}/translate?q=pikachu`);
+    assert.strictEqual(none.status, 401);
+    assert.match(await none.text(), /Unauthorized/);
+    assert.strictEqual((await fetch(`${b}/translate?q=pikachu&key=wrong-key-0123456789`)).status, 401);
+    assert.strictEqual((await fetch(`${b}/translate?q=pikachu&format=json`)).status, 401);
+
+    // StreamElements style: key in the URL
+    const viaQuery = await fetch(`${b}/translate?key=${SE_KEY}&q=pikachu`);
+    assert.strictEqual(viaQuery.status, 200);
+    assert.match(await viaQuery.text(), /ピカチュウ/);
+    // Custom bot style: key in a header
+    assert.strictEqual((await fetch(`${b}/translate?q=pikachu`, { headers: { Authorization: `Bearer ${BOT_KEY}` } })).status, 200);
+    assert.strictEqual((await fetch(`${b}/translate?q=pikachu`, { headers: { 'X-API-Key': BOT_KEY } })).status, 200);
+
+    assert.strictEqual((await fetch(`${b}/health`)).status, 200);
+  } finally {
+    keyed.close();
+  }
+});
+
+test('rate limits apply per key, and failed attempts per IP', async () => {
+  const keyed = createApp({ rateLimitPerMinute: 2, apiKeys: loadApiKeys({ API_KEY_A: SE_KEY, API_KEY_B: BOT_KEY }) });
+  await new Promise((r) => keyed.listen(0, '127.0.0.1', r));
+  const b = `http://127.0.0.1:${keyed.address().port}/translate?q=pikachu`;
+  const status = async (k) => (await fetch(k ? `${b}&key=${k}` : b)).status;
+  try {
+    assert.deepStrictEqual([await status(SE_KEY), await status(SE_KEY), await status(SE_KEY)], [200, 200, 429]);
+    assert.strictEqual(await status(BOT_KEY), 200); // a different key has its own limit
+    assert.deepStrictEqual([await status(), await status(), await status()], [401, 401, 429]);
+  } finally {
+    keyed.close();
+  }
+});

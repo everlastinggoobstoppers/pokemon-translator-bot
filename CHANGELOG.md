@@ -2,6 +2,15 @@
 
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-03
+
+### Added
+
+- Optional API keys for the web API: one `API_KEY_<CLIENT>` secret per bot, sent as a Bearer token, an `X-API-Key` header or a `key` URL parameter. Rate limits apply per key.
+- `scripts/api-key.sh` to add, rotate, revoke, list and show keys, saving them in 1Password
+- Hourly log of requests per client
+- The JavaScript example sends `POKE_API_KEY` in an `Authorization` header
+
 ## [1.1.0] - 2026-12-03
 
 ### Added

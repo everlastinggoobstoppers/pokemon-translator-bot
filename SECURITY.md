@@ -15,6 +15,17 @@ Anything that could expose or misuse a streamer's Twitch credentials, for exampl
 - The client secret, refresh token or access token leaking into logs, chat messages or files that aren't private
 - A chat message that makes the bot do something other than reply with a lookup result
 - Problems in how `tokens.json` is stored
+- A way to use the web API without a valid key when keys are configured
+
+## If a web API key leaked
+
+Replace just that client's key; the other clients keep working:
+
+```bash
+scripts/api-key.sh rotate <client>
+```
+
+Then update the key wherever that client uses it.
 
 ## If your own token leaked
 

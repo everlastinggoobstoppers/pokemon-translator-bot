@@ -1,7 +1,23 @@
 {
   "name": "pokemon-translator-bot",
   "version": "1.0.0",
+  "private": true,
   "description": "Twitch chat bot that translates Pokémon names between English and Japanese",
+  "license": "MIT",
+  "author": "goobstoppers",
+  "keywords": [
+    "twitch",
+    "twitch-bot",
+    "pokemon",
+    "japanese",
+    "translation",
+    "katakana",
+    "romaji",
+    "tmi.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "main": "src/bot.js",
   "scripts": {
     "start": "node src/bot.js",

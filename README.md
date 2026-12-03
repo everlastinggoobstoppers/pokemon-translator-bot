@@ -1,6 +1,10 @@
 # Pokémon EN ⇄ JP Translator Bot (Twitch)
 
-A Twitch chat bot that translates Pokémon names between English and Japanese. It covers all 1025 Pokémon, using names from Bulbapedia's [List of Japanese Pokémon names](https://bulbapedia.bulbagarden.net/wiki/List_of_Japanese_Pok%C3%A9mon_names).
+[![tests](../../actions/workflows/test.yml/badge.svg)](../../actions/workflows/test.yml)
+
+A Twitch chat bot that translates Pokémon names between English and Japanese, for streams with viewers from both languages. Type `!poke ピカチュウ` and it answers `Pikachu`; type `!poke Charizard` and it answers `リザードン (Rizādon / Lizardon)`.
+
+It covers all 1025 Pokémon, using names from Bulbapedia's [List of Japanese Pokémon names](https://bulbapedia.bulbagarden.net/wiki/List_of_Japanese_Pok%C3%A9mon_names). Names are looked up in a table rather than machine-translated, because Pokémon have different official names in each language. The bot needs no paid APIs and renews its own Twitch login, so it can run unattended.
 
 ## Chat commands
 
@@ -114,3 +118,14 @@ npm test
 - `Dockerfile`, `fly.toml`: Fly.io deployment
 - `data/pokemon.json`: `{ id, en, ja, romaji, trademark }` for each Pokémon
 - `scripts/build-data.py`: script that scrapes the Bulbapedia data
+
+## Contributing
+
+Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+- **Code:** [MIT](LICENSE)
+- **Name data** (`data/pokemon.json`): derived from [Bulbapedia](https://bulbapedia.bulbagarden.net/), licensed [CC BY-NC-SA 2.5](data/LICENSE.md). Commercial use of the data isn't allowed.
+
+Pokémon and Pokémon character names are trademarks of Nintendo, Creatures Inc. and GAME FREAK inc. This is a fan project, not affiliated with or endorsed by them or by Bulbapedia.

@@ -1,12 +1,33 @@
 require('dotenv').config();
+const path = require('path');
 const tmi = require('tmi.js');
 const { translate, count } = require('./translator');
+const { TokenManager } = require('./auth');
 
-const { TWITCH_USERNAME, TWITCH_OAUTH_TOKEN, TWITCH_CHANNELS } = process.env;
-if (!TWITCH_USERNAME || !TWITCH_OAUTH_TOKEN || !TWITCH_CHANNELS) {
-  console.error('Missing TWITCH_USERNAME, TWITCH_OAUTH_TOKEN or TWITCH_CHANNELS. Copy .env.example to .env and fill it in.');
+const {
+  TWITCH_USERNAME, TWITCH_OAUTH_TOKEN, TWITCH_CHANNELS,
+  TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET, TWITCH_REFRESH_TOKEN,
+} = process.env;
+const TOKEN_FILE = process.env.TOKEN_FILE || path.join(__dirname, '..', 'tokens.json');
+
+// Preferred: client ID + secret + refresh token, so the bot renews its own token.
+// Fallback: a fixed TWITCH_OAUTH_TOKEN, which stops working once it expires.
+const canRefresh = TWITCH_CLIENT_ID && TWITCH_CLIENT_SECRET && TWITCH_REFRESH_TOKEN;
+if (!TWITCH_USERNAME || !TWITCH_CHANNELS || (!canRefresh && !TWITCH_OAUTH_TOKEN)) {
+  console.error('Missing settings. Set TWITCH_USERNAME, TWITCH_CHANNELS, and either '
+    + 'TWITCH_CLIENT_ID + TWITCH_CLIENT_SECRET + TWITCH_REFRESH_TOKEN (recommended) or TWITCH_OAUTH_TOKEN. '
+    + 'See .env.example.');
   process.exit(1);
 }
+const tokens = canRefresh
+  ? new TokenManager({
+    clientId: TWITCH_CLIENT_ID,
+    clientSecret: TWITCH_CLIENT_SECRET,
+    refreshToken: TWITCH_REFRESH_TOKEN,
+    file: TOKEN_FILE,
+  })
+  : null;
+if (!tokens) console.warn('No refresh credentials set: the bot cannot reconnect once TWITCH_OAUTH_TOKEN expires.');
 const COOLDOWN_MS = Number(process.env.COOLDOWN_SECONDS || 3) * 1000;
 
 // Command → direction. !poke/!pkmn auto-detect; !jp always answers in Japanese; !en always in English.
@@ -17,7 +38,8 @@ const COMMANDS = {
 
 const client = new tmi.Client({
   options: { skipUpdatingEmotesets: true },
-  identity: { username: TWITCH_USERNAME, password: TWITCH_OAUTH_TOKEN },
+  // tmi.js calls this on every (re)connect, so each reconnect gets a fresh token.
+  identity: { username: TWITCH_USERNAME, password: tokens ? () => tokens.getToken() : TWITCH_OAUTH_TOKEN },
   channels: TWITCH_CHANNELS.split(',').map((c) => c.trim()).filter(Boolean),
 });
 

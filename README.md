@@ -25,20 +25,72 @@ Each user has a cooldown (3 seconds by default). Mods and the broadcaster skip i
 ## Setup
 
 1. **Create a bot account** on Twitch, or use your own account.
-2. **Get an OAuth token** for that account with the `chat:read` and `chat:edit` scopes. You can use the [Twitch CLI](https://dev.twitch.tv/docs/cli/) (`twitch token -u -s "chat:read chat:edit"`) or register an app at <https://dev.twitch.tv/console>. Keep the token private.
-3. Configure the bot:
+2. **Register an app** at <https://dev.twitch.tv/console> while logged in as the bot account. Use `http://localhost:3000` as the OAuth Redirect URL and choose the "Chat Bot" category. Note its **Client ID**, then click **New Secret** and note the **Client Secret**.
+3. **Get a refresh token** with the [Twitch CLI](https://dev.twitch.tv/docs/cli/):
+   ```bash
+   brew install twitchdev/twitch/twitch-cli
+   ```
+   ```bash
+   twitch configure
+   ```
+   ```bash
+   twitch token -u -s "chat:read chat:edit"
+   ```
+   Approve the request in the browser as the bot account. The command prints an access token and a **refresh token**; you need the refresh token. Treat both like passwords.
+4. **Configure the bot:**
    ```bash
    cp .env.example .env
    ```
-   Then edit `.env` and set `TWITCH_USERNAME`, `TWITCH_OAUTH_TOKEN` (with the `oauth:` prefix), and `TWITCH_CHANNELS`.
-4. Install and run:
+   Fill in `TWITCH_USERNAME`, `TWITCH_CHANNELS`, `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET` and `TWITCH_REFRESH_TOKEN`.
+5. **Install and run:**
    ```bash
    npm install
    ```
    ```bash
    npm start
    ```
-5. In your channel, type `/mod your_bot_account`. Twitch rate-limits messages from accounts that aren't mods more strictly.
+   The bot renews its own login token and saves it to `tokens.json` (git ignores this file).
+6. In your channel, type `/mod your_bot_account`. Twitch rate-limits messages from accounts that aren't mods more strictly.
+
+## Deploying to Fly.io
+
+Fly.io runs the bot 24/7 as a background program with no website. The renewed token is saved on a 1 GB Fly volume (`/data`) so it survives restarts and deploys.
+
+1. Install flyctl and log in:
+   ```bash
+   brew install flyctl
+   ```
+   ```bash
+   fly auth login
+   ```
+2. Create the app. App names are global on Fly; if `pokemon-translator-bot` is taken, pick another and update `app` in `fly.toml`.
+   ```bash
+   fly apps create pokemon-translator-bot
+   ```
+3. Create the volume for the token file, in the same region as `primary_region` in `fly.toml`:
+   ```bash
+   fly volumes create bot_data --size 1 --region sjc
+   ```
+4. Set your Twitch settings as Fly secrets. Run this yourself so your secrets stay out of chat logs and shell history you share:
+   ```bash
+   fly secrets set TWITCH_USERNAME=your_bot_account TWITCH_CHANNELS=your_channel TWITCH_CLIENT_ID=xxx TWITCH_CLIENT_SECRET=xxx TWITCH_REFRESH_TOKEN=xxx
+   ```
+5. Deploy:
+   ```bash
+   fly deploy
+   ```
+6. Check that it connected:
+   ```bash
+   fly logs
+   ```
+   Look for `Refreshed Twitch token` and `Connected as …`.
+
+Run only one copy of the bot. Two copies would each reply to every command. The volume already limits it to one machine; `fly scale count 1` makes sure.
+
+If the logs say the refresh token is invalid or was revoked, get a new one (step 3 of Setup) and run `fly secrets set TWITCH_REFRESH_TOKEN=…`. Then delete the saved token so the new one is used:
+```bash
+fly ssh console -C "rm /data/tokens.json"
+```
 
 ## Updating the name list
 
@@ -58,5 +110,7 @@ npm test
 
 - `src/translator.js`: name normalization, lookup, and fuzzy matching. It doesn't depend on Twitch, so you can reuse it in a Discord bot or elsewhere.
 - `src/bot.js`: the Twitch chat client (tmi.js), commands, and cooldowns
+- `src/auth.js`: renews the Twitch login token with the refresh token and saves it
+- `Dockerfile`, `fly.toml`: Fly.io deployment
 - `data/pokemon.json`: `{ id, en, ja, romaji, trademark }` for each Pokémon
 - `scripts/build-data.py`: script that scrapes the Bulbapedia data

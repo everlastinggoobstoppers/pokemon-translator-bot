@@ -1,7 +1,7 @@
 require('dotenv').config({ quiet: true }); // quiet: no startup log line (dotenv 17+)
 const path = require('path');
 const tmi = require('tmi.js');
-const { translate, count } = require('./translator');
+const { sets } = require('./translator');
 const { TokenManager } = require('./auth');
 
 const {
@@ -30,11 +30,16 @@ const tokens = canRefresh
 if (!tokens) console.warn('No refresh credentials set: the bot cannot reconnect once TWITCH_OAUTH_TOKEN expires.');
 const COOLDOWN_MS = Number(process.env.COOLDOWN_SECONDS || 3) * 1000;
 
-// Command → direction. !poke/!pkmn auto-detect; !jp always answers in Japanese; !en always in English.
+// Command → [name list, direction]. auto answers Japanese input in English and anything else in
+// Japanese; jp always answers in Japanese; en always in English.
 const COMMANDS = {
-  '!poke': 'auto', '!pkmn': 'auto', '!ポケモン': 'auto',
-  '!jp': 'jp', '!ja': 'jp', '!en': 'en', '!英語': 'en', '!日本語': 'jp',
+  '!poke': ['pokemon', 'auto'], '!pkmn': ['pokemon', 'auto'], '!ポケモン': ['pokemon', 'auto'],
+  '!jp': ['pokemon', 'jp'], '!ja': ['pokemon', 'jp'], '!en': ['pokemon', 'en'],
+  '!英語': ['pokemon', 'en'], '!日本語': ['pokemon', 'jp'],
+  '!ac': ['ac', 'auto'], '!どうぶつ': ['ac', 'auto'], '!どう森': ['ac', 'auto'],
+  '!acjp': ['ac', 'jp'], '!acen': ['ac', 'en'],
 };
+const NOUN = { pokemon: 'Pokémon', ac: 'Animal Crossing name' };
 
 const client = new tmi.Client({
   options: { skipUpdatingEmotesets: true },
@@ -52,11 +57,15 @@ client.on('message', (channel, tags, message, self) => {
   const command = cmd.toLowerCase();
 
   if (command === '!pokehelp') {
-    client.say(channel, `Pokémon EN⇄JP translator (${count} Pokémon): !poke <name>, !jp <name>, !en <名前>. Accepts English, カタカナ, ひらがな, romaji or dex number.`);
+    client.say(channel, `Pokémon EN⇄JP translator (${sets.pokemon.count} Pokémon): !poke <name>, !jp <name>, !en <名前>. Accepts English, カタカナ, ひらがな, romaji or dex number. Animal Crossing: !achelp`);
     return;
   }
-  const direction = COMMANDS[command];
-  if (!direction) return;
+  if (command === '!achelp') {
+    client.say(channel, `Animal Crossing EN⇄JP translator (${sets.ac.count} villagers, characters, critters and items): !ac <name>, !acjp <name>, !acen <名前>. Accepts English, カタカナ, ひらがな or romaji.`);
+    return;
+  }
+  if (!COMMANDS[command]) return;
+  const [set, direction] = COMMANDS[command];
 
   const user = tags.username;
   const isMod = tags.mod || tags.badges?.broadcaster === '1';
@@ -66,13 +75,13 @@ client.on('message', (channel, tags, message, self) => {
 
   const query = rest.join(' ');
   if (!query) {
-    client.say(channel, `@${tags['display-name']} usage: ${cmd} <pokémon name>`);
+    client.say(channel, `@${tags['display-name']} usage: ${cmd} <${NOUN[set].toLowerCase()}>`);
     return;
   }
-  const result = translate(query, direction);
+  const result = sets[set].translate(query, direction);
   client.say(channel, result
     ? `@${tags['display-name']} ${result}`
-    : `@${tags['display-name']} couldn't find a Pokémon called "${query.slice(0, 40)}" / 見つかりませんでした`);
+    : `@${tags['display-name']} couldn't find a ${NOUN[set]} called "${query.slice(0, 40)}" / 見つかりませんでした`);
 });
 
 client.on('connected', () => console.log(`Connected as ${TWITCH_USERNAME}, joined: ${TWITCH_CHANNELS}`));

@@ -1,10 +1,12 @@
-# Pokémon EN ⇄ JP Translator for Twitch
+# Pokémon & Animal Crossing EN ⇄ JP Translator for Twitch
 
 [![tests](../../actions/workflows/test.yml/badge.svg)](../../actions/workflows/test.yml)
 
 Translates Pokémon names between English and Japanese in Twitch chat, for streams with viewers from both languages. Type `!poke ピカチュウ` and it answers `Pikachu`; type `!poke Charizard` and it answers `リザードン (Rizādon / Lizardon)`.
 
 It covers all 1025 Pokémon, using names from Bulbapedia's [List of Japanese Pokémon names](https://bulbapedia.bulbagarden.net/wiki/List_of_Japanese_Pok%C3%A9mon_names). Names are looked up in a table rather than machine-translated, because Pokémon have different official names in each language. No paid APIs are needed.
+
+It also translates [Animal Crossing](#animal-crossing) names: villagers, special characters, fish, bugs, sea creatures, fossils, art and items. Type `!ac たぬきち` and it answers `Tom Nook`.
 
 There are two ways to use it:
 
@@ -19,6 +21,19 @@ There are two ways to use it:
 | `!jp <name>` / `!ja` / `!日本語` | Always replies with the Japanese name | `!jp Charizard` | `Charizard → リザードン (Rizādon / Lizardon) #0006` |
 | `!en <name>` / `!英語` | Always replies with the English name | `!en ふしぎだね` | `フシギダネ → Bulbasaur #0001` |
 | `!pokehelp` | Shows usage | | |
+
+### Animal Crossing
+
+| Command | What it does | Example | Reply |
+|---|---|---|---|
+| `!ac <name>` / `!どうぶつ` / `!どう森` | Detects the input language, like `!poke` | `!ac sea bass` | `sea bass → スズキ · fish` |
+| `!acjp <name>` | Always replies with the Japanese name | `!acjp Goose` | `Goose → ケンタ (Kenta) · chicken villager` |
+| `!acen <name>` | Always replies with the English name | `!acen たぬきち` | `たぬきち → Tom Nook (character)` |
+| `!achelp` | Shows usage | | |
+
+It covers 5744 names: every villager and special character from all games (with rōmaji), plus New Horizons fish, bugs, sea creatures, fossils, art, furniture, clothing and other items. Some Japanese names belong to more than one thing, and the reply lists each: `!ac マグロ` answers `マグロ → Freckles (duck villager) / tuna (fish)`.
+
+The name forms below work the same way, except for dex numbers.
 
 Names can be typed in any of these forms:
 
@@ -40,6 +55,7 @@ In the standalone bot, each user has a cooldown (3 seconds by default) that mods
 | Parameter | Values | Default |
 |---|---|---|
 | `q` | Any name form listed above, URL-encoded | required |
+| `set` | `pokemon` or `ac` (Animal Crossing; `acnh` and `animalcrossing` also work) | `pokemon` |
 | `dir` | `auto` (Japanese input → English, anything else → Japanese), `jp`, `en` | `auto` |
 | `format` | `text` (chat-ready reply) or `json` | `text` |
 | `key` | The client's API key, for bots that can only fetch a URL (see [API keys](#api-keys)) | |
@@ -49,15 +65,20 @@ GET /translate?q=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6
 ピカチュウ → Pikachu #0025
 
 GET /translate?q=6&format=json
-{"query":"6","found":true,"exact":true,"direction":"jp","text":"Charizard → リザードン (Rizādon / Lizardon) #0006",
- "pokemon":{"id":6,"en":"Charizard","ja":"リザードン","romaji":"Rizādon","trademark":"Lizardon"}}
+{"query":"6","set":"pokemon","found":true,"exact":true,"direction":"jp","text":"Charizard → リザードン (Rizādon / Lizardon) #0006",
+ "entry":{"id":6,"en":"Charizard","ja":"リザードン","romaji":"Rizādon","trademark":"Lizardon"},"matches":[…],"pokemon":{…same as entry}}
+
+GET /translate?set=ac&q=goose
+Goose → ケンタ (Kenta) · chicken villager
 ```
 
+In JSON, `entry` is the best match and `matches` lists every entry with that exact name. Pokémon results also keep the older `pokemon` field.
+
 - Text replies always return HTTP 200, including "not found" and usage messages, so chat bots post them instead of an error.
-- JSON returns 404 when nothing matches, and 400 for a missing `q` or a bad `dir`.
+- JSON returns 404 when nothing matches, and 400 for a missing `q` or a bad `dir` or `set`.
 - Replies never start with `/` or `.` and never contain line breaks, so a bot can't be tricked into running a Twitch command.
 - Each API key, or each IP address when no keys are set, gets 120 requests per minute (`RATE_LIMIT_PER_MIN`). Past that, it returns HTTP 429.
-- `GET /health` returns `{"ok":true,"pokemon":1025}`.
+- `GET /health` returns `{"ok":true,"pokemon":1025,"ac":5744}`.
 
 Run it locally with `npm run start:api` (port 8080, or set `PORT`).
 
@@ -91,6 +112,7 @@ In the StreamElements dashboard, go to **Chatbot → Chat commands → Custom co
 | `poke` | `${customapi.https://your-api.example.com/translate?key=YOUR_KEY&q=${queryescape ${1:}}}` |
 | `jp` | `${customapi.https://your-api.example.com/translate?key=YOUR_KEY&dir=jp&q=${queryescape ${1:}}}` |
 | `en` | `${customapi.https://your-api.example.com/translate?key=YOUR_KEY&dir=en&q=${queryescape ${1:}}}` |
+| `ac` | `${customapi.https://your-api.example.com/translate?key=YOUR_KEY&set=ac&q=${queryescape ${1:}}}` |
 
 `${1:}` is everything typed after the command, and `${queryescape …}` URL-encodes it. To mention the viewer, start the response with `${user} `. Set a cooldown in the command's settings.
 
@@ -102,11 +124,11 @@ Viewers only see the reply, never the key. Anyone you've made a dashboard editor
 !addcom !poke $(urlfetch https://your-api.example.com/translate?key=YOUR_KEY&q=$(querystring))
 ```
 
-For `!jp` and `!en`, add `dir=jp&` or `dir=en&` before `q=`. Leave out `key=YOUR_KEY&` if your API has no keys.
+For `!jp` and `!en`, add `dir=jp&` or `dir=en&` before `q=`. For `!ac`, add `set=ac&`. Leave out `key=YOUR_KEY&` if your API has no keys.
 
 ### Your own JavaScript bot
 
-[`examples/js-bot-command.js`](examples/js-bot-command.js) has a dependency-free `pokemonCommandReply(message)` function to copy into your bot. It handles `!poke`, `!pkmn`, `!jp` and `!en`, and returns `null` for other messages. It includes a tmi.js usage example. Set `POKE_API_URL` to your API's `/translate` address and `POKE_API_KEY` to the bot's key; the key is sent in a header, not the URL. Keep the key in your bot's `.env` or secret store, not in its code.
+[`examples/js-bot-command.js`](examples/js-bot-command.js) has a dependency-free `pokemonCommandReply(message)` function to copy into your bot. It handles `!poke`, `!pkmn`, `!jp`, `!en`, `!ac`, `!acjp` and `!acen`, and returns `null` for other messages. It includes a tmi.js usage example. Set `POKE_API_URL` to your API's `/translate` address and `POKE_API_KEY` to the bot's key; the key is sent in a header, not the URL. Keep the key in your bot's `.env` or secret store, not in its code.
 
 ```js
 const reply = await pokemonCommandReply(message);
@@ -194,12 +216,18 @@ docker run -d --restart unless-stopped --env-file .env -e TOKEN_FILE=/data/token
 
 **Hosting guides:** [Fly.io](docs/deploy-fly.md#standalone-twitch-bot).
 
-## Updating the name list
+## Updating the name lists
 
 `data/pokemon.json` is generated from Bulbapedia. Re-run this when new Pokémon are added:
 
 ```bash
 npm run build-data
+```
+
+`data/animal-crossing.json` is generated from Nookipedia and the New Horizons data spreadsheet:
+
+```bash
+npm run build-ac-data
 ```
 
 ## Tests
@@ -216,9 +244,10 @@ npm test
 - `src/auth.js`: renews the Twitch login token with the refresh token and saves it
 - `Dockerfile`: container image for the bot or the web API
 - `docs/deploy-fly.md`, `fly.toml`, `fly.bot.toml`, `scripts/api-key.sh`: optional Fly.io hosting guide, configs and key helper
-- `examples/js-bot-command.js`: adds `!poke` to an existing JavaScript bot via the web API
+- `examples/js-bot-command.js`: adds `!poke` and `!ac` to an existing JavaScript bot via the web API
 - `data/pokemon.json`: `{ id, en, ja, romaji, trademark }` for each Pokémon
-- `scripts/build-data.py`: script that scrapes the Bulbapedia data
+- `data/animal-crossing.json`: `{ en, ja, romaji?, kind, species?, category?, aliases? }` for each Animal Crossing name
+- `scripts/build-data.py`, `scripts/build-ac-data.py`: scripts that build the two name lists
 
 ## Contributing
 
@@ -228,5 +257,6 @@ Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). To
 
 - **Code:** [MIT](LICENSE)
 - **Name data** (`data/pokemon.json`): derived from [Bulbapedia](https://bulbapedia.bulbagarden.net/), licensed [CC BY-NC-SA 2.5](data/LICENSE.md). Commercial use of the data isn't allowed.
+- **Animal Crossing data** (`data/animal-crossing.json`): villager and character names from [Nookipedia](https://nookipedia.com/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); critter and item names from the community [Data Spreadsheet for Animal Crossing New Horizons](https://docs.google.com/spreadsheets/d/13d_LAJPlxMa_DubPTuirkIV4DERBMXbrWQsmSh8ReK4) and its [Translations spreadsheet](https://docs.google.com/spreadsheets/d/1MMbsvDfu59OY9YBEAfHhFJ6O8vRTllNFgMrX7RBZuyI), via [Norviah/animal-crossing](https://github.com/Norviah/animal-crossing). See [data/LICENSE.md](data/LICENSE.md).
 
-Pokémon and Pokémon character names are trademarks of Nintendo, Creatures Inc. and GAME FREAK inc. This is a fan project, not affiliated with or endorsed by them or by Bulbapedia.
+Pokémon and Pokémon character names are trademarks of Nintendo, Creatures Inc. and GAME FREAK inc. Animal Crossing and its names are trademarks of Nintendo. This is a fan project, not affiliated with or endorsed by them, Bulbapedia or Nookipedia.

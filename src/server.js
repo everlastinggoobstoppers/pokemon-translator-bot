@@ -1,7 +1,9 @@
-// HTTP API for Pokémon name translation, so any chat bot can use it without Twitch credentials.
+// HTTP API for Pokémon and Animal Crossing name translation, so any chat bot can use it without Twitch credentials.
 //
-//   GET /translate?q=<name>[&dir=auto|jp|en][&format=text|json]
+//   GET /translate?q=<name>[&set=pokemon|ac][&dir=auto|jp|en][&format=text|json]
 //   GET /health
+//
+// set picks the name list: pokemon (the default) or ac (Animal Crossing).
 //
 // Plain text (the default) is ready to post in chat, which suits Nightbot/StreamElements urlfetch.
 // JSON gives structured data for custom bots.
@@ -12,7 +14,7 @@
 // like StreamElements that can only fetch a URL). With no keys set, the API is open.
 const http = require('http');
 const crypto = require('crypto');
-const { translateDetailed, count } = require('./translator');
+const { sets } = require('./translator');
 
 const sha256 = (s) => crypto.createHash('sha256').update(String(s)).digest();
 
@@ -49,6 +51,14 @@ function keyFromRequest(req, url) {
 const MAX_QUERY = 100;
 const DIRECTIONS = new Set(['auto', 'jp', 'en']);
 const ALIASES = { ja: 'jp', japanese: 'jp', english: 'en' };
+const SET_ALIASES = {
+  pokemon: 'pokemon', poke: 'pokemon', pkmn: 'pokemon',
+  ac: 'ac', acnh: 'ac', animalcrossing: 'ac', 'animal-crossing': 'ac',
+};
+const SET_TEXT = {
+  pokemon: { usage: 'Usage: !poke <Pokémon name>, e.g. !poke ピカチュウ or !poke Charizard', missing: 'No Pokémon found' },
+  ac: { usage: 'Usage: !ac <Animal Crossing name>, e.g. !ac たぬきち or !ac sea bass', missing: 'No Animal Crossing name found' },
+};
 
 // Remove control characters and line breaks, and anything that could make a chat bot run a
 // Twitch command (messages starting with "/" or "."), then trim to a safe length.
@@ -122,10 +132,10 @@ function createApp({ rateLimitPerMinute = 120, trustProxy = false, apiKeys = [] 
     let url;
     try { url = new URL(req.url, 'http://localhost'); } catch { return send(400, 'Bad request'); }
 
-    if (url.pathname === '/health') return sendJson(200, { ok: true, pokemon: count });
+    if (url.pathname === '/health') return sendJson(200, { ok: true, pokemon: sets.pokemon.count, ac: sets.ac.count });
     if (url.pathname === '/') {
-      return send(200, `Pokémon EN⇄JP translator API (${count} Pokémon).\n`
-        + 'GET /translate?q=<name>[&dir=auto|jp|en][&format=text|json] (API key may be required)\n'
+      return send(200, `Pokémon and Animal Crossing EN⇄JP translator API (${sets.pokemon.count} Pokémon, ${sets.ac.count} Animal Crossing names).\n`
+        + 'GET /translate?q=<name>[&set=pokemon|ac][&dir=auto|jp|en][&format=text|json] (API key may be required)\n'
         + 'Source: https://github.com/everlastinggoobstoppers/pokemon-translator-bot\n');
     }
     if (url.pathname !== '/translate') return send(404, 'Not found. Try /translate?q=pikachu');
@@ -157,19 +167,27 @@ function createApp({ rateLimitPerMinute = 120, trustProxy = false, apiKeys = [] 
     if (!DIRECTIONS.has(dir)) {
       return json ? sendJson(400, { error: 'bad_dir', allowed: [...DIRECTIONS] }) : send(400, 'dir must be auto, jp or en');
     }
+    const set = SET_ALIASES[(url.searchParams.get('set') || 'pokemon').toLowerCase()];
+    if (!set) {
+      return json ? sendJson(400, { error: 'bad_set', allowed: Object.keys(sets) }) : send(400, 'set must be pokemon or ac');
+    }
     if (!q) {
       // 200 for text so chat bots show the usage hint instead of an error.
-      return json ? sendJson(400, { error: 'missing_q' }) : send(200, 'Usage: !poke <Pokémon name>, e.g. !poke ピカチュウ or !poke Charizard');
+      return json ? sendJson(400, { error: 'missing_q' }) : send(200, SET_TEXT[set].usage);
     }
 
-    const result = translateDetailed(q, dir);
+    const result = sets[set].translateDetailed(q, dir);
     if (json) {
-      return result
-        ? sendJson(200, { query: q, found: true, exact: result.exact, direction: result.direction, text: result.text, pokemon: result.pokemon })
-        : sendJson(404, { query: q, found: false });
+      if (!result) return sendJson(404, { query: q, set, found: false });
+      const body = {
+        query: q, set, found: true, exact: result.exact, direction: result.direction, text: result.text,
+        entry: result.entry, matches: result.matches,
+      };
+      if (set === 'pokemon') body.pokemon = result.entry; // kept for clients written before set=ac
+      return sendJson(200, body);
     }
     // Text replies always return 200 so urlfetch-style bots post the message.
-    return send(200, result ? result.text : `No Pokémon found for "${cleanForChat(q, 40)}" / 見つかりませんでした`);
+    return send(200, result ? result.text : `${SET_TEXT[set].missing} for "${cleanForChat(q, 40)}" / 見つかりませんでした`);
   });
 }
 

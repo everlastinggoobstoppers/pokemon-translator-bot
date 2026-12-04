@@ -2,7 +2,7 @@
   "name": "pokemon-translator-bot",
   "version": "1.2.0",
   "private": true,
-  "description": "Twitch chat bot that translates Pokémon names between English and Japanese",
+  "description": "Twitch chat bot and web API that translate Pokémon and Animal Crossing names between English and Japanese",
   "license": "MIT",
   "author": "goobstoppers",
   "keywords": [
@@ -14,7 +14,8 @@
     "katakana",
     "romaji",
     "tmi.js",
-    "api"
+    "api",
+    "animal-crossing"
   ],
   "engines": {
     "node": ">=18"
@@ -24,7 +25,8 @@
     "start": "node src/bot.js",
     "start:api": "node src/server.js",
     "test": "node --test",
-    "build-data": "python3 scripts/build-data.py"
+    "build-data": "python3 scripts/build-data.py",
+    "build-ac-data": "python3 scripts/build-ac-data.py"
   },
   "dependencies": {
     "dotenv": "^18.0.10",

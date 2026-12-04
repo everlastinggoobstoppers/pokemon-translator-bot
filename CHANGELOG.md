@@ -4,6 +4,12 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+### Added
+
+- Animal Crossing names: villagers and special characters from all games (from Nookipedia, with rōmaji) and New Horizons fish, bugs, sea creatures, fossils, art and items. Chat commands `!ac`, `!acjp`, `!acen`, `!どうぶつ`, `!どう森` and `!achelp`; web API `set=ac`. When one Japanese name belongs to several things, the reply lists each.
+- JSON replies include `set`, `entry` and `matches`. Pokémon replies keep the `pokemon` field.
+- `scripts/build-ac-data.py` (`npm run build-ac-data`) rebuilds the Animal Crossing list.
+
 ### Changed
 
 - README is no longer tied to one host or password manager: generic setup for running the API and bot with Node or Docker, creating keys with any tool, and a settings table. The Fly.io steps moved to `docs/deploy-fly.md`.

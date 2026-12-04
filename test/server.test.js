@@ -69,7 +69,25 @@ test('bad input is rejected or cleaned', async () => {
 test('CORS header and health check', async () => {
   const res = await get('/health');
   assert.strictEqual(res.headers.get('access-control-allow-origin'), '*');
-  assert.deepStrictEqual(await res.json(), { ok: true, pokemon: 1025 });
+  const health = await res.json();
+  assert.strictEqual(health.ok, true);
+  assert.strictEqual(health.pokemon, 1025);
+  assert.ok(health.ac > 5000);
+});
+
+test('set=ac translates Animal Crossing names; bad set is rejected', async () => {
+  assert.strictEqual(await (await get('/translate?set=ac&q=tom+nook')).text(), 'Tom Nook → たぬきち (Tanukichi) · character');
+  assert.strictEqual(await (await get(`/translate?set=acnh&q=${encodeURIComponent('マグロ')}`)).text(),
+    'マグロ → Freckles (duck villager) / tuna (fish)');
+  const body = await (await get('/translate?set=ac&q=sea%20bass&format=json')).json();
+  assert.strictEqual(body.set, 'ac');
+  assert.strictEqual(body.entry.ja, 'スズキ');
+  assert.strictEqual(body.pokemon, undefined);
+  assert.match(await (await get('/translate?set=ac')).text(), /^Usage: !ac/);
+  assert.match(await (await get('/translate?set=ac&q=notathingatall')).text(), /^No Animal Crossing name found/);
+  // Pokémon stays the default, and Pokémon names don't leak into Animal Crossing.
+  assert.match(await (await get('/translate?q=pikachu')).text(), /ピカチュウ/);
+  assert.strictEqual((await get('/translate?set=zelda&q=link')).status, 400);
 });
 
 test('rate limit returns 429 after the per-minute limit', async () => {

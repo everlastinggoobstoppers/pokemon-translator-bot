@@ -1,12 +1,12 @@
-name: Wrong or missing Pokémon name
-description: The bot gave the wrong Pokémon, or couldn't find one it should know
+name: Wrong or missing name
+description: The bot gave the wrong Pokémon or Animal Crossing name, or couldn't find one it should know
 labels: [name-data]
 body:
   - type: input
     id: typed
     attributes:
       label: What was typed
-      description: The exact chat message, e.g. `!poke ぴかちゅー`
+      description: The exact chat message, e.g. `!poke ぴかちゅー` or `!ac たぬきち`
     validations:
       required: true
   - type: textarea
@@ -18,8 +18,8 @@ body:
   - type: input
     id: expected
     attributes:
-      label: Which Pokémon you expected
-      description: English or Japanese name, or dex number
+      label: What you expected
+      description: The Pokémon or Animal Crossing name you expected, in English or Japanese (or a dex number)
     validations:
       required: true
   - type: input

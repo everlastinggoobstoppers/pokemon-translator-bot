@@ -32,3 +32,28 @@ test('forced direction', () => {
   assert.match(translate('ヒトカゲ', 'jp'), /^Charmander → ヒトカゲ/);
   assert.match(translate('Pikachu', 'en'), /→ Pikachu/);
 });
+
+// --- Animal Crossing ----------------------------------------------------------
+const { sets } = require('../src/translator');
+const ac = sets.ac;
+
+test('Animal Crossing: villagers and characters both ways, with romaji', () => {
+  assert.strictEqual(ac.translate('Goose'), 'Goose → ケンタ (Kenta) · chicken villager');
+  assert.strictEqual(ac.translate('けんた'), 'ケンタ → Goose (chicken villager)');
+  assert.strictEqual(ac.translate('tanukichi'), 'Tom Nook → たぬきち (Tanukichi) · character');
+  assert.strictEqual(ac.translate('Isabelle', 'jp'), 'Isabelle → しずえ (Shizue) · character');
+});
+
+test('Animal Crossing: critters and items', () => {
+  assert.strictEqual(ac.translate('sea bass'), 'sea bass → スズキ · fish');
+  assert.strictEqual(ac.translate('スズキ'), 'スズキ → sea bass (fish)');
+  assert.match(ac.translate('wasp'), /^wasp → ハチ · bug$/);
+  assert.match(ac.translate('wooden chair'), /· furniture$/);
+});
+
+test('Animal Crossing: shared Japanese names list every match; aliases work', () => {
+  assert.strictEqual(ac.translate('マグロ'), 'マグロ → Freckles (duck villager) / tuna (fish)');
+  assert.strictEqual(ac.lookup('K.K.').entry.en, 'K.K. Slider');
+  assert.match(ac.translate('Isabele'), /did you mean this\?/);
+  assert.strictEqual(ac.translate('Pikachu'), null);
+});

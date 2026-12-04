@@ -4,6 +4,8 @@ All notable changes are listed here. Versions follow [Semantic Versioning](https
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-03
+
 ### Added
 
 - Animal Crossing names: villagers and special characters from all games (from Nookipedia, with rōmaji) and New Horizons fish, bugs, sea creatures, fossils, art and items. Chat commands `!ac`, `!acjp`, `!acen`, `!どうぶつ`, `!どう森` and `!achelp`; web API `set=ac`. When one Japanese name belongs to several things, the reply lists each.
